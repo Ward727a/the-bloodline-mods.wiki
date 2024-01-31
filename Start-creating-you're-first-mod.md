@@ -192,3 +192,6 @@ Explanation:
 ![devenv_rkvNGLbQif](https://github.com/Ward727a/the-bloodline-mods/assets/50712170/19e2034b-a61d-4375-9642-1a15dae7f9f2)
 
 Now that this is done, build your mod, add it to you're game like you do every time, and here you go! You just need to load a save a first time, then save, exit and reload!
+
+# Final Result
+[You can see the final result right here!](https://github.com/Ward727a/the-bloodline-mods/tree/master/wiki/tuto/Start%20creating%20you're%20first%20mod)
