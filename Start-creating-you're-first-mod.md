@@ -42,6 +42,7 @@ To get the an object with UE4SS is little tricky due to the fact that even the g
 The first variable is to specify a max at which our watchdog will "stop" our function, the second is the watchdog himself, this is the variable that we will increment at each try, once we hit the his limit, we will write an error in the console, and stop the function with a `return;`.
 
 Now you can create a new variable just below them that will be called "HasUnrealLoaded" of type "bool" and with the default value "false":
+
 ![devenv_st1Ds6ZrEf](https://github.com/Ward727a/the-bloodline-mods/assets/50712170/a2576ab5-fd44-441a-94b0-d7653de7b458)
 
 This variable will be set to true only once the engine is ready, if we don't do that and we launch the tries, we will make instantly crash the game due to the fact that the function we will use are the function of the engine.
