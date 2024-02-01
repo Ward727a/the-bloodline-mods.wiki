@@ -138,3 +138,7 @@ Now remember to include you're `UTextBlock.h` inside the `TypeChecker.cpp` file:
 AND IT'S DONE! You have you're new class ready to be used, all you need to do is creating you're mods using this class, build it, and just a little thing:
 
 Move again the UE4SS.dll that will be build with you're mod to you're game folder so you're class don't make everything crash! :)
+
+---
+
+As every time you can find the file that we created in this repo, inside the folder "Tuto" :)
