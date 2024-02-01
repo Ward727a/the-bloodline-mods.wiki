@@ -132,6 +132,9 @@ You should have that:
 
 ![devenv_TnPFvLIbrn](https://github.com/Ward727a/the-bloodline-mods/assets/50712170/431455c3-0840-447c-9291-a6810b896188)
 
+Now remember to include you're `UTextBlock.h` inside the `TypeChecker.cpp` file:
+`#include <UTextBlock.h>`
+
 AND IT'S DONE! You have you're new class ready to be used, all you need to do is creating you're mods using this class, build it, and just a little thing:
 
 Move again the UE4SS.dll that will be build with you're mod to you're game folder so you're class don't make everything crash! :)
