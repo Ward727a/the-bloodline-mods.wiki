@@ -1,7 +1,7 @@
 Welcome to this little wiki, it's more a docs than a wiki, but anyway.
 
 # PLEASE READ
-As I'm currently working on this, and I'm not finished at all, the wiki is in WIP, what I mean by that:
+As I'm currently working on this, and I'm not finished at all, the wiki is in state of HARD WIP, what I mean by that:
 - The information could be out dated
 - I don't know everything, so I will make errors here and there
 - There is actually no tutorial for UE4SS from what I've seen (except their tutorial, but it's not really updated from what I've seen) so I need to think and try again and again until I found a solution that work, so these solution work, are their the best? certainly not, but they work, so *take it or leave it*
