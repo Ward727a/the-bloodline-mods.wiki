@@ -1,3 +1,12 @@
+# OUTDATED
+
+As I was working on how I could render this more easy, I found a better way, for now this tutorial is outdated due to this specific reason:
+- If you use this method, you can't have multiple mods that include custom type, as you need a specific version of the UE4SS.dll for each mods that use custom type.
+
+I will update this ASAP but for now I'm working on other thing!
+
+*Don't be scared, the change are just some little change here and there, but it's the same thing on many points, so if you really want to learn how to do it, do it, but come again here after some time to update you :)*
+---
 Hi! Today we will see how you can create you're very own type.
 
 As you know (maybe) you can create variable that use some unreal object like: UObject, AActor, etc.. but if you trying to get some more advanced object like UTextBlock, or UButton, you will see a problem right here: Even if theoretically these two object inherits from UObject in the Unreal doc, you can't use this type to access these object, due to the fact that - from what I know - UE4SS work with offset and each object as their own object, the offset are like address that is needed to know where to get X or Y, and some object as their own offset for each property due to the fact that the offset of UTextBlock that inherits from UObject is moved because UTextBlock add more property, so when you try to do a `GetFullName()` on them, you're game will crash because UE4SS is trying to look in an address that is not the good address.
