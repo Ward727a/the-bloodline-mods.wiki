@@ -8,8 +8,10 @@ As I'm currently working on this, and I'm not finished at all, the wiki is in st
 
 I'm really open to new way and if by any chance you found a better way, please, say it to me, I will update the tutorial!
 
-These tutorial are based for the game **The Bloodline** that you can find here:
+These tutorials are for the game **The Bloodline** that you can find here:
 
 <https://store.steampowered.com/app/1159290/The_Bloodline/>
 
-What I mean by that: Don't come ask me how you can do that, I will probably ignore you :)
+What I mean by that: Don't come ask me how you can do that in another game, I don't know and I will probably ignore you :)
+
+*Even if these tutorial are for the game The Bloodline, it's probably the same thing for other game, you just need to probably change thing here and there*
