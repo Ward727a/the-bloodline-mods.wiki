@@ -1,0 +1,16541 @@
+# Food Recipes
+Path: DataTable /Game/BloodlinesAlpha/UI/AllFoodRecipes.AllFoodRecipes
+
+	- Datas:
+		- ChickenLeg:
+			- RecipeName - Chicken Leg
+			- RequiredItems - ChickenMeat
+			- CompletedMeal - CookedChickenLeg
+			- EXPReward - 5
+		- CookedMinitrout:
+			- RecipeName - Cooked Minitrout
+			- RequiredItems - GreyMinitrout
+			- CompletedMeal - CookedMinitrout
+			- EXPReward - 5
+		- Molasses:
+			- RecipeName - Molasses
+			- RequiredItems - Sugar, Sugar
+			- CompletedMeal - Molasses
+			- EXPReward - 5
+		- SaltedMinitrout:
+			- RecipeName - Salted Minitrout
+			- RequiredItems - Salt, GreyMinitrout
+			- CompletedMeal - SaltedMinitrout
+			- EXPReward - 10
+		- Rum:
+			- RecipeName - Rum
+			- RequiredItems - Molasses, Molasses, Molasses
+			- CompletedMeal - Rum
+			- EXPReward - 10
+		- BasicStew:
+			- RecipeName - Basic Stew
+			- RequiredItems - Carrot, Potato, Cabbage
+			- CompletedMeal - BasicStew
+			- EXPReward - 20
+		- SaltyStew:
+			- RecipeName - Salty Stew
+			- RequiredItems - Cabbage, Carrot, Potato, Salt
+			- CompletedMeal - SaltyStew
+			- EXPReward - 25
+		- LeftoverSaltyStew:
+			- RecipeName - Leftover Salty Stew
+			- RequiredItems - BasicStew, Salt
+			- CompletedMeal - LeftoverSaltyStew
+			- EXPReward - 5
+		- Bread:
+			- RecipeName - Bread
+			- RequiredItems - Flour, Flour, Flour, Flour
+			- CompletedMeal - Bread
+			- EXPReward - 20
+		- Flour:
+			- RecipeName - Flour
+			- RequiredItems - Wheat, Wheat
+			- CompletedMeal - Flour
+			- EXPReward - 5
+		- CarrotCake:
+			- RecipeName - Carrot Cake
+			- RequiredItems - Carrot, Bread
+			- CompletedMeal - CarrotCake
+			- EXPReward - 30
+		- SweetCarrotCake:
+			- RecipeName - Sweet Carrot Cake
+			- RequiredItems - Sugar, Carrot, Bread
+			- CompletedMeal - SweetCarrotCake
+			- EXPReward - 35
+		- PotatoBread:
+			- RecipeName - Potato Bread
+			- RequiredItems - Bread, Potato
+			- CompletedMeal - PotatoBread
+			- EXPReward - 30
+		- DruidsStew:
+			- RecipeName - Druids Stew
+			- RequiredItems - DruidsightCap Mushroom, DruidsightCap Mushroom, LoveMeNotFlower, LoveMeNotFlower
+			- CompletedMeal - DruidsStew
+			- EXPReward - 50
+		- VenisonSkewer:
+			- RecipeName - Venison Skewer
+			- RequiredItems - Venison, Onion
+			- CompletedMeal - VenisonSkewer
+			- EXPReward - 20
+		- BasicWine:
+			- RecipeName - Basic Wine
+			- RequiredItems - Grapes, Grapes, Grapes, Grapes
+			- CompletedMeal - BasicWine
+			- EXPReward - 30
+		- DessertWine:
+			- RecipeName - Dessert Wine
+			- RequiredItems - BasicWine, Sugar
+			- CompletedMeal - DesertWine
+			- EXPReward - 5
+		- SauteedCabbage:
+			- RecipeName - Sauteed Cabbage
+			- RequiredItems - Cabbage
+			- CompletedMeal - SauteedCabbage
+			- EXPReward - 5
+		- ApplePie:
+			- RecipeName - Apple Pie
+			- RequiredItems - Apple, Apple, Apple, Bread
+			- CompletedMeal - ApplePie
+			- EXPReward - 35
+		- Muffin:
+			- RecipeName - Muffin
+			- RequiredItems - Bread, Sugar, Cherries
+			- CompletedMeal - Muffin
+			- EXPReward - 25
+		- CherryPie:
+			- RecipeName - Cherry Pie
+			- RequiredItems - Cherries, Cherries, Cherries, Bread
+			- CompletedMeal - CherryPie
+			- EXPReward - 25
+		- GlazedDonut:
+			- RecipeName - Glazed Donut
+			- RequiredItems - Bread, Sugar
+			- CompletedMeal - Donut
+			- EXPReward - 20
+		- CreamyCoffee:
+			- RecipeName - Creamy Coffee
+			- RequiredItems - CupOfCoffee, Milk
+			- CompletedMeal - CreamyCoffee
+			- EXPReward - 15
+		- CookedHerring:
+			- RecipeName - Cooked Herring
+			- RequiredItems - CommonHerring
+			- CompletedMeal - CookedHerring
+			- EXPReward - 10
+		- HamSandwich:
+			- RecipeName - Ham Sandwich
+			- RequiredItems - Ham, Bread
+			- CompletedMeal - HamSandwich
+			- EXPReward - 15
+		- FishSandwich:
+			- RecipeName - Fish Sandwich
+			- RequiredItems - CookedMinitrout, Bread
+			- CompletedMeal - FishSandwich
+			- EXPReward - 15
+		- BlockOfCheese:
+			- RecipeName - Block of Cheese
+			- RequiredItems - Milk, Milk
+			- CompletedMeal - BlockOfCheese
+			- EXPReward - 10
+		- CheeseMelt:
+			- RecipeName - Cheese Melt
+			- RequiredItems - Bread, BlockOfCheese
+			- CompletedMeal - CheeseMelt
+			- EXPReward - 15
+		- Butter:
+			- RecipeName - Butter
+			- RequiredItems - Milk
+			- CompletedMeal - Butter
+			- EXPReward - 5
+		- GarlicBread:
+			- RecipeName - Garlic Bread
+			- RequiredItems - Bread, Apple1, Butter
+			- CompletedMeal - GarlicBread
+			- EXPReward - 20
+		- BakedPotato:
+			- RecipeName - Baked Potato
+			- RequiredItems - Potato, Butter, Salt
+			- CompletedMeal - BakedPotato
+			- EXPReward - 20
+		- FletchersBrew:
+			- RecipeName - Fletchers Brew
+			- RequiredItems - Wheat, Molasses, Apple, GildedBoletus Mushroom
+			- CompletedMeal - FletchersBrew
+			- EXPReward - 35
+		- VenisonSandwich:
+			- RecipeName - Venison Sandwich
+			- RequiredItems - Bread, Venison
+			- CompletedMeal - VenisonSandwich
+			- EXPReward - 20
+		- FriedChicken:
+			- RecipeName - Fried Chicken
+			- RequiredItems - ChickenMeat, Bread
+			- CompletedMeal - FriedChicken
+			- EXPReward - 20
+		- VenisonStew:
+			- RecipeName - Venison Stew
+			- RequiredItems - Venison
+			- CompletedMeal - VenisonStew
+			- EXPReward - 20
+		- HamStew:
+			- RecipeName - HamStew
+			- RequiredItems - Ham
+			- CompletedMeal - HamStew
+			- EXPReward - 10
+		- PotatoStew:
+			- RecipeName - Potato Stew
+			- RequiredItems - Potato
+			- CompletedMeal - PotatoStew
+			- EXPReward - 15
+		- ShrimpSkewer:
+			- RecipeName - Shrimp Skewer
+			- RequiredItems - VioletShrimp
+			- CompletedMeal - ShrimpSkewer
+			- EXPReward - 15
+		- MinitroutSandwich:
+			- RecipeName - Minitrout Sandwich
+			- RequiredItems - GreyMinitrout, Bread
+			- CompletedMeal - MinitroutSandwich
+			- EXPReward - 20
+		- HoneyBread:
+			- RecipeName - Honey Bread
+			- RequiredItems - Bread, Honey
+			- CompletedMeal - HoneyBread
+			- EXPReward - 20
+		- RedWranglerSandwich:
+			- RecipeName - Red Wrangler Sandwich
+			- RequiredItems - Bread, RedWrangler
+			- CompletedMeal - WranglerSandwich
+			- EXPReward - 25
+		- CheesyWrangler:
+			- RecipeName - Cheesy Wrangler
+			- RequiredItems - RedWrangler, BlockOfCheese
+			- CompletedMeal - CheesyWrangler
+			- EXPReward - 25
+		- CheesyMinitrout:
+			- RecipeName - Cheesy Minitrout
+			- RequiredItems - GreyMinitrout, BlockOfCheese
+			- CompletedMeal - CheesyMinitrout
+			- EXPReward - 15
+		- GildedCoffee:
+			- RecipeName - Gilded Coffee
+			- RequiredItems - Coffee Beans, Coffee Beans, Coffee Beans, GildedBoletus Mushroom
+			- CompletedMeal - GildedCoffee
+			- EXPReward - 25
+
+# The Church Of Arosa Rank
+Path: DataTable /Game/BloodlinesAlpha/UI/CharacterSheet/TheChurchOfArosaRankTable.TheChurchOfArosaRankTable
+
+	- Datas:
+		- Priest:
+			- Guild - Guilds::NewEnumerator4
+			- RequiredEXP - 250
+			- Rank - 1
+			- RankTitle - Priest
+			- RewardItems - 
+			- RewardGold - 0
+			- AvailableQuests - 
+			- SkillReward - 
+		- Faithbearer:
+			- Guild - Guilds::NewEnumerator4
+			- RequiredEXP - 350
+			- Rank - 2
+			- RankTitle - Faithbearer
+			- RewardItems - 
+			- RewardGold - 150
+			- AvailableQuests - 
+			- SkillReward - 
+		- Seer:
+			- Guild - Guilds::NewEnumerator4
+			- RequiredEXP - 500
+			- Rank - 3
+			- RankTitle - Seer
+			- RewardItems - 
+			- RewardGold - 250
+			- AvailableQuests - 
+			- SkillReward - 
+		- Acolyte:
+			- Guild - Guilds::NewEnumerator4
+			- RequiredEXP - 0
+			- Rank - 0
+			- RankTitle - Acolyte
+			- RewardItems - 
+			- RewardGold - 0
+			- AvailableQuests - 
+			- SkillReward - 
+		- Elder:
+			- Guild - Guilds::NewEnumerator4
+			- RequiredEXP - 0
+			- Rank - 0
+			- RankTitle - Elder
+			- RewardItems - 
+			- RewardGold - 0
+			- AvailableQuests - 
+			- SkillReward - 
+		- Disciple:
+			- Guild - Guilds::NewEnumerator4
+			- RequiredEXP - 0
+			- Rank - 0
+			- RankTitle - Disciple
+			- RewardItems - 
+			- RewardGold - 0
+			- AvailableQuests - 
+			- SkillReward - 
+		- Lector:
+			- Guild - Guilds::NewEnumerator4
+			- RequiredEXP - 0
+			- Rank - 0
+			- RankTitle - Lector
+			- RewardItems - 
+			- RewardGold - 0
+			- AvailableQuests - 
+			- SkillReward - 
+		- HighPriest:
+			- Guild - Guilds::NewEnumerator4
+			- RequiredEXP - 0
+			- Rank - 0
+			- RankTitle - High Priest
+			- RewardItems - 
+			- RewardGold - 0
+			- AvailableQuests - 
+			- SkillReward - 
+		- GrandVicar:
+			- Guild - Guilds::NewEnumerator4
+			- RequiredEXP - 0
+			- Rank - 0
+			- RankTitle - Grand Vicar
+			- RewardItems - 
+			- RewardGold - 0
+			- AvailableQuests - 
+			- SkillReward - 
+		- Bishop:
+			- Guild - Guilds::NewEnumerator4
+			- RequiredEXP - 0
+			- Rank - 0
+			- RankTitle - Bishop
+			- RewardItems - 
+			- RewardGold - 0
+			- AvailableQuests - 
+			- SkillReward - 
+
+# SeedDataTable
+Path: DataTable /Game/BloodlinesAlpha/Interactables/SeedDataTable.SeedDataTable
+
+
+	- Datas:
+		- Candyberry:
+			- Item - CandyBerry
+			- ItemName - Candyberry
+			- GrowDurationDays - 1
+			- SaplingMesh - SM_Plant_01
+			- AlmostDoneGrowingMesh - SM_Prop_Plant_Wheat_02
+			- FarmingLevel - 1
+			- SeedEXP - 5
+			- Yield - 1
+		- Cinderberry:
+			- Item - Cinderberry
+			- ItemName - Cinderberry
+			- GrowDurationDays - 1
+			- SaplingMesh - SM_Plant_03
+			- AlmostDoneGrowingMesh - SM_Plant_03
+			- FarmingLevel - 1
+			- SeedEXP - 5
+			- Yield - 1
+		- WheatSeeds:
+			- Item - WheatSeeds
+			- ItemName - Wheat Seeds
+			- GrowDurationDays - 3
+			- SaplingMesh - SM_Plant_01
+			- AlmostDoneGrowingMesh - SM_Prop_Plant_Wheat_02
+			- FarmingLevel - 1
+			- SeedEXP - 5
+			- Yield - 10
+		- PotatoSeeds:
+			- Item - PotatoSeeds
+			- ItemName - Potato Seeds
+			- GrowDurationDays - 3
+			- SaplingMesh - SM_Prop_Plant_Ground_03_M
+			- AlmostDoneGrowingMesh - SM_Prop_Plant_Bush_03_L
+			- FarmingLevel - 1
+			- SeedEXP - 5
+			- Yield - 5
+		- CoffeeBeans:
+			- Item - Coffee
+			- ItemName - Coffee beans
+			- GrowDurationDays - 5
+			- SaplingMesh - SM_Plant_01
+			- AlmostDoneGrowingMesh - SM_Prop_Plant_Bush_01_M
+			- FarmingLevel - 1
+			- SeedEXP - 10
+			- Yield - 5
+
+# Item Recipe
+Path: DataTable /Game/BloodlinesAlpha/ItemRecipes.ItemRecipes
+
+	- Datas:
+		- CopperSword:
+			- CraftingType - CraftingTypes::NewEnumerator0
+			- Item1 - null
+			- Item2 - null
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 0
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 0
+			- CraftAmount - 1
+		- HeavyGoblinWaraxe:
+			- CraftingType - CraftingTypes::NewEnumerator0
+			- Item1 - Wood
+			- Item2 - null
+			- Item3 - Skull
+			- Item4 - null
+			- QtyReqItem1 - 3
+			- QtyReqItem2 - 3
+			- QtyReqItem3 - 4
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 30
+			- CraftAmount - 1
+		- CopperIngot:
+			- CraftingType - CraftingTypes::NewEnumerator4
+			- Item1 - CopperOre
+			- Item2 - ChunkOfCoal
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 3
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 10
+			- CraftAmount - 1
+		- IronIngot:
+			- CraftingType - CraftingTypes::NewEnumerator4
+			- Item1 - IronOre
+			- Item2 - ChunkOfCoal
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 3
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 15
+			- CraftAmount - 1
+		- Soup:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - Potato
+			- Item2 - GreyMinitrout
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 3
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 5
+			- CraftAmount - 1
+		- Rum:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - Molasses
+			- Item2 - Molasses
+			- Item3 - Molasses
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 1
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 10
+			- CraftAmount - 1
+		- ChickenLeg:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - ChickenMeat
+			- Item2 - null
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 0
+			- CraftAmount - 1
+		- CookedMinitrout:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - GreyMinitrout
+			- Item2 - null
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 0
+			- CraftAmount - 1
+		- BasicIronSpatha:
+			- CraftingType - CraftingTypes::NewEnumerator0
+			- Item1 - IronIngot
+			- Item2 - Pine
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 3
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 15
+			- CraftAmount - 1
+		- StoneMace:
+			- CraftingType - CraftingTypes::NewEnumerator0
+			- Item1 - Stone
+			- Item2 - Pine
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 3
+			- QtyReqItem2 - 3
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 10
+			- CraftAmount - 1
+		- StoneGreathammer:
+			- CraftingType - CraftingTypes::NewEnumerator0
+			- Item1 - Stone
+			- Item2 - Pine
+			- Item3 - RollOfLeather
+			- Item4 - null
+			- QtyReqItem1 - 10
+			- QtyReqItem2 - 5
+			- QtyReqItem3 - 1
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 20
+			- CraftAmount - 1
+		- IronDagger:
+			- CraftingType - CraftingTypes::NewEnumerator0
+			- Item1 - IronIngot
+			- Item2 - Pine
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 10
+			- CraftAmount - 1
+		- SpikedClub:
+			- CraftingType - CraftingTypes::NewEnumerator0
+			- Item1 - Pine
+			- Item2 - Stone
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 5
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 10
+			- CraftAmount - 1
+		- MakeshiftClub:
+			- CraftingType - CraftingTypes::NewEnumerator0
+			- Item1 - RollingPin
+			- Item2 - PackOfNails
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 5
+			- CraftAmount - 1
+		- WalkingStick:
+			- CraftingType - CraftingTypes::NewEnumerator0
+			- Item1 - Pine
+			- Item2 - RollOfLeather
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 2
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 5
+			- CraftAmount - 1
+		- FarmersScythe:
+			- CraftingType - CraftingTypes::NewEnumerator0
+			- Item1 - Pine
+			- Item2 - RollOfLeather
+			- Item3 - Stone
+			- Item4 - null
+			- QtyReqItem1 - 2
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 1
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 10
+			- CraftAmount - 1
+		- StoneSpear:
+			- CraftingType - CraftingTypes::NewEnumerator0
+			- Item1 - Stone
+			- Item2 - Pine
+			- Item3 - RollOfLeather
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 2
+			- QtyReqItem3 - 1
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 10
+			- CraftAmount - 1
+		- WoodcuttersAxe:
+			- CraftingType - CraftingTypes::NewEnumerator0
+			- Item1 - IronIngot
+			- Item2 - Pine
+			- Item3 - RollOfLeather
+			- Item4 - null
+			- QtyReqItem1 - 2
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 2
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 10
+			- CraftAmount - 1
+		- BasicGreatsword:
+			- CraftingType - CraftingTypes::NewEnumerator0
+			- Item1 - IronIngot
+			- Item2 - RollOfLeather
+			- Item3 - Pine
+			- Item4 - null
+			- QtyReqItem1 - 4
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 1
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 15
+			- CraftAmount - 1
+		- Cannon:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - null
+			- Item2 - Pine
+			- Item3 - Tools
+			- Item4 - PackOfNails
+			- QtyReqItem1 - 15
+			- QtyReqItem2 - 25
+			- QtyReqItem3 - 2
+			- QtyReqItem4 - 5
+			- EXPrewardforcrafting - 200
+			- CraftAmount - 1
+		- Ballista:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - Rope
+			- Item2 - Pine
+			- Item3 - PackOfNails
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 1
+			- QtyReqItem4 - 1
+			- EXPrewardforcrafting - 100
+			- CraftAmount - 1
+		- StationaryCannon:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - null
+			- Item2 - Pine
+			- Item3 - Tools
+			- Item4 - PackOfNails
+			- QtyReqItem1 - 5
+			- QtyReqItem2 - 25
+			- QtyReqItem3 - 1
+			- QtyReqItem4 - 5
+			- EXPrewardforcrafting - 100
+			- CraftAmount - 1
+		- UndeadThrall:
+			- CraftingType - CraftingTypes::NewEnumerator7
+			- Item1 - Skull
+			- Item2 - Human
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 10
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 25
+			- CraftAmount - 1
+		- SuicideSkeleton:
+			- CraftingType - CraftingTypes::NewEnumerator7
+			- Item1 - Skull
+			- Item2 - Human
+			- Item3 - Pine
+			- Item4 - MagicDust
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 5
+			- QtyReqItem3 - 1
+			- QtyReqItem4 - 1
+			- EXPrewardforcrafting - 25
+			- CraftAmount - 1
+		- Campfire:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - Pine
+			- Item2 - null
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 3
+			- QtyReqItem2 - 3
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 3
+			- CraftAmount - 1
+		- WoodenCrate:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - Pine
+			- Item2 - null
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 2
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 1
+			- CraftAmount - 1
+		- Barrel:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - Pine
+			- Item2 - null
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 2
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 1
+			- CraftAmount - 1
+		- PostLantern:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - Pine
+			- Item2 - IronIngot
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 5
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 15
+			- CraftAmount - 1
+		- Well:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - Stone
+			- Item2 - Pine
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 10
+			- QtyReqItem2 - 15
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 30
+			- CraftAmount - 1
+		- Bench:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - Pine
+			- Item2 - null
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 5
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 5
+			- CraftAmount - 1
+		- StoneWall:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - Stone
+			- Item2 - null
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 10
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 3
+			- CraftAmount - 1
+		- StickFence:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - Pine
+			- Item2 - null
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 2
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 2
+			- CraftAmount - 1
+		- Chair:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - Pine
+			- Item2 - null
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 5
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 1
+			- CraftAmount - 1
+		- Tombstone:
+			- CraftingType - CraftingTypes::NewEnumerator7
+			- Item1 - Stone
+			- Item2 - null
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 15
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 2
+			- CraftAmount - 1
+		- MetalFence:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - IronIngot
+			- Item2 - null
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 15
+			- CraftAmount - 1
+		- FarmingPlot:
+			- CraftingType - CraftingTypes::NewEnumerator8
+			- Item1 - Pine
+			- Item2 - null
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 0
+			- CraftAmount - 1
+		- AtacmiteFalchion:
+			- CraftingType - CraftingTypes::NewEnumerator0
+			- Item1 - AtacamiteIngot
+			- Item2 - Pine
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 3
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 15
+			- CraftAmount - 1
+		- Atacmiteingot:
+			- CraftingType - CraftingTypes::NewEnumerator0
+			- Item1 - AtacamiteOre
+			- Item2 - null
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 3
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 25
+			- CraftAmount - 1
+		- GlazedHam:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - Ham
+			- Item2 - Honey
+			- Item3 - Salt
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 1
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 10
+			- CraftAmount - 1
+		- BonemetalIngot:
+			- CraftingType - CraftingTypes::NewEnumerator4
+			- Item1 - Human
+			- Item2 - BoneDust
+			- Item3 - ChunkOfCoal
+			- Item4 - null
+			- QtyReqItem1 - 5
+			- QtyReqItem2 - 2
+			- QtyReqItem3 - 1
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 10
+			- CraftAmount - 1
+		- RotboneShortsword:
+			- CraftingType - CraftingTypes::NewEnumerator0
+			- Item1 - BonemetalIngot
+			- Item2 - Human
+			- Item3 - RollOfLeather
+			- Item4 - null
+			- QtyReqItem1 - 3
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 1
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 50
+			- CraftAmount - 1
+		- CopperFlintlockPistol:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - CopperIngot
+			- Item2 - NutsAndBolts
+			- Item3 - Trigger
+			- Item4 - Pine
+			- QtyReqItem1 - 3
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 1
+			- QtyReqItem4 - 1
+			- EXPrewardforcrafting - 30
+			- CraftAmount - 1
+		- CopperShortBarrelRifle:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - CopperIngot
+			- Item2 - NutsAndBolts
+			- Item3 - Trigger
+			- Item4 - Pine
+			- QtyReqItem1 - 5
+			- QtyReqItem2 - 3
+			- QtyReqItem3 - 1
+			- QtyReqItem4 - 1
+			- EXPrewardforcrafting - 50
+			- CraftAmount - 1
+		- Trigger:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - CopperIngot
+			- Item2 - null
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 5
+			- CraftAmount - 3
+		- NutsAndBolts:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - IronIngot
+			- Item2 - null
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 5
+			- CraftAmount - 5
+		- CopperLongrifle:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - CopperIngot
+			- Item2 - NutsAndBolts
+			- Item3 - Trigger
+			- Item4 - Pine
+			- QtyReqItem1 - 7
+			- QtyReqItem2 - 3
+			- QtyReqItem3 - 1
+			- QtyReqItem4 - 1
+			- EXPrewardforcrafting - 75
+			- CraftAmount - 1
+		- CopperBlunderbuss:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - CopperIngot
+			- Item2 - NutsAndBolts
+			- Item3 - Trigger
+			- Item4 - Pine
+			- QtyReqItem1 - 7
+			- QtyReqItem2 - 3
+			- QtyReqItem3 - 1
+			- QtyReqItem4 - 1
+			- EXPrewardforcrafting - 75
+			- CraftAmount - 1
+		- GoblinSnacks:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - Ham
+			- Item2 - GreenSlime
+			- Item3 - Weeds
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 3
+			- QtyReqItem3 - 1
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 15
+			- CraftAmount - 1
+		- SlimeIngot:
+			- CraftingType - CraftingTypes::NewEnumerator4
+			- Item1 - GreenSlime
+			- Item2 - null
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 5
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 5
+			- CraftAmount - 1
+		- PoisonGrenade:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - Stone
+			- Item2 - GreenSlime
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 5
+			- CraftAmount - 1
+		- ExplosiveGrenade:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - Stone
+			- Item2 - Blastpowder
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 3
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 5
+			- CraftAmount - 1
+		- Blastpowder:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - Blaststone
+			- Item2 - null
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 5
+			- CraftAmount - 5
+		- PackOfNails:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - IronIngot
+			- Item2 - null
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 5
+			- CraftAmount - 10
+		- SpikeGrenade:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - ExplosiveGrenade
+			- Item2 - PackOfNails
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 15
+			- CraftAmount - 1
+		- IronFlintlockPistol:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - IronIngot
+			- Item2 - NutsAndBolts
+			- Item3 - Trigger
+			- Item4 - Birch
+			- QtyReqItem1 - 3
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 1
+			- QtyReqItem4 - 1
+			- EXPrewardforcrafting - 50
+			- CraftAmount - 1
+		- CopperDagger:
+			- CraftingType - CraftingTypes::NewEnumerator0
+			- Item1 - CopperIngot
+			- Item2 - Pine
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 5
+			- CraftAmount - 1
+		- CopperBattleaxe:
+			- CraftingType - CraftingTypes::NewEnumerator0
+			- Item1 - CopperIngot
+			- Item2 - Pine
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 4
+			- QtyReqItem2 - 3
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 20
+			- CraftAmount - 1
+		- CopperClaymore:
+			- CraftingType - CraftingTypes::NewEnumerator0
+			- Item1 - CopperIngot
+			- Item2 - Pine
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 3
+			- QtyReqItem2 - 3
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 15
+			- CraftAmount - 1
+		- CopperShortsword:
+			- CraftingType - CraftingTypes::NewEnumerator0
+			- Item1 - CopperIngot
+			- Item2 - Pine
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 2
+			- QtyReqItem2 - 2
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 10
+			- CraftAmount - 1
+		- CopperRapier:
+			- CraftingType - CraftingTypes::NewEnumerator0
+			- Item1 - CopperIngot
+			- Item2 - Pine
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 2
+			- QtyReqItem2 - 2
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 10
+			- CraftAmount - 1
+		- CopperThrowingAxe:
+			- CraftingType - CraftingTypes::NewEnumerator0
+			- Item1 - CopperIngot
+			- Item2 - Pine
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 2
+			- QtyReqItem2 - 2
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 10
+			- CraftAmount - 1
+		- CopperUltrasword:
+			- CraftingType - CraftingTypes::NewEnumerator0
+			- Item1 - CopperIngot
+			- Item2 - Pine
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 5
+			- QtyReqItem2 - 3
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 25
+			- CraftAmount - 1
+		- StandardIronDaggers:
+			- CraftingType - CraftingTypes::NewEnumerator0
+			- Item1 - IronIngot
+			- Item2 - Pine
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 10
+			- CraftAmount - 1
+		- IronShortspear:
+			- CraftingType - CraftingTypes::NewEnumerator0
+			- Item1 - IronIngot
+			- Item2 - Pine
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 2
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 15
+			- CraftAmount - 1
+		- CopperShortspear:
+			- CraftingType - CraftingTypes::NewEnumerator0
+			- Item1 - CopperIngot
+			- Item2 - Pine
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 2
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 10
+			- CraftAmount - 1
+		- Molasses:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - Sugar
+			- Item2 - Sugar
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 0
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 0
+			- CraftAmount - 0
+		- SaltedMinitrout:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - GreyMinitrout
+			- Item2 - Salt
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 10
+			- CraftAmount - 0
+		- BasicStew:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - Carrot
+			- Item2 - Potato
+			- Item3 - Cabbage
+			- Item4 - null
+			- QtyReqItem1 - 0
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 0
+			- CraftAmount - 0
+		- LeftoverSaltyStew:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - BasicStew
+			- Item2 - Salt
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 0
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 0
+			- CraftAmount - 0
+		- SaltyStew:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - Carrot
+			- Item2 - Potato
+			- Item3 - Cabbage
+			- Item4 - Salt
+			- QtyReqItem1 - 0
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 0
+			- CraftAmount - 0
+		- Bread:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - Flour
+			- Item2 - Flour
+			- Item3 - Flour
+			- Item4 - Flour
+			- QtyReqItem1 - 0
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 0
+			- CraftAmount - 0
+		- Flour:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - Wheat
+			- Item2 - Wheat
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 0
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 0
+			- CraftAmount - 0
+		- CarrotCake:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - Carrot
+			- Item2 - Bread
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 0
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 0
+			- CraftAmount - 0
+		- SweetCarrotCake:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - Carrot
+			- Item2 - Bread
+			- Item3 - Sugar
+			- Item4 - null
+			- QtyReqItem1 - 0
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 0
+			- CraftAmount - 0
+		- PotatoBread:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - Bread
+			- Item2 - Potato
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 0
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 0
+			- CraftAmount - 0
+		- DruidsStew:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - DruidsightCap
+			- Item2 - DruidsightCap
+			- Item3 - LoveMeNotFlower
+			- Item4 - LoveMeNotFlower
+			- QtyReqItem1 - 0
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 0
+			- CraftAmount - 0
+		- VenisonSkewer:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - Venison
+			- Item2 - Onion
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 0
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 0
+			- CraftAmount - 0
+		- BasicWine:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - Grapes
+			- Item2 - Grapes
+			- Item3 - Grapes
+			- Item4 - Grapes
+			- QtyReqItem1 - 0
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 0
+			- CraftAmount - 0
+		- DessertWine:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - BasicWine
+			- Item2 - Sugar
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 0
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 0
+			- CraftAmount - 0
+		- SauteedCabbage:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - Cabbage
+			- Item2 - null
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 0
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 0
+			- CraftAmount - 0
+		- ApplePie:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - Bread
+			- Item2 - Apple
+			- Item3 - Apple
+			- Item4 - Apple
+			- QtyReqItem1 - 0
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 0
+			- CraftAmount - 0
+		- Muffin:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - Bread
+			- Item2 - Sugar
+			- Item3 - Cherries
+			- Item4 - null
+			- QtyReqItem1 - 0
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 0
+			- CraftAmount - 0
+		- CherryPie:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - Cherries
+			- Item2 - Cherries
+			- Item3 - Cherries
+			- Item4 - Bread
+			- QtyReqItem1 - 0
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 0
+			- CraftAmount - 0
+		- GlazedDonut:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - Bread
+			- Item2 - Sugar
+			- Item3 - Sugar
+			- Item4 - null
+			- QtyReqItem1 - 0
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 0
+			- CraftAmount - 0
+		- SmallGryoscopicStabliizer:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - CopperIngot
+			- Item2 - NutsAndBolts
+			- Item3 - IronIngot
+			- Item4 - null
+			- QtyReqItem1 - 5
+			- QtyReqItem2 - 5
+			- QtyReqItem3 - 1
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 50
+			- CraftAmount - 1
+		- SmallPropeller:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - CopperIngot
+			- Item2 - IronIngot
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 3
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 30
+			- CraftAmount - 1
+		- Helilight:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - NutsAndBolts
+			- Item2 - Pine
+			- Item3 - SmallPropeller
+			- Item4 - SmallGryoscopicStabilizer
+			- QtyReqItem1 - 3
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 1
+			- QtyReqItem4 - 1
+			- EXPrewardforcrafting - 150
+			- CraftAmount - 1
+		- OreIdentificiationDrone:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - SmallPropeller
+			- Item2 - NutsAndBolts
+			- Item3 - SmallGryoscopicStabilizer
+			- Item4 - MagneticCoil
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 3
+			- QtyReqItem3 - 1
+			- QtyReqItem4 - 1
+			- EXPrewardforcrafting - 200
+			- CraftAmount - 1
+		- Spring:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - CopperIngot
+			- Item2 - null
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 15
+			- CraftAmount - 5
+		- MagneticCoil:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - Spring
+			- Item2 - IronIngot
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 20
+			- CraftAmount - 1
+		- Blastmine:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - CopperIngot
+			- Item2 - NutsAndBolts
+			- Item3 - Blaststone
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 2
+			- QtyReqItem3 - 1
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 15
+			- CraftAmount - 1
+		- DoubleBarrelCopperRifle:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - CopperIngot
+			- Item2 - NutsAndBolts
+			- Item3 - Pine
+			- Item4 - Trigger
+			- QtyReqItem1 - 5
+			- QtyReqItem2 - 5
+			- QtyReqItem3 - 2
+			- QtyReqItem4 - 1
+			- EXPrewardforcrafting - 150
+			- CraftAmount - 1
+		- CopperSniperRifle:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - CopperIngot
+			- Item2 - Pine
+			- Item3 - Trigger
+			- Item4 - MagnifyingLens
+			- QtyReqItem1 - 5
+			- QtyReqItem2 - 2
+			- QtyReqItem3 - 1
+			- QtyReqItem4 - 2
+			- EXPrewardforcrafting - 175
+			- CraftAmount - 1
+		- IronBlunderPistol:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - IronIngot
+			- Item2 - NutsAndBolts
+			- Item3 - Birch
+			- Item4 - Trigger
+			- QtyReqItem1 - 2
+			- QtyReqItem2 - 2
+			- QtyReqItem3 - 1
+			- QtyReqItem4 - 1
+			- EXPrewardforcrafting - 75
+			- CraftAmount - 1
+		- CopperPistolDrone:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - CopperFlintlockPistol
+			- Item2 - SmallGryoscopicStabilizer
+			- Item3 - SmallPropeller
+			- Item4 - MagnifyingLens
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 1
+			- QtyReqItem4 - 1
+			- EXPrewardforcrafting - 175
+			- CraftAmount - 1
+		- SparkPlug:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - IronIngot
+			- Item2 - Sparkstone
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 2
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 25
+			- CraftAmount - 1
+		- CombustionEngine:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - IronIngot
+			- Item2 - SparkPlug
+			- Item3 - Blastpowder
+			- Item4 - Spring
+			- QtyReqItem1 - 5
+			- QtyReqItem2 - 3
+			- QtyReqItem3 - 10
+			- QtyReqItem4 - 5
+			- EXPrewardforcrafting - 150
+			- CraftAmount - 1
+		- AutonomousBot:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - Ash
+			- Item2 - Wheel
+			- Item3 - MagneticCoil
+			- Item4 - CombustionEngine
+			- QtyReqItem1 - 5
+			- QtyReqItem2 - 4
+			- QtyReqItem3 - 1
+			- QtyReqItem4 - 1
+			- EXPrewardforcrafting - 250
+			- CraftAmount - 1
+		- Wheel:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - Pine
+			- Item2 - NutsAndBolts
+			- Item3 - CopperIngot
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 1
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 25
+			- CraftAmount - 1
+		- BarrelMobile:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - Ash
+			- Item2 - NutsAndBolts
+			- Item3 - CombustionEngine
+			- Item4 - Wheel
+			- QtyReqItem1 - 10
+			- QtyReqItem2 - 10
+			- QtyReqItem3 - 1
+			- QtyReqItem4 - 4
+			- EXPrewardforcrafting - 300
+			- CraftAmount - 1
+		- CopperAutoTurret:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - CopperFlintlockPistol
+			- Item2 - IronIngot
+			- Item3 - Spring
+			- Item4 - MagneticCoil
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 2
+			- QtyReqItem3 - 1
+			- QtyReqItem4 - 1
+			- EXPrewardforcrafting - 75
+			- CraftAmount - 1
+		- Springboard:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - Pine
+			- Item2 - Spring
+			- Item3 - NutsAndBolts
+			- Item4 - null
+			- QtyReqItem1 - 5
+			- QtyReqItem2 - 3
+			- QtyReqItem3 - 1
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 35
+			- CraftAmount - 1
+		- SpringheelBoots:
+			- CraftingType - CraftingTypes::NewEnumerator5
+			- Item1 - Foot
+			- Item2 - Spring
+			- Item3 - NutsAndBolts
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 4
+			- QtyReqItem3 - 4
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 50
+			- CraftAmount - 1
+		- CreamyCoffee:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - CupOfCoffee
+			- Item2 - Milk
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 0
+			- CraftAmount - 1
+		- CookedHerring:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - CommonHerring
+			- Item2 - null
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 0
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 0
+			- CraftAmount - 1
+		- HamSandwich:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - Ham
+			- Item2 - Bread
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 0
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 0
+			- CraftAmount - 1
+		- Butter:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - Milk
+			- Item2 - null
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 0
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 0
+			- CraftAmount - 0
+		- FishSandwich:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - CookedMinitrout
+			- Item2 - Bread
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 0
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 0
+			- CraftAmount - 0
+		- BlockOfCheese:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - Milk
+			- Item2 - Milk
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 0
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 0
+			- CraftAmount - 0
+		- CheeseMelt:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - BlockOfCheese
+			- Item2 - Bread
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 0
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 0
+			- CraftAmount - 0
+		- GarlicBread:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - Apple1
+			- Item2 - Bread
+			- Item3 - Butter
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 1
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 25
+			- CraftAmount - 0
+		- BakedPotato:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - Potato
+			- Item2 - Butter
+			- Item3 - Salt
+			- Item4 - null
+			- QtyReqItem1 - 0
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 0
+			- CraftAmount - 0
+		- SilverIngot:
+			- CraftingType - CraftingTypes::NewEnumerator4
+			- Item1 - SilverOre
+			- Item2 - ChunkOfCoal
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 3
+			- QtyReqItem2 - 3
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 10
+			- CraftAmount - 1
+		- GoldIngot:
+			- CraftingType - CraftingTypes::NewEnumerator4
+			- Item1 - GoldOore
+			- Item2 - ChunkOfCoal
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 3
+			- QtyReqItem2 - 3
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 15
+			- CraftAmount - 1
+		- VenisonSandwich:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - Bread
+			- Item2 - Venison
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 20
+			- CraftAmount - 1
+		- FriedChicken:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - ChickenMeat
+			- Item2 - Bread
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 20
+			- CraftAmount - 1
+		- VenisonStew:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - Venison
+			- Item2 - null
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 20
+			- CraftAmount - 1
+		- HamStew:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - Ham
+			- Item2 - null
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 10
+			- CraftAmount - 1
+		- PotatoStew:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - Potato
+			- Item2 - Potato
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 15
+			- CraftAmount - 1
+		- ShrimpSkewer:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - VioletShrimp
+			- Item2 - null
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 0
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 15
+			- CraftAmount - 1
+		- MinitroutSandwich:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - GreyMinitrout
+			- Item2 - Bread
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 20
+			- CraftAmount - 1
+		- HoneyBread:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - Bread
+			- Item2 - Honey
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 20
+			- CraftAmount - 1
+		- RedWranglerSandwich:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - Bread
+			- Item2 - RedWrangler
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 25
+			- CraftAmount - 1
+		- CheesyWrangler:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - RedWrangler
+			- Item2 - BlockOfCheese
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 25
+			- CraftAmount - 1
+		- CheesyMinitrout:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - GreyMinitrout
+			- Item2 - BlockOfCheese
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 15
+			- CraftAmount - 1
+		- GildedCoffee:
+			- CraftingType - CraftingTypes::NewEnumerator6
+			- Item1 - Coffee
+			- Item2 - Coffee
+			- Item3 - Coffee
+			- Item4 - GildedBoletus
+			- QtyReqItem1 - 1
+			- QtyReqItem2 - 1
+			- QtyReqItem3 - 1
+			- QtyReqItem4 - 1
+			- EXPrewardforcrafting - 25
+			- CraftAmount - 1
+		- SlimeMetalDaggers:
+			- CraftingType - CraftingTypes::NewEnumerator0
+			- Item1 - GreenSlimeIngot
+			- Item2 - IronIngot
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 3
+			- QtyReqItem2 - 2
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 25
+			- CraftAmount - 1
+		- SlimeMetalShortsword:
+			- CraftingType - CraftingTypes::NewEnumerator0
+			- Item1 - GreenSlimeIngot
+			- Item2 - IronIngot
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 5
+			- QtyReqItem2 - 3
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 30
+			- CraftAmount - 1
+		- SlimeMetalThrowingAxe:
+			- CraftingType - CraftingTypes::NewEnumerator0
+			- Item1 - GreenSlimeIngot
+			- Item2 - IronIngot
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 5
+			- QtyReqItem2 - 3
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 30
+			- CraftAmount - 1
+		- SlimeMetalUltrasword:
+			- CraftingType - CraftingTypes::NewEnumerator0
+			- Item1 - GreenSlimeIngot
+			- Item2 - IronIngot
+			- Item3 - null
+			- Item4 - null
+			- QtyReqItem1 - 10
+			- QtyReqItem2 - 5
+			- QtyReqItem3 - 0
+			- QtyReqItem4 - 0
+			- EXPrewardforcrafting - 45
+			- CraftAmount - 1
+
+# Item Rarity
+Path: DataTable /Game/Blueprints/Item_Rarity_DataTable.Item_Rarity_DataTable
+
+	- Datas:
+		- EtherealOil:
+			- Item - EtherealOil
+			- Rarity - 3
+		- SpiritEssence:
+			- Item - SpiritEssence
+			- Rarity - 2
+		- HumanBones:
+			- Item - Human
+			- Rarity - 1
+		- HumanTooth:
+			- Item - HumanTooth
+			- Rarity - 1
+		- DeathSeal:
+			- Item - DeathSeal
+			- Rarity - 5
+		- BoneDust:
+			- Item - BoneDust
+			- Rarity - 1
+		- Skull:
+			- Item - Skull
+			- Rarity - 1
+		- PreachersGem:
+			- Item - PreachersGem
+			- Rarity - 4
+		- DivineFavor:
+			- Item - DivineFavor
+			- Rarity - 3
+		- BronzeKey:
+			- Item - BronzeKey
+			- Rarity - 3
+		- BronzeDagger:
+			- Item - BronzeDagger
+			- Rarity - 1
+
+# All Achievements
+Path: DataTable /Game/BloodlinesAlpha/UI/CharacterSheet/AllAchievements_DataTable.AllAchievements_DataTable
+
+	- Datas:
+		- TreeChopper:
+			- ID - Trees Chopped
+			- DisplayName - Swing, Chop!
+			- Description - Chop down your first tree
+			- RequiredProgress - 1
+			- EXPReward - 10
+			- GoldReward - 15
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- TreeChopper2:
+			- ID - Trees Chopped
+			- DisplayName - Novice Lumberjack
+			- Description - Chop down 15 trees
+			- RequiredProgress - 15
+			- EXPReward - 25
+			- GoldReward - 30
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- TreeChopper3:
+			- ID - Trees Chopped
+			- DisplayName - Treesmacker
+			- Description - Chop down 30 trees
+			- RequiredProgress - 30
+			- EXPReward - 35
+			- GoldReward - 60
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- TreeChopper4:
+			- ID - Trees Chopped
+			- DisplayName - Apprentice Lumberjack
+			- Description - Chop down 50 trees
+			- RequiredProgress - 50
+			- EXPReward - 50
+			- GoldReward - 75
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- TreeChopper5:
+			- ID - Trees Chopped
+			- DisplayName - Woodcutter
+			- Description - Chop down 75 trees
+			- RequiredProgress - 75
+			- EXPReward - 75
+			- GoldReward - 100
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- TreeChopper6:
+			- ID - Trees Chopped
+			- DisplayName - Journeyman Lumberjack
+			- Description - Chop down 100 trees
+			- RequiredProgress - 100
+			- EXPReward - 100
+			- GoldReward - 150
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- TreeChopper7:
+			- ID - Trees Chopped
+			- DisplayName - Treefeller
+			- Description - Chop down 125 trees
+			- RequiredProgress - 125
+			- EXPReward - 135
+			- GoldReward - 200
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- TreeChopper8:
+			- ID - Trees Chopped
+			- DisplayName - TIMBER!
+			- Description - Chop down 150 trees
+			- RequiredProgress - 150
+			- EXPReward - 100
+			- GoldReward - 225
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- TreeChopper9:
+			- ID - Trees Chopped
+			- DisplayName - Barksplinter
+			- Description - Chop down 200 trees
+			- RequiredProgress - 200
+			- EXPReward - 150
+			- GoldReward - 250
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- TreeChopper10:
+			- ID - Trees Chopped
+			- DisplayName - Proficient Lumberjack
+			- Description - Chop down 250 trees
+			- RequiredProgress - 250
+			- EXPReward - 175
+			- GoldReward - 275
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- TreeChopper11:
+			- ID - Trees Chopped
+			- DisplayName - Branchsplitter
+			- Description - Chop down 300 trees
+			- RequiredProgress - 300
+			- EXPReward - 200
+			- GoldReward - 300
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- TreeChopper12:
+			- ID - Trees Chopped
+			- DisplayName - Loghauler
+			- Description - Chop down 350 trees
+			- RequiredProgress - 350
+			- EXPReward - 235
+			- GoldReward - 315
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- TreeChopper13:
+			- ID - Trees Chopped
+			- DisplayName - Timbercaller
+			- Description - Chop down 400 trees
+			- RequiredProgress - 400
+			- EXPReward - 350
+			- GoldReward - 330
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- TreeChopper14:
+			- ID - Trees Chopped
+			- DisplayName - Woodheart
+			- Description - Chop down 450 trees
+			- RequiredProgress - 450
+			- EXPReward - 350
+			- GoldReward - 330
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- TreeChopper15:
+			- ID - Trees Chopped
+			- DisplayName - True Lumberjack
+			- Description - Chop down 500 trees
+			- RequiredProgress - 500
+			- EXPReward - 400
+			- GoldReward - 350
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- MushroomPicker:
+			- ID - Mushrooms Picked
+			- DisplayName - My First Mushroom
+			- Description - Pick your first mushroom
+			- RequiredProgress - 1
+			- EXPReward - 10
+			- GoldReward - 15
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- MushroomPicker2:
+			- ID - Mushrooms Picked
+			- DisplayName - Foraging Fungus
+			- Description - Pick 10 mushrooms
+			- RequiredProgress - 10
+			- EXPReward - 25
+			- GoldReward - 30
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- MushroomPicker3:
+			- ID - Mushrooms Picked
+			- DisplayName - Trifle of Truffles
+			- Description - Pick 25 mushrooms
+			- RequiredProgress - 50
+			- EXPReward - 35
+			- GoldReward - 75
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- MushroomPicker4:
+			- ID - Mushrooms Picked
+			- DisplayName - Toting Toadstools
+			- Description - Pick 50 mushrooms
+			- RequiredProgress - 50
+			- EXPReward - 45
+			- GoldReward - 85
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- MushroomPicker5:
+			- ID - Mushrooms Picked
+			- DisplayName - Bursting with Boletes
+			- Description - Pick 75 mushrooms
+			- RequiredProgress - 75
+			- EXPReward - 50
+			- GoldReward - 100
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- MushroomPicker6:
+			- ID - Mushrooms Picked
+			- DisplayName - Sporting Spores
+			- Description - Pick 100 mushrooms
+			- RequiredProgress - 100
+			- EXPReward - 65
+			- GoldReward - 125
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- MushroomPicker7:
+			- ID - Mushrooms Picked
+			- DisplayName - Flingin' Fungi
+			- Description - Pick 150 mushrooms
+			- RequiredProgress - 150
+			- EXPReward - 80
+			- GoldReward - 150
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- MushroomPicker8:
+			- ID - Mushrooms Picked
+			- DisplayName - Mastering Mushrooms
+			- Description - Pick 200 mushrooms
+			- RequiredProgress - 200
+			- EXPReward - 100
+			- GoldReward - 175
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- MushroomPicker9:
+			- ID - Mushrooms Picked
+			- DisplayName - Mastering Mycology
+			- Description - Pick 200 mushrooms
+			- RequiredProgress - 200
+			- EXPReward - 125
+			- GoldReward - 200
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Mushroompicker10:
+			- ID - Mushrooms Picked
+			- DisplayName - Mycologist
+			- Description - Pick 300 mushrooms
+			- RequiredProgress - 300
+			- EXPReward - 200
+			- GoldReward - 250
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Jumping:
+			- ID - Jumping
+			- DisplayName - Boing!
+			- Description - Jump 10 times
+			- RequiredProgress - 10
+			- EXPReward - 5
+			- GoldReward - 5
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Jumping_1:
+			- ID - Jumping
+			- DisplayName - Strong Legs
+			- Description - Jump 25 times
+			- RequiredProgress - 25
+			- EXPReward - 10
+			- GoldReward - 8
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Jumping_2:
+			- ID - Jumping
+			- DisplayName - Hurdler
+			- Description - Jump 50 times
+			- RequiredProgress - 50
+			- EXPReward - 15
+			- GoldReward - 10
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Jumping_3:
+			- ID - Jumping
+			- DisplayName - Jumper
+			- Description - Jump 100 times
+			- RequiredProgress - 100
+			- EXPReward - 20
+			- GoldReward - 15
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Jumping_4:
+			- ID - Jumping
+			- DisplayName - Springfoot
+			- Description - Jump 150 times
+			- RequiredProgress - 150
+			- EXPReward - 25
+			- GoldReward - 20
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Jumping_5:
+			- ID - Jumping
+			- DisplayName - Leapin'
+			- Description - Jump 200 times
+			- RequiredProgress - 200
+			- EXPReward - 30
+			- GoldReward - 25
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Jumping_6:
+			- ID - Jumping
+			- DisplayName - My Upstairs Neighbors
+			- Description - Jump 300 times
+			- RequiredProgress - 300
+			- EXPReward - 50
+			- GoldReward - 35
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Jumping_7:
+			- ID - Jumping
+			- DisplayName - Leapmaster
+			- Description - Jump 400 times
+			- RequiredProgress - 400
+			- EXPReward - 75
+			- GoldReward - 50
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Jumping_8:
+			- ID - Jumping
+			- DisplayName - Hater-of-Ground
+			- Description - Jump 500 times
+			- RequiredProgress - 500
+			- EXPReward - 100
+			- GoldReward - 75
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Jumping_9:
+			- ID - Jumping
+			- DisplayName - Airtime!
+			- Description - Jump 700 times
+			- RequiredProgress - 700
+			- EXPReward - 125
+			- GoldReward - 100
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Jumping_10:
+			- ID - Jumping
+			- DisplayName - Master of Jumps
+			- Description - Jump 1000 times
+			- RequiredProgress - 1000
+			- EXPReward - 350
+			- GoldReward - 500
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Mining_Basic:
+			- ID - Mining_Basic
+			- DisplayName - Pick and Stone
+			- Description - Mine your first outcrop
+			- RequiredProgress - 1
+			- EXPReward - 5
+			- GoldReward - 10
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Mining_Basic_1:
+			- ID - Mining_Basic
+			- DisplayName - Split Stone!
+			- Description - Mine 10 outcrops
+			- RequiredProgress - 10
+			- EXPReward - 15
+			- GoldReward - 15
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Mining_Basic_2:
+			- ID - Mining_Basic
+			- DisplayName - Heigh Ho!
+			- Description - Mine 25 outcrops
+			- RequiredProgress - 25
+			- EXPReward - 25
+			- GoldReward - 20
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Mining_Basic_3:
+			- ID - Mining_Basic
+			- DisplayName - Ore Galore
+			- Description - Mine 50 outcrops
+			- RequiredProgress - 50
+			- EXPReward - 35
+			- GoldReward - 25
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Mining_Basic_4:
+			- ID - Mining_Basic
+			- DisplayName - Stonesparks
+			- Description - Mine 75 outcrops
+			- RequiredProgress - 75
+			- EXPReward - 50
+			- GoldReward - 35
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Mining_Basic_5:
+			- ID - Mining_Basic
+			- DisplayName - From the Earth
+			- Description - Mine 100 outcrops
+			- RequiredProgress - 100
+			- EXPReward - 75
+			- GoldReward - 45
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Mining_Basic_6:
+			- ID - Mining_Basic
+			- DisplayName - Rockhauler
+			- Description - Mine 150 outcrops
+			- RequiredProgress - 150
+			- EXPReward - 100
+			- GoldReward - 75
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Goblin_Killing:
+			- ID - Goblin Killing
+			- DisplayName - Pathetic Beasts
+			- Description - Kill 5 Goblins
+			- RequiredProgress - 5
+			- EXPReward - 15
+			- GoldReward - 10
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Goblin_Killing_1:
+			- ID - Goblin Killing
+			- DisplayName - Dealer of Goblins
+			- Description - Kill 15 Goblins
+			- RequiredProgress - 15
+			- EXPReward - 25
+			- GoldReward - 15
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Goblin_Killing_2:
+			- ID - Goblin Killing
+			- DisplayName - Gob Gobbler
+			- Description - Kill 30 Goblins
+			- RequiredProgress - 30
+			- EXPReward - 35
+			- GoldReward - 20
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Goblin_Killing_3:
+			- ID - Goblin Killing
+			- DisplayName - 50 Dead Goblins
+			- Description - Kill 50 Goblins
+			- RequiredProgress - 50
+			- EXPReward - 45
+			- GoldReward - 30
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Goblin_Killing_4:
+			- ID - Goblin Killing
+			- DisplayName - Green Pests
+			- Description - Kill 75 Goblins
+			- RequiredProgress - 75
+			- EXPReward - 55
+			- GoldReward - 45
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Goblin_Killing_5:
+			- ID - Goblin Killing
+			- DisplayName - Cut Them Down
+			- Description - Kill 100 Goblins
+			- RequiredProgress - 100
+			- EXPReward - 80
+			- GoldReward - 60
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Drunk_1:
+			- ID - Time Spent Drunk
+			- DisplayName - A Slight Buzz
+			- Description - Has spent 10 seconds being drunk
+			- RequiredProgress - 10
+			- EXPReward - 5
+			- GoldReward - 3
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Drunk_2:
+			- ID - Time Spent Drunk
+			- DisplayName - I Think I Can Feel it
+			- Description - Has spent 30 seconds being drunk
+			- RequiredProgress - 30
+			- EXPReward - 5
+			- GoldReward - 3
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Drunk_3:
+			- ID - Time Spent Drunk
+			- DisplayName - It's Starting To Hit Me
+			- Description - Has spent a minute being drunk
+			- RequiredProgress - 60
+			- EXPReward - 5
+			- GoldReward - 3
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Drunk_4:
+			- ID - Time Spent Drunk
+			- DisplayName - Room Is Spinning
+			- Description - Has spent 2 minutes being drunk
+			- RequiredProgress - 120
+			- EXPReward - 5
+			- GoldReward - 3
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Drunk_5:
+			- ID - Time Spent Drunk
+			- DisplayName - Stumblin'
+			- Description - Has spent 5 minutes being drunk
+			- RequiredProgress - 300
+			- EXPReward - 5
+			- GoldReward - 3
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Drunk_6:
+			- ID - Time Spent Drunk
+			- DisplayName - Blackout
+			- Description - Has spent 10 minutes being drunk
+			- RequiredProgress - 600
+			- EXPReward - 5
+			- GoldReward - 3
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Drunk_7:
+			- ID - Time Spent Drunk
+			- DisplayName - Where Am I?
+			- Description - Has spent 15 minutes being drunk
+			- RequiredProgress - 900
+			- EXPReward - 5
+			- GoldReward - 3
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Drunk_8:
+			- ID - Time Spent Drunk
+			- DisplayName - *Hic*
+			- Description - Has spent 20 minutes being drunk
+			- RequiredProgress - 1200
+			- EXPReward - 5
+			- GoldReward - 3
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Drunk_9:
+			- ID - Time Spent Drunk
+			- DisplayName - The Blank Stare
+			- Description - Has spent 25 minutes being drunk
+			- RequiredProgress - 1500
+			- EXPReward - 5
+			- GoldReward - 3
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Drunk_10:
+			- ID - Time Spent Drunk
+			- DisplayName - A True Alcoholic
+			- Description - Has spent 30 minutes being drunk
+			- RequiredProgress - 1800
+			- EXPReward - 5
+			- GoldReward - 3
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Yoink!:
+			- ID - Pockets Picked
+			- DisplayName - Yoink!
+			- Description - Pick your first pocket
+			- RequiredProgress - 1
+			- EXPReward - 25
+			- GoldReward - 15
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- FaeRescued_1:
+			- ID - Fae Rescued
+			- DisplayName - Helping Hand
+			- Description - Rescue a Fae
+			- RequiredProgress - 1
+			- EXPReward - 50
+			- GoldReward - 25
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- FishCaught:
+			- ID - FishCaught
+			- DisplayName - Reel It In!
+			- Description - Catch your first fish
+			- RequiredProgress - 1
+			- EXPReward - 15
+			- GoldReward - 25
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- FishCaught1:
+			- ID - FishCaught
+			- DisplayName - Splish Splash
+			- Description - Catch a total of 5 fish
+			- RequiredProgress - 5
+			- EXPReward - 25
+			- GoldReward - 35
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- FishCaught2:
+			- ID - FishCaught
+			- DisplayName - Fin of the Fish
+			- Description - Catch a total of 15 fish
+			- RequiredProgress - 15
+			- EXPReward - 50
+			- GoldReward - 65
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- FishCaught3:
+			- ID - FishCaught
+			- DisplayName - Beginner Fisherman
+			- Description - Catch a total of 30 fish
+			- RequiredProgress - 30
+			- EXPReward - 100
+			- GoldReward - 150
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Climbing1:
+			- ID - Climbing
+			- DisplayName - Hang on!
+			- Description - Climb a total of 10 meters
+			- RequiredProgress - 10
+			- EXPReward - 10
+			- GoldReward - 15
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Climbing2:
+			- ID - Climbing
+			- DisplayName - Sweaty Palms
+			- Description - Climb a total of 25 meters
+			- RequiredProgress - 25
+			- EXPReward - 20
+			- GoldReward - 30
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Climbing3:
+			- ID - Climbing
+			- DisplayName - Don't Look Down!
+			- Description - Climb a total of 50 meters
+			- RequiredProgress - 50
+			- EXPReward - 30
+			- GoldReward - 40
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Climbing4:
+			- ID - Climbing
+			- DisplayName - Stonegrip
+			- Description - Climb a total of 75 meters
+			- RequiredProgress - 75
+			- EXPReward - 45
+			- GoldReward - 60
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Climbing5:
+			- ID - Climbing
+			- DisplayName - 100 Meter Mark!
+			- Description - Climb a total of 100 meters
+			- RequiredProgress - 100
+			- EXPReward - 75
+			- GoldReward - 100
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Running1:
+			- ID - Running
+			- DisplayName - Cardio Time!
+			- Description - Run a total of 15 meters
+			- RequiredProgress - 15
+			- EXPReward - 10
+			- GoldReward - 5
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Runeword_Translated1:
+			- ID - Runeword
+			- DisplayName - Deciphered
+			- Description - Translate your first Runeword
+			- RequiredProgress - 1
+			- EXPReward - 15
+			- GoldReward - 10
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Runeword_Translated2:
+			- ID - Runeword
+			- DisplayName - Transliteration
+			- Description - Translate a total of 5 Runewords
+			- RequiredProgress - 5
+			- EXPReward - 20
+			- GoldReward - 15
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- TimeSpentFalling1:
+			- ID - TimeSpentFalling
+			- DisplayName - Look Out Below!
+			- Description - Fall for a total of 5 seconds
+			- RequiredProgress - 5
+			- EXPReward - 10
+			- GoldReward - 5
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- TimeSpentFalling2:
+			- ID - TimeSpentFalling
+			- DisplayName - Airborne!
+			- Description - Fall for a toal of 15 seconds
+			- RequiredProgress - 15
+			- EXPReward - 15
+			- GoldReward - 10
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- TimeSpentFalling3:
+			- ID - TimeSpentFalling
+			- DisplayName - Long Way Down
+			- Description - Fall for a total of 30 seconds
+			- RequiredProgress - 30
+			- EXPReward - 20
+			- GoldReward - 15
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- DaggerKills1:
+			- ID - Dagger Kills
+			- DisplayName - Tools of an Assassin
+			- Description - Kill an enemy with daggers.
+			- RequiredProgress - 1
+			- EXPReward - 10
+			- GoldReward - 5
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Running2:
+			- ID - Running
+			- DisplayName - 100m Sprint
+			- Description - Run a total of 100 meters
+			- RequiredProgress - 100
+			- EXPReward - 15
+			- GoldReward - 10
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Running3:
+			- ID - Running
+			- DisplayName - 300m mark
+			- Description - Run a total of 300 meters
+			- RequiredProgress - 300
+			- EXPReward - 20
+			- GoldReward - 15
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Running4:
+			- ID - Running
+			- DisplayName - 500m mark
+			- Description - Run a total of 500 meters
+			- RequiredProgress - 500
+			- EXPReward - 25
+			- GoldReward - 20
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Running5:
+			- ID - Running
+			- DisplayName - 1000m mark
+			- Description - Run a total of 1000 meters
+			- RequiredProgress - 1000
+			- EXPReward - 30
+			- GoldReward - 25
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Running6:
+			- ID - Running
+			- DisplayName - 1500m mark
+			- Description - Run a total of 1500 meters
+			- RequiredProgress - 1500
+			- EXPReward - 40
+			- GoldReward - 35
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Running7:
+			- ID - Running
+			- DisplayName - 2500m mark
+			- Description - Run a total of 2500 meters
+			- RequiredProgress - 2500
+			- EXPReward - 50
+			- GoldReward - 40
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Running8:
+			- ID - Running
+			- DisplayName - 5000m mark
+			- Description - Run a total of 5000 meters
+			- RequiredProgress - 5000
+			- EXPReward - 65
+			- GoldReward - 55
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Running9:
+			- ID - Running
+			- DisplayName - 7500m mark
+			- Description - Run a total of 7500 meters
+			- RequiredProgress - 7500
+			- EXPReward - 80
+			- GoldReward - 75
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Running10:
+			- ID - Running
+			- DisplayName - 10,000m mark
+			- Description - Run a total of 10,000 meters
+			- RequiredProgress - 10000
+			- EXPReward - 100
+			- GoldReward - 100
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- RagdollDamage1:
+			- ID - Ragdoll Damage
+			- DisplayName - OUCH!
+			- Description - Recieve a total of 50 damage while ragdolling.
+			- RequiredProgress - 50
+			- EXPReward - 10
+			- GoldReward - 5
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- RagdollDamage2:
+			- ID - Ragdoll Damage
+			- DisplayName - BONK!
+			- Description - Recieve a total of 150 damage while ragdolling.
+			- RequiredProgress - 150
+			- EXPReward - 15
+			- GoldReward - 10
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- RagdollDamage3:
+			- ID - Ragdoll Damage
+			- DisplayName - OOF!
+			- Description - Recieve a total of 300 damage while ragdolling
+			- RequiredProgress - 300
+			- EXPReward - 25
+			- GoldReward - 15
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- RagdollDamage4:
+			- ID - Ragdoll Damage
+			- DisplayName - I Think I Broke Something
+			- Description - Recieve a total of 500 damage while ragdolling
+			- RequiredProgress - 500
+			- EXPReward - 50
+			- GoldReward - 25
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- DestroyGoblinHouse1:
+			- ID - DestroyGoblinHouse
+			- DisplayName - Tear It Down!
+			- Description - Destroy a Goblin house
+			- RequiredProgress - 1
+			- EXPReward - 15
+			- GoldReward - 10
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- DestroyGoblinHouse2:
+			- ID - DestroyGoblinHouse
+			- DisplayName - Domicile Destroyer
+			- Description - Destroy a total of 5 Goblin houses
+			- RequiredProgress - 5
+			- EXPReward - 35
+			- GoldReward - 25
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- DestroyGoblinHouse3:
+			- ID - DestroyGoblinHouse
+			- DisplayName - Tearin' Down the House
+			- Description - Destroy a total of 15 Goblin houses
+			- RequiredProgress - 15
+			- EXPReward - 50
+			- GoldReward - 40
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- SoulfaringNight:
+			- ID - SoulfaringNight
+			- DisplayName - Soulfaring Night
+			- Description - Celebrate Soulfaring Night
+			- RequiredProgress - 1
+			- EXPReward - 250
+			- GoldReward - 150
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- TheTowerOfVelos:
+			- ID - TheTowerOfVelos
+			- DisplayName - The Tower of Velos
+			- Description - Reach the top of the tower of Velos in Velosia.
+			- RequiredProgress - 1
+			- EXPReward - 75
+			- GoldReward - 50
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- AssaultOnTheRotwood:
+			- ID - AssaultOnTheRotwood
+			- DisplayName - Assault on the Rotwood
+			- Description - Fend off the Rotwood Fort attackers!
+			- RequiredProgress - 1
+			- EXPReward - 75
+			- GoldReward - 50
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- BonAppetite!:
+			- ID - BonAppetite!
+			- DisplayName - Bon Appetite!
+			- Description - Cook a high-class meal!
+			- RequiredProgress - 0
+			- EXPReward - 0
+			- GoldReward - 0
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- TheStonesOfParfordLake:
+			- ID - TheStonesOfParfordLake
+			- DisplayName - The Stone of Parford Lake
+			- Description - Discover the secret of the Neteus Stones of Parford Lake
+			- RequiredProgress - 1
+			- EXPReward - 50
+			- GoldReward - 25
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Runereader:
+			- ID - Runereader
+			- DisplayName - Runereader
+			- Description - Correctly translate a runeword in under 10 seconds
+			- RequiredProgress - 1
+			- EXPReward - 25
+			- GoldReward - 25
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Script-Streak:
+			- ID - Script-Streak
+			- DisplayName - Script-Streak
+			- Description - Correctly translate 5 runewords in a row
+			- RequiredProgress - 1
+			- EXPReward - 75
+			- GoldReward - 50
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- FallOffSteps:
+			- ID - FallOffSteps
+			- DisplayName - Look Mom, No Hands!
+			- Description - Ragdoll off the top of the Steps of Esros
+			- RequiredProgress - 1
+			- EXPReward - 50
+			- GoldReward - 25
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- TheStarsAbove:
+			- ID - TheStarsAbove
+			- DisplayName - The Stars Above
+			- Description - Witness a Meteor Storm
+			- RequiredProgress - 0
+			- EXPReward - 25
+			- GoldReward - 15
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- ISwearISawIt!:
+			- ID - ISwearISawIt!
+			- DisplayName - I Swear I Saw it!
+			- Description - Encounter the Ghost of Delvenaugh
+			- RequiredProgress - 1
+			- EXPReward - 150
+			- GoldReward - 50
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- CragBlood:
+			- ID - CragBlood
+			- DisplayName - Crag Blood
+			- Description - Donate Spirit Essence to the Bloodpool at the Molten Crag
+			- RequiredProgress - 1
+			- EXPReward - 50
+			- GoldReward - 50
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- HIKE!:
+			- ID - HIKE!
+			- DisplayName - HIKE!
+			- Description - Dropkick a bird
+			- RequiredProgress - 1
+			- EXPReward - 50
+			- GoldReward - 35
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Hotshot:
+			- ID - Hotshot
+			- DisplayName - Hotshot
+			- Description - Hit a headshot at a distance of at least 150m
+			- RequiredProgress - 1
+			- EXPReward - 100
+			- GoldReward - 50
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- TheDelvenaughTrolls:
+			- ID - TheDelvenaughTrolls
+			- DisplayName - The Delvenaugh Trolls
+			- Description - Kill all of the red hill trolls at the Hills of Delvenaugh
+			- RequiredProgress - 5
+			- EXPReward - 150
+			- GoldReward - 100
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Broadside:
+			- ID - Broadside
+			- DisplayName - Broadside
+			- Description - Destroy an Ethereal Airship
+			- RequiredProgress - 1
+			- EXPReward - 350
+			- GoldReward - 150
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- NutsAndBolts:
+			- ID - NutsAndBolts
+			- DisplayName - Nuts and Bolts
+			- Description - Craft any kind of drone using Engineering Crafting
+			- RequiredProgress - 1
+			- EXPReward - 100
+			- GoldReward - 50
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Gulp!:
+			- ID - Gulp!
+			- DisplayName - Gulp!
+			- Description - Craft a potion that can transform you into a mouse
+			- RequiredProgress - 1
+			- EXPReward - 50
+			- GoldReward - 25
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+		- Scriptkeeper:
+			- ID - Scriptkeeper
+			- DisplayName - Scriptkeeper
+			- Description - Return all the scripts of Velosia
+			- RequiredProgress - 1
+			- EXPReward - 250
+			- GoldReward - 150
+			- SkillRewardSkillRowName - None
+			- SkillClass - null
+			- ItemReward - null
+
+# PresetCalendarEvents
+Path: DataTable /Game/Overworld/OpenWorldAreas/PresetCalendarEvents.PresetCalendarEvents
+
+	- Datas:
+		- TheDayOfTheDruids:
+			- EventName - The Day of the Druids
+			- EventDescription - The Day of the Druids is a annual holiday that is celebrated in Millshade. The day is dedicated to those who use druidic magic to help maintain the balance of nature and helping those in need of healing. Events will be held in the village of Millshade and offer various rewards for those who participate.
+			- DateTime - [object Object]
+			- EventType - CalendarEventType::NewEnumerator7
+			- WorldLocation - WorldLocations::NewEnumerator21
+			- Theme - RepeatableDungeonThemes::NewEnumerator0
+			- NameofRandomCitizen - 
+		- SoulfaringNight:
+			- EventName - Soulfaring Night
+			- EventDescription - On this strange night, the Elderglen Woods seems to collide with the Betwixt Realm, allowing communication with lost souls roaming in the Betwixt planes. Taking advantage of the opportunity, this day has been dedicated to helping lost souls move on to the afterlife. This holiday is regarded as one of, if not the most important holiday of the year. Visit the Elderglen Woods on this day to participate in the event.
+			- DateTime - [object Object]
+			- EventType - CalendarEventType::NewEnumerator7
+			- WorldLocation - WorldLocations::NewEnumerator5
+			- Theme - RepeatableDungeonThemes::NewEnumerator0
+			- NameofRandomCitizen - 
+
+# MountDataTable
+Path: DataTable /Game/BloodlinesAlpha/UI/Inventory/MountDataTable.MountDataTable
+
+	- Datas:
+		- GrayHorse:
+			- Name - Gray Horse
+			- Health - 4500
+			- Stamina - 1350
+			- Damage - 0
+			- Description - A common gray horse. While it doesn't have any special abilities, it makes up for it with pure speed.
+			- SpecialTraits - - High speed
+			- Rarity - 1
+		- Rotboar:
+			- Name - Rotboar
+			- Health - 7500
+			- Stamina - 1000
+			- Damage - 100
+			- Description - A tamed Rotboar. Ferocious and strong, this Rotboar can take a beating and deal some damage by ramming into enemies!
+			- SpecialTraits - - High health, - Strong ram attack
+			- Rarity - 1
+		- Ogre:
+			- Name - Ogre
+			- Health - 15000
+			- Stamina - 1000
+			- Damage - 500
+			- Description - A tamed Ogre equipped with a riding platform on its back. When not mounted, the Ogre will follow and protect its owner.
+			- SpecialTraits - - Can throw enemies, - Can throw physics objects, - Extremely high health
+			- Rarity - 5
+		- GrayDonkey:
+			- Name - Gray Donkey
+			- Health - 2500
+			- Stamina - 850
+			- Damage - 0
+			- Description - An adorable but slow mount. Has no special abilities.
+			- SpecialTraits - No special abilities
+			- Rarity - 1
+		- BarrelMobile:
+			- Name - Barrel-Mobile
+			- Health - 7500
+			- Stamina - 1200
+			- Damage - 0
+			- Description - A crude but reliable self-propelled barrel car. Doesn't have any special abilities, but can go decently fast.
+			- SpecialTraits - 
+			- Rarity - 2
+		- BrownHorse:
+			- Name - Brown Horse
+			- Health - 4500
+			- Stamina - 1350
+			- Damage - 0
+			- Description - A common brown horse. While it doesn't have any special abilities, it makes up for it with pure speed.
+			- SpecialTraits - - High Speed
+			- Rarity - 1
+		- LameSpottedHorse:
+			- Name - Lame Spotted Horse
+			- Health - 3000
+			- Stamina - 1000
+			- Damage - 0
+			- Description - A spotted horse with a slightly strange gait. Sold at a cheaper price due to this abnomality.
+			- SpecialTraits - 
+			- Rarity - 1
+		- TuskedRotboar:
+			- Name - Tusked Rotboar
+			- Health - 1350
+			- Stamina - 0
+			- Damage - 200
+			- Description - These bigger Rotboars are a bit slower than other Rotboars, but make up for it with their special ram attack, thanks to their massive tusks!
+			- SpecialTraits - - Ram attack
+			- Rarity - 2
+		- SmallRotboar:
+			- Name - Small Rotboar
+			- Health - 1650
+			- Stamina - 1000
+			- Damage - 0
+			- Description - A small-but-fast Rotboar!
+			- SpecialTraits - - High speed
+			- Rarity - 1
+
+# ModWeaponTable
+Path: DataTable /Game/BloodlinesAlpha/Interactables/Weapons/1HandedWeapons/ModWeaponTable.ModWeaponTable
+
+	- Datas:
+		- NewRow:
+			- AttackType - E_AttackType::NewEnumerator0
+			- Damage - 0
+			- Range - 0
+			- AttackSpeed - 0
+			- PrimarySlot - None
+			- SecondarySlot - None
+			- HeavySlot - None
+			- SupportSlot - None
+			- AttackSFX - null
+			- MagazineSize - 0
+			- CurrentMagSize - 0
+			- DamageType - E_DamageType::NewEnumerator0
+			- ItemType - E_ItemType::NewEnumerator0
+			- ItemName - [object Object]
+			- ItemImage - null
+			- EquipSlot - E_SlotType::NewEnumerator0
+			- Value - 0
+			- Description - [object Object]
+			- SpecificItemType - E_SpecificItemType::NewEnumerator0
+			- InventoryClickSound - null
+			- Speed - AttackSpeeds::NewEnumerator5
+			- ArmorType - ArmorTypes::NewEnumerator5
+			- WeaponType - E_AttackType::NewEnumerator0
+			- OBJFileName - 
+			- WAVFileName - 
+
+# Potion Effect Translator
+Path: DataTable /Game/BloodlinesAlpha/UI/Inventory/PotionEffectTranslatorTable.PotionEffectTranslatorTable
+
+	- Datas:
+		- RestoreHealth:
+			- EffectName - Restore Health
+			- EffectInt - 1
+		- RestoreMana:
+			- EffectName - Restore Mana
+			- EffectInt - 2
+		- ImproveJump:
+			- EffectName - Improve Jump
+			- EffectInt - 3
+		- Quickness:
+			- EffectName - Quickness
+			- EffectInt - 4
+		- RestoreStamina:
+			- EffectName - Restore Stamina
+			- EffectInt - 5
+		- BoostStaminaRegeneration:
+			- EffectName - Boost Stamina Regeneration
+			- EffectInt - 6
+		- BoostHealthRegeneration:
+			- EffectName - Boost Health Regeneration
+			- EffectInt - 7
+		- BoostManaRegeneration:
+			- EffectName - Boost Mana Regeneration
+			- EffectInt - 8
+		- Drunk:
+			- EffectName - Drunk
+			- EffectInt - 9
+		- Relaxed:
+			- EffectName - Relaxed
+			- EffectInt - 10
+		- AttractUndead:
+			- EffectName - Attract Undead
+			- EffectInt - 11
+		- Poison:
+			- EffectName - Poison
+			- EffectInt - 12
+		- EnhanceSwimming:
+			- EffectName - Enhance Swimming
+			- EffectInt - 13
+		- EnhanceFishing:
+			- EffectName - Enhance Fishing
+			- EffectInt - 14
+		- WoodcuttingEXPBoost:
+			- EffectName - Woodcutting EXP Boost
+			- EffectInt - 15
+		- ReduceFallDamage:
+			- EffectName - Reduce Fall Damage
+			- EffectInt - 16
+		- Flight:
+			- EffectName - Flight
+			- EffectInt - 17
+		- Grow:
+			- EffectName - Grow
+			- EffectInt - 18
+		- Shrink:
+			- EffectName - Shrink
+			- EffectInt - 19
+		- AttractGoblins:
+			- EffectName - Attract Goblins
+			- EffectInt - 20
+		- Bugsight:
+			- EffectName - Bugsight
+			- EffectInt - 21
+		- Druidsight:
+			- EffectName - Druidsight
+			- EffectInt - 22
+		- MouseForm:
+			- EffectName - Mouse Form
+			- EffectInt - 23
+
+# UQC_Quests
+Path: DataTable /Game/UltimateQuestsComp/Datatables/DT_UQC_Quests.DT_UQC_Quests
+
+	- Datas:
+		- ChainedQuest_A_Part1:
+			- ID - ChainedQuest_A_Part1
+			- DisplayName - Chained Quest - Part 1
+			- Description - This example will present the functionality of chained quests. Once one part of quest is completed you will get new one to do.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Collect_YellowBox":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"D341A3954126021651C9C5B18FA0851C","SourceString":"Collect 5 yellow boxes.","LocalizedString":"Collect 5 yellow boxes."},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":5}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "ChainedQuest_A_Part2"
+			- UnlockQuestsOnFinished - "ChainedQuest_A_Part2"
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- ChainedQuest_A_Part2:
+			- ID - ChainedQuest_A_Part2
+			- DisplayName - Chained Quest - Part 2
+			- Description - This example will present the functionality of chained quests. Once one part of quest is completed you will get new one to do.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Talk_YellowGuy_02":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"E9F68596481E6B72BD25838964507D6A","SourceString":"Find another yellow guy.","LocalizedString":"Find another yellow guy."},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "ChainedQuest_A_Part3"
+			- UnlockQuestsOnFinished - "ChainedQuest_A_Part3"
+			- UnlockedByDefault - false
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- ChainedQuest_A_Part3:
+			- ID - ChainedQuest_A_Part3
+			- DisplayName - Chained Quest - Part 3
+			- Description - This example will present the functionality of chained quests. Once one part of quest is completed you will get new one to do.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Collect_YellowMiniBox":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"1183D6C64F128FA21C5F3CA7EFE3F988","SourceString":"Collect 10 yellow miniboxes.","LocalizedString":"Collect 10 yellow miniboxes."},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":10}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "ChainedQuest_A_Part4"
+			- UnlockQuestsOnFinished - "ChainedQuest_A_Part4"
+			- UnlockedByDefault - false
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- ChainedQuest_A_Part4:
+			- ID - ChainedQuest_A_Part4
+			- DisplayName - Chained Quest - Part 4
+			- Description - This example will present the functionality of chained quests. Once one part of quest is completed you will get new one to do.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Talk_YellowGuy_03":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"77E862904BB7BCCEA52930B47F398CA6","SourceString":"Follow yellow arrows to the last yellow guy.","LocalizedString":"Follow yellow arrows to the last yellow guy."},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - false
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- MultiobjectiveQuest_A:
+			- ID - MultiobjectiveQuest_A
+			- DisplayName - Multiobjective Quest
+			- Description - This example will present functionality of multiobjective quests. Next to the NPC you will find different size green boxes. Collect them!
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Collect_GreenMiniBox":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"8B47E0324E11437D6F8B59BB0B9193CC","SourceString":"Collect 5 green miniboxes.","LocalizedString":"Collect 5 green miniboxes."},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":5}}, {"Collect_GreenBox":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"C66EA3354664C1948CC6CA98598FF5E9","SourceString":"Collect 3 green boxes.","LocalizedString":"Collect 3 green boxes."},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":3}}, {"Collect_GreenBigBox":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"B2B445EA49DA9977D5FA5FBF261EC0F9","SourceString":"Collect 1 green big box.","LocalizedString":"Collect 1 green big box."},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}, {"Talk_GreenGuy_02":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"1B7909BF4519CE493670B992425519A2","SourceString":"Say \"hi!\" to other green guy!","LocalizedString":"Say \"hi!\" to other green guy!"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- RepeatableQuest_A:
+			- ID - RepeatableQuest_A
+			- DisplayName - Repeatable Quest
+			- Description - This example will present functionality of repeatable quests. This one can be repeated indefinitely. Additionally, this quest features autocomplete function. So you do not need to talk to purple guy to finish the quest.
+			- Type - E_UQC_QuestType::NewEnumerator1
+			- MaxRepeats - 0
+			- RequiredFinishedQuests - 
+			- Objectives - {"Collect_PurpleBox":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"0C5E155E48FFF386030637A0C80A52F1","SourceString":"Collect 5 purple boxes.","LocalizedString":"Collect 5 purple boxes."},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":5}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TimedQuest_A:
+			- ID - TimedQuest_A
+			- DisplayName - Timed Quest
+			- Description - This example will present functionality of timed quests. You need to follow red arrows and find other red guy within 60 seconds. If you fail you can abort this quest and accept it again.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Talk_RedGuy_02":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"7B4AB5D541143E13E7D6328FD25A8A87","SourceString":"Find red guy in the maze.","LocalizedString":"Find red guy in the maze."},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 60
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- UnlockableQuest_A_Part1:
+			- ID - UnlockableQuest_A_Part1
+			- DisplayName - Unlockable Quest - Part 1
+			- Description - This example will present functionality of unlockable quests. Sometimes you may want the quest to be available when very specific requirements are met. This functionality also allows to unlock specific quest in multiple ways (ie. finishing few different quests results in unlocking particular one but it is not necessary to finish them all).
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Collect_TealBox":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"E2133AA54684BD0DB9C12C89BED8A6B9","SourceString":"Collect 8 teal boxes.","LocalizedString":"Collect 8 teal boxes."},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":8}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Talk to the other teal guy.
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - "UnlockableQuest_A_Part2"
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- UnlockableQuest_A_Part2:
+			- ID - UnlockableQuest_A_Part2
+			- DisplayName - Unlockable Quest - Part 2
+			- Description - This example will present functionality of unlockable quests. Sometimes you may want the quest to be available when very specific requirements are met. This functionality also allows to unlock specific quest in multiple ways (ie. finishing few different quests results in unlocking particular one but it is not necessary to finish them all).
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Collect_SuperTealBox":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"99E817534B68AF54147D73A3389E1058","SourceString":"Collect Super Teal Box located at the end of the teal path.","LocalizedString":"Collect Super Teal Box located at the end of the teal path."},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - false
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- RestorableQuest_A:
+			- ID - RestorableQuest_A
+			- DisplayName - Restorable Quest
+			- Description - This example will present functionality of restorable quests. You can restore any quest on demand (eg. player can do this quest again he special condition is met or it can be used to "reset" daily quests so they can be done ie. 3 times a day).
+			- Type - E_UQC_QuestType::NewEnumerator1
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Collect_OrangeBox":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"9E8FA8D2449A975D8FDCD888790CCE67","SourceString":"Collect 4 orange boxes.","LocalizedString":"Collect 4 orange boxes."},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":4}}, {"Talk_OrangeGuy_01":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"04D5868E44E5C29C1F660AB3BE1671E0","SourceString":"Talk to orange guy.","LocalizedString":"Talk to orange guy."},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- RequirementQuest_A:
+			- ID - RequirementQuest_A
+			- DisplayName - Quest With Requirements
+			- Description - If you can accept this it means you have successfully completed all quests assigned to colorful paths. It also shows that certain quests can be displayed and acccepted when required quests are finished.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - "ChainedQuest_A_Part4", "MultiobjectiveQuest_A", "RepeatableQuest_A", "TimedQuest_A", "UnlockableQuest_A_Part2", "RestorableQuest_A"
+			- Objectives - {"Talk_WhiteGuy_01":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"BCAA18F34B66B97E547DE1BA820A4A88","SourceString":"Just talk to white guy.","LocalizedString":"Just talk to white guy."},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - false
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- KillGobs:
+			- ID - KillGobs
+			- DisplayName - Goblin Sighting
+			- Description - A band of goblins has been sighted in the area.. They need to be taken care of before they attract other goblins to the area.
+			- Type - E_UQC_QuestType::NewEnumerator3
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Kill_Goblins":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"735A83FF49DC4207480711BEC6ABE95C","SourceString":"Kill Goblins","LocalizedString":"Kill Goblins"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- SomethingSweet:
+			- ID - SomethingSweet
+			- DisplayName - Something Sweet
+			- Description - Deliver 5 sweet buns to the village of Burnsley
+			- Type - E_UQC_QuestType::NewEnumerator4
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_Goods":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"51C1107449B3747F14358DB7A9961D38","SourceString":"Deliver Goods","LocalizedString":"Deliver Goods"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":5}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- BurntBarn:
+			- ID - BurntBarn
+			- DisplayName - Burnt Barn
+			- Description - Dear whoever is seeking coin, my fool of a grandson burn down our barn. We have no place to house our livestock! We need wood to begin construction as soon as possible. 500 wood should do the trick.
+			- Type - E_UQC_QuestType::NewEnumerator4
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_Wood_Enton":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"7739238D49F20F39E0F8A5A69898103F","SourceString":"Deliver wood to the village of Enton.","LocalizedString":"Deliver wood to the village of Enton."},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":500}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- ProvingYourself:
+			- ID - ProvingYourself
+			- DisplayName - Proving Yourself
+			- Description - Geoffrey picked up a bounty at Elderglen for us to take care of. It reads - "Whomever may be reading this, please send help. A group of goblins was sighted just yesterday near Millshade. There were about 20 of them. The villagers are worried they will be attacked when tending to the fields. If someone can please get rid of these goblins, we will pay in gold and be forever in your debt!"
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"KillGoblins_ProvingYourself":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"C9203F6A48FEBE5A680D28B1343D7F0B","SourceString":"Kill the band of Goblins near Millshade","LocalizedString":"Kill the band of Goblins near Millshade"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":20}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- Graveofthefalseking:
+			- ID - Graveofthefalseking
+			- DisplayName - Grave of the False King
+			- Description - There is a rumor spreading around Woodhurst about a Necromancer using the old battlegrounds north of the city as a source of magic to practice Necromancy. Perhaps I should investigate.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"ReachTheBattlegrounds":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"BA93A1154145587BB55E03AE319B51AE","SourceString":"Investigate the False King Battlegrounds","LocalizedString":"Investigate the False King Battlegrounds"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":0}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator1
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- RumblingBellies:
+			- ID - RumblingBellies
+			- DisplayName - Rumbling Bellies
+			- Description - A group of creatures have been breaking into our food storage and stealing food. Witnesses claim that there were around 20 Goblins and a few Undead Skeletons. Please come to Ordwood to learn more from the locals.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"KillEnemies_RumblingBellies":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"DD7B62CF4BA676602070AB813AACE0A1","SourceString":"Kill the creatures that are stealing food from Ordwood.","LocalizedString":"Kill the creatures that are stealing food from Ordwood."},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":30}}, {"Deliver_Food_SquallsEnd":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"FB9E99F744610C3ECA9534B4B45F5ADD","SourceString":"Return stolen food to Ordwood","LocalizedString":"Return stolen food to Ordwood"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- KillGoblinsElderheim:
+			- ID - KillGoblinsElderheim
+			- DisplayName - Kill Goblins
+			- Description - There has been an increase in Goblin sightings lately. The Duke of Elderheim is offering to pay anyone who is willing to help cull their numbers.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"KillElderheimGoblins":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"53217C0749D13A7D3737F4A34F28329B","SourceString":"Kill goblins in Elderheim","LocalizedString":"Kill goblins in Elderheim"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":150}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- SpecialDelivery:
+			- ID - SpecialDelivery
+			- DisplayName - Special Delivery
+			- Description - Ravens Reach is requesting help to track down a missing shipment of weapons. The person in charge of the shipment, Aaron Thompson, is nowhere to be found. The people of Elderglen may have more information.
+			- Type - E_UQC_QuestType::NewEnumerator4
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"FindAaron":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"D99125DB4915F5FCD073458AEA3C2BBE","SourceString":"Find Aaron Thompson and deliver the weapons to Ravens Reach","LocalizedString":"Find Aaron Thompson and deliver the weapons to Ravens Reach"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- BanditsOfElderglen:
+			- ID - BanditsOfElderglen
+			- DisplayName - Bandits of Elderglen
+			- Description - A citizen of Elderglen has hired me to kill a group of bandits near Elderglen. I should check the forests surrounding the city.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Kill_Bandits_Elderglen":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"7F1BA8EC4B05351E1EA669B535CED4BA","SourceString":"Kill the bandits near Elderglen","LocalizedString":"Kill the bandits near Elderglen"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":25}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- ABiscuitFavor:
+			- ID - ABiscuitFavor
+			- DisplayName - A Biscuit Favor
+			- Description - A citizen of Khenmoore asked me to pick up some Honey Garlic Biscuits for her mother. I should ask around the city to find out where I can buy them.
+			- Type - E_UQC_QuestType::NewEnumerator4
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_Biscuits":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"BB515A164E595002F67036993A865ACE","SourceString":"Find and purchase Honey Garlic Biscuits","LocalizedString":"Find and purchase Honey Garlic Biscuits"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator3
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- BleedingEars1:
+			- ID - BleedingEars1
+			- DisplayName - My Bleedin' Ears
+			- Description - A fisherman in the port-city of Esterdale claimed to have seen a Gorgon-like creature on the rocky coves on the eastern shore of Lake Ellismere. Before I begin my search, I should probably consult with the my Historian, Clayton Barrett. He is stationed at the Harbinger Stronghold.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"talkto_ClaytonBarrett":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"F932361D4630794F77B682BA52C6B52D","SourceString":"Speak with Clayton Barrett","LocalizedString":"Speak with Clayton Barrett"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- BleedingEars2:
+			- ID - BleedingEars2
+			- DisplayName - My Bleedin' Ears Part 2
+			- Description - I spoke with Clayton about the Gorgon. He suggested that I investigate further and try to avoid fighting the Gorgon, if possible. I should head for the rocky coves on the eastern shore of Lake Ellismere and look for a cave.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Confront_Gorgon":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"F11DB21640E4B93FEA0D95B991A1F3E2","SourceString":"Find the Gorgon","LocalizedString":"Find the Gorgon"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - false
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- BleedingEars3:
+			- ID - BleedingEars3
+			- DisplayName - Bleedin' Ears Part 3
+			- Description - The Gorgon, Merlara, has agreed to come with me to the stronghold. She has dissipated into mist and is now contained in a bottle that I have. I must bring her to Clayton to keep her safe.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"deliver_Merlara":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"779BF04B45C94F8C1EB1199F6A88FD1A","SourceString":"Deliver Merlara to Clayton Barrett","LocalizedString":"Deliver Merlara to Clayton Barrett"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- ArchdaleGrimoire:
+			- ID - ArchdaleGrimoire
+			- DisplayName - The Grimoire of Archdale
+			- Description - Theobald the Adamant has asked me to retrieve his great grandfathers grimoire from Archdale Castle. According to Theobald, the castle should be long abandoned. Others seem to think it is cursed.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Obtain_Grimoire":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"6D3A008647FD9E3A768F6D9C365628C4","SourceString":"Retrieve the Grimoire from Archdale Castle","LocalizedString":"Retrieve the Grimoire from Archdale Castle"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- SeagulSniping:
+			- ID - SeagulSniping
+			- DisplayName - Seagul Sniping
+			- Description - A very angry sailor offered to pay me to shoot 5 seagulls out of the sky. How hard can it be?
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Kill_Seagull":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"72B05CF44AE30720A7EF0AAA53F4CAEB","SourceString":"Kill Seagulls","LocalizedString":"Kill Seagulls"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":5}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator5
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- FlowersOfKhenmoore:
+			- ID - FlowersOfKhenmoore
+			- DisplayName - Flowers of Khenmoore
+			- Description - The Khenmoore Gardener has misplaced his bag of flower seeds. He needs my help finding them. They are somewhere within the city of Khenmoore.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Find_seeds":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"25B77D1C4CCF8A97C39BBC8927A1FA91","SourceString":"Find the sack of seeds","LocalizedString":"Find the sack of seeds"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Deliver the sack of seeds to the Khenmoore Gardener
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- ABoneToPick:
+			- ID - ABoneToPick
+			- DisplayName - A Bone to Pick
+			- Description - An old gravekeeper lost a bone of a skeleton he was exhuming. I have to search the graveyard in Elderglen for the right bone.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Find_Correct_Bone":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"349707F3485331C85AA51BA133C0A4B1","SourceString":"Find the missing femur and deliver it to the Gravekeeper","LocalizedString":"Find the missing femur and deliver it to the Gravekeeper"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return the bone to the Gravekeeper
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- BerriesForAbigail:
+			- ID - BerriesForAbigail
+			- DisplayName - Berries For Abigail
+			- Description - Citizens of Elderglen, I am requesting your assistance! I am attempting to re-create a pie that my late grandmother would make every year. I'm SURE there are Cinderberries in the recipe. I'm guessing I'll need 10 of them to give the pie its signature taste. Come find me if you need help finding the berries!
+			- Type - E_UQC_QuestType::NewEnumerator4
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_CinderBerries":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"EFA0629445208F5CF38A8ABC5C8E7239","SourceString":"Deliver 10 Cinderberries to Abigail Jane","LocalizedString":"Deliver 10 Cinderberries to Abigail Jane"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":10}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheLivingHollow:
+			- ID - TheLivingHollow
+			- DisplayName - The Living Hollows
+			- Description - A resident of Elderglen asked me to find his Uncle,  Alban Bentley. Alban was looking for treasure in The Living Hollows. I should go there and see if I can find him.
+			- Type - E_UQC_QuestType::NewEnumerator4
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Find_AlbanBentley":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"75781D05405087DA43DF9284B638DE4B","SourceString":"Search The Living Hollows for Alban Bentley.","LocalizedString":"Search The Living Hollows for Alban Bentley."},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheAshenGrove:
+			- ID - TheAshenGrove
+			- DisplayName - The Ashen Grove
+			- Description - A citizen of Elderglen has asked me to find and kill a strange creature that he saw north of Elderglen in a small grove. I should explore the area and see if I can spot the creature.
+			- Type - E_UQC_QuestType::NewEnumerator4
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Kill_Grove_Creature":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"03A4161F46C8DD6468D422B35919362C","SourceString":"Kill the creature in the grove","LocalizedString":"Kill the creature in the grove"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- CapsofGreen:
+			- ID - CapsofGreen
+			- DisplayName - Caps of Green
+			- Description - The Elderglen Alchemist has requested that If find a green mushroom known as Brisk Brittlegill. He's trying to make a potion the enhances the speed of the drinker. 
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_Brisk_Mushroom":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"7428AF904A1981770BC83AAB08D3DF55","SourceString":"Deliver a Brisk Brittlegill mushroom to the Elderglen Alchemist","LocalizedString":"Deliver a Brisk Brittlegill mushroom to the Elderglen Alchemist"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheBastardPrince:
+			- ID - TheBastardPrince
+			- DisplayName - The Bastard Prince
+			- Description - According to the Cyptkeeper of Elderglen, the spirit of a dead Eldern prince is haunting the crypt under the castle. If I put the spirit to rest, I will be given the sword.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"KIll_Bastard_Prince":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"7C88D2314FCB7ACF171F1C95608013BB","SourceString":"Slay the spirit of the prince","LocalizedString":"Slay the spirit of the prince"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- PotionBasics:
+			- ID - PotionBasics
+			- DisplayName - Potion Basics
+			- Description - Pembroke Wells gave me a couple of ingredients to make a potion. I should combine them at the potioncrafting table.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Pembroke_Potion":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"BDF78911435C7AF24C07639D5CB3C0DD","SourceString":"Craft a potion","LocalizedString":"Craft a potion"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Pembroke
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator1
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheElderglenTower:
+			- ID - TheElderglenTower
+			- DisplayName - The Elderglen Tower
+			- Description - A priest in Elderglen needs some materials to repair the church. He says 20 wood bundles should be enough.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_Wood_Priest":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"9FFD42814B760C144EA10E875E4FA71A","SourceString":"Deliver 20 Wood Bundles","LocalizedString":"Deliver 20 Wood Bundles"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":20}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheCryptkeeper:
+			- ID - TheCryptkeeper
+			- DisplayName - The Cryptkeeper
+			- Description - I have been asked to investigate the royal crypt of Elderglen. The cryptkeeper, Elizabeth Miller, should be waiting for me near the castle entrance inside the city.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Talkto_Elizabeth":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"0EC52B464E6881F89E8A009FE69FC6A9","SourceString":"Talk to Elizabeth Miller in Elderglen","LocalizedString":"Talk to Elizabeth Miller in Elderglen"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- ThineBloodCalls:
+			- ID - ThineBloodCalls
+			- DisplayName - Thine Blood Calls
+			- Description - A goblin army has assembled and is besieging Broadborough Castle. I need to get to the castle and help defend it.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Defend_Broadborough":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"086B1D3048920ED8FAC5249DB57D6CE5","SourceString":"Defend Broadborough Castle from the Goblin Army","LocalizedString":"Defend Broadborough Castle from the Goblin Army"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- FleshOfOak:
+			- ID - FleshOfOak
+			- DisplayName - Flesh of Oak
+			- Description - An Ent by the name of Oakenflesh has been spotted in the wooded hills just north of Elderglen - He has been corrupted by some type of spore. If he attacks me, I need to kill him..
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Kill_Oakenflesh":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"F702DE744F3A8C56620A14A21EE563C5","SourceString":"Kill Oakenflesh","LocalizedString":"Kill Oakenflesh"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- RotboarGalore:
+			- ID - RotboarGalore
+			- DisplayName - Rotboar Galore
+			- Description - The Dwarfs Flaggon Tavernkeeper offered me 500 gold to kill all of the Rotboars in the cellar of his tavern.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Kill_Tavern_Rotboar":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"8D03166940EE137810FF5BAC14D674F7","SourceString":"Clear the cellar of Rotboars","LocalizedString":"Clear the cellar of Rotboars"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":20}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - Return to the Tavernkeeper
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- BlightbearHunt1:
+			- ID - BlightbearHunt1
+			- DisplayName - Blightbear Hunt #1
+			- Description - The owner of The Sharpened Tusk, Woodrow Hemoth, has hired me to hunt down a Blightbear. If I deliver the pelt to him, he'll pay me 1500 gold on top of whatever the tusk is worth. The Blightbear was last spotted near Broadborough Castle - I should start my search there.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Kill_Blightbear":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"A778E5344E35EE9274E93C91C7F2A562","SourceString":"Kill the Blightbear","LocalizedString":"Kill the Blightbear"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Woodrow Hemoth
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- ADropOfDew:
+			- ID - ADropOfDew
+			- DisplayName - A Drop of Dew
+			- Description - The Elderglen Alchemist has asked me to retrieve him some Dewdrop from the Tavernkeepers quarters.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Find_DewDrop":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"C3CB31954614BBC064BE17AD59395FA2","SourceString":"Find the pouch of dewdrop in the tavernkeepers quarters","LocalizedString":"Find the pouch of dewdrop in the tavernkeepers quarters"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Deliver the dewdrop to the Elderglen Alchemist
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheBreadThief:
+			- ID - TheBreadThief
+			- DisplayName - The Bread Thief
+			- Description - A bird has been stealing entire loafs of bread from an old villager. He's so angry at the bird that he's offered me 100 gold to kill it. 
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Kill_Bread_Thief":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"1B1652F840BA868DAF70609FE1407964","SourceString":"Kill the bread thieving bird","LocalizedString":"Kill the bread thieving bird"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to the old man
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- FreeTheCheeks:
+			- ID - FreeTheCheeks
+			- DisplayName - Free The Cheeks
+			- Description - Jeffery McMahon has asked me to talked to his wife about his clothing aversion. She owns the Needle and Thread clothing store in Elderglen.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Fix_Marriage":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"905B3DE24CD75F4AF80050B0239C4A06","SourceString":"Resolve the dispute between Beth and Jeffery McMahon","LocalizedString":"Resolve the dispute between Beth and Jeffery McMahon"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- DeathlessGrimoire:
+			- ID - DeathlessGrimoire
+			- DisplayName - Deathless Grimoire
+			- Description - The Marquess of Elderglen, Josephine Wakefield, has asked me to search a recently-unearthed castle north of Elderglen for a cursed Grimoire. 
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Find_Grimoire":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"F6F94ABC4D6EA2231BB9A2BC8B3D2FBD","SourceString":"Find the cursed Grimoire","LocalizedString":"Find the cursed Grimoire"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return the Grimoire to Josephine Wakefield
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheDukesDaughter:
+			- ID - TheDukesDaughter
+			- DisplayName - The Dukes Daughter
+			- Description - The Duke of Elderglen asked me to speak with his daughter about some reasearch.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Speak_To_Princess":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"0940743144CB7777DF59FF9CA1BB6B76","SourceString":"Talk to Josephine Wakefield","LocalizedString":"Talk to Josephine Wakefield"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- DukesDelicacy:
+			- ID - DukesDelicacy
+			- DisplayName - Dukes Delicacy
+			- Description - The Dukes cook is looking for special mushrooms called Cinammon Oysterlings. His father used to gather them from the Roswood Mines. I should go to there and see if I can retrieve some of mushrooms.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Find_Cinnamon_Oysterlings":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"BB435ABC4F74780431B262ABA29FB3E5","SourceString":"Deliver 5 Cinnamon Oysterlings to Theo Akner","LocalizedString":"Deliver 5 Cinnamon Oysterlings to Theo Akner"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":5}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Deliver the Cinnamon Oysterlings to the Dukes Cook in Elderglen
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- ErrandsForTheHeadsman:
+			- ID - ErrandsForTheHeadsman
+			- DisplayName - Errands For The Headsman
+			- Description - The Arema executioner needs a cloth and some alcohol to clean the guillotines blade.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_Cleaning_Cloth":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"D97797B448CFF5EDD99304AA49B98B9D","SourceString":"Get a cleaning cloth from The Fair Drape","LocalizedString":"Get a cleaning cloth from The Fair Drape"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}, {"Deliver_Alcohol":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"F96D7A8344537F19CA61ED9847D14EB6","SourceString":"Get alcohol from the tavern","LocalizedString":"Get alcohol from the tavern"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Deliver the cloth and alcohol to the headsman
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- SuspiciousPrices:
+			- ID - SuspiciousPrices
+			- DisplayName - Suspicious Prices
+			- Description - A merchant in Arema is losing business due to a competitors prices being suspiciously low. She suspects foul play and has asked me to find out how his prices are so low. According to the merchant, he left the key to a chest in his house on the cart next to his stall. I can take it and look through the chest for incriminating evidence.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"FindIncriminatingEvidence":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"24E7F2AD4952E286ECF5DB90427590E9","SourceString":"Find Incriminating Evidence","LocalizedString":"Find Incriminating Evidence"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Deliver the incriminating evidence to either Bernhard Murdoch or Ashia Leafly
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheCompanyOfThieves:
+			- ID - TheCompanyOfThieves
+			- DisplayName - The Company of Thieves
+			- Description - I should talk to Riobard about joining the Company of Thieves.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Talkto_Riobard":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"5C202E4A4F1737D3DD965FB64098F2F6","SourceString":"Speak to Riobard in the Thieves Hideout in the Arema Sewers","LocalizedString":"Speak to Riobard in the Thieves Hideout in the Arema Sewers"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheGoldenGoblet:
+			- ID - TheGoldenGoblet
+			- DisplayName - Golden Goblet
+			- Description - A item of value has been located in Arema - A Golden Goblet. Read the Item Bounty for more details.
+			- Type - E_UQC_QuestType::NewEnumerator5
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Retrieve_GoldenGoblet":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"6F7827E1400946584C5DC68E97D01C16","SourceString":"Retrieve the Golden Goblet","LocalizedString":"Retrieve the Golden Goblet"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - GoldenGoblet
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheJeweledDagger:
+			- ID - TheJeweledDagger
+			- DisplayName - Jeweled Dagger
+			- Description - A item of value has been located in Arema - A Jeweled Dagger. Read the Item Bounty for more details.
+			- Type - E_UQC_QuestType::NewEnumerator5
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Retrieve_JeweledDagger":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"DF1BF56945125F57BC709C877137E48A","SourceString":"Retrieve the Jeweled Dagger","LocalizedString":"Retrieve the Jeweled Dagger"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - TheJeweledCeremonialDagger
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- LionsmaneEmblem:
+			- ID - LionsmaneEmblem
+			- DisplayName - Lions Mane Emblem
+			- Description - A item of value has been located in Arema - A Lions Mane Emblem. Read the Item Bounty for more details.
+			- Type - E_UQC_QuestType::NewEnumerator5
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Retrieve_LionsmaneEmblem":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"BBD7D40E423A3E12D313C0BEA63CD199","SourceString":"Retrieve the Lions Mane Emblem","LocalizedString":"Retrieve the Lions Mane Emblem"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - LionsmaneEmblem
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- HeartsOfStone:
+			- ID - HeartsOfStone
+			- DisplayName - Hearts of Stone
+			- Description - Your blacksmith got a letter from his brother in Khenmoore. He's looking for an Ethereal Archstone to forge a magical weapon. This particular kind of stone is typically found in Stone Elementals, acting as their lifesource. I should search caves for Stone Elementals and try to retreive an Ethereal Archstone!
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_Archstone":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"46CA35204030F97B6044068A7F78DA35","SourceString":"Deliver an Ethereal Archstone to Leo Macgowan in Khenmoore","LocalizedString":"Deliver an Ethereal Archstone to Leo Macgowan in Khenmoore"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- LostPack:
+			- ID - LostPack
+			- DisplayName - Lost Pack
+			- Description - A hunter was attacked in the Elderglen woods, forcing him to abandon his valuables. He asked me to search the forest in the Elderglen Woods and find his backpack. He says it should be at his usual campsite which is upon a big rock surrounded by purple flowers.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Find_Pack":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"4E0F88C942D3F99E103A6B81A8F08D39","SourceString":"Find the hunters pack","LocalizedString":"Find the hunters pack"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return the pack to the hunter in Elderglen
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- BanditOfTheWoods:
+			- ID - BanditOfTheWoods
+			- DisplayName - The Bandit of the Woods
+			- Description - A client has requested that a bandit be hunted down and killed - Upon accepting, read the contract for more info.
+			- Type - E_UQC_QuestType::NewEnumerator5
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"BanditOfTheWoods":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"A78B658848542896036D4594770F3568","SourceString":"Complete Contract","LocalizedString":"Complete Contract"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - LionsmaneContract
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- AWalkInTheWoods:
+			- ID - AWalkInTheWoods
+			- DisplayName - A Walk in the Woods
+			- Description - A client has requested protection - Upon accepting, read contract for more info.
+			- Type - E_UQC_QuestType::NewEnumerator5
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"AWalkInTheWoodsContract":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"776F6C3E45505AF2374BE5B5277CBDFA","SourceString":"Complete Contract","LocalizedString":"Complete Contract"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - LionsmaneContract
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- FarmsteadInvaders:
+			- ID - FarmsteadInvaders
+			- DisplayName - Farmstead Invaders
+			- Description - A client has requested that a band of goblins be hunted down and killed - Upon accepting, read contract for more info.
+			- Type - E_UQC_QuestType::NewEnumerator5
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"FarmsteadInvadersContract":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"3D04191C4C5D72C6B07752B355C32BCD","SourceString":"Complete Contract","LocalizedString":"Complete Contract"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - LionsmaneContract
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- CastlesidePlate:
+			- ID - CastlesidePlate
+			- DisplayName - Castleside Plate
+			- Description - An item of value has been located in Woodhurst - A golden plate. Read the Item Bounty for more info.
+			- Type - E_UQC_QuestType::NewEnumerator5
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Retrieve_Plate":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"E3E6138F40A1E48E80E4F5AAFEAEC500","SourceString":"Retrieve the Golden Plate","LocalizedString":"Retrieve the Golden Plate"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator1
+			- ItemBountyNoteClass - WoodhurstGoldenPlateBounty
+			- RequiredItemItemBounties - GoldenPlate
+			- Multi-stageQuest? - false
+		- ShieldOfBurnsley:
+			- ID - ShieldOfBurnsley
+			- DisplayName - The Shield of Burnsley
+			- Description - An item of value has been located in Woodhurst - A mastercrafted shield. Read the item bounty for more info. 
+			- Type - E_UQC_QuestType::NewEnumerator5
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Retrieve_Shield":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"73466B6B465A964B0E449A962A89B5B8","SourceString":"Retrieve Shield","LocalizedString":"Retrieve Shield"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Deliver the Shield to any Company of Thieves Coinpurse.
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator1
+			- ItemBountyNoteClass - WoodhurstShieldBounty
+			- RequiredItemItemBounties - ShieldOfBurnsley
+			- Multi-stageQuest? - false
+		- AskillianSpices:
+			- ID - AskillianSpices
+			- DisplayName - Askillian Spices
+			- Description - An item of value has been located in Woodhurst - Expnsive spices from the land of Askil. Read the Item Bounty for more info.
+			- Type - E_UQC_QuestType::NewEnumerator5
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - 
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - ExquisiteSpice
+			- Multi-stageQuest? - false
+		- DivineStaff:
+			- ID - DivineStaff
+			- DisplayName - Divine Staff
+			- Description - An item of value has been located in Woodhurst - A Jeweled Staff. Read the Item Bounty for more details.
+			- Type - E_UQC_QuestType::NewEnumerator5
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - 
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator1
+			- ItemBountyNoteClass - DivineStaff
+			- RequiredItemItemBounties - DivineStaff
+			- Multi-stageQuest? - false
+		- StewardOfAffairs:
+			- ID - StewardOfAffairs
+			- DisplayName - Steward of Affairs
+			- Description - The Woodhurst Court Steward, Lothar Byrd, has a debt to pay to the Company of Thieves. I am to get him to pay his debt. According to Braid Fast-Fingers, the Lothar is having an affair with one of the kitchenmaids. I could use this as leverage. 
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Lothar_Debt":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"4B96C4E340C15ACFBC9DC5879E764F34","SourceString":"Make Lothar Byrd pay his debt to the Company of Thieves","LocalizedString":"Make Lothar Byrd pay his debt to the Company of Thieves"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "StewardOfAffairs2"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator1
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- StewardOfAffairs2:
+			- ID - StewardOfAffairs
+			- DisplayName - Steward of Affairs
+			- Description - After trying to blackmail the Steward, he claimed that had no proof of his affair. I should search his room in the Woodhurst Castle and see if I can dig up any evidence.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Lothar_Evidence":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"F9094959476FACFAC69DDEB834924215","SourceString":"Find evidence of affair in Lothar Byrds room.","LocalizedString":"Find evidence of affair in Lothar Byrds room."},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Present evidence to Lothar Byrd
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator1
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheHighwaymenCameRiding:
+			- ID - TheHighwaymenCameRiding
+			- DisplayName - The Highwayman Came Riding
+			- Description - The trade route between Woodhurst and Millshade has been overrun by Highwaymen. I'm to camp out in the Glistening Flatlands, locate the highwaymen and kill them.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Kill_Highwaymen":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"58B9BFE749EA500D2F0A4196A871537F","SourceString":"Kill the gang of Highwaymen","LocalizedString":"Kill the gang of Highwaymen"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "TheHighwaymenCameRiding2"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator1
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- BootsOfHaworth:
+			- ID - BootsOfHaworth
+			- DisplayName - Boots of Haworth
+			- Description - According to a letter found on the corpse of a highwayman, there is said to be a pair of enchanted boots within the Haworth Crypt.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Retrieve_HaworthBoots":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"EBD154134C2DF526578FC29804FA1FD4","SourceString":"Find the Boots of Haworth","LocalizedString":"Find the Boots of Haworth"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheHighwaymenCameRiding2:
+			- ID - TheHighwaymenCameRiding2
+			- DisplayName - The Highwayman Came Riding
+			- Description - I found a note on the corpse of one of the highwaymen - It speaks of a pair of enchanted boots. Briad Fast-Fingers might be interested in this. I should bring it to him in the Woodhurst Underground.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_Note":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"2BAEF20E4898C163D6A79681E45ECD1B","SourceString":"Deliver the note to Braid Fast-Fingers","LocalizedString":"Deliver the note to Braid Fast-Fingers"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "None"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator1
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- VisitingThePureroot:
+			- ID - VisitingThePureroot
+			- DisplayName - Visiting the Pure Root
+			- Description - A client has requested protection - Upon accepting, read contract for more info.
+			- Type - E_UQC_QuestType::NewEnumerator6
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"VisitingThePureroot_Contract":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"66822D5D44B311C8F2B2669CF9438773","SourceString":"Complete Contract","LocalizedString":"Complete Contract"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - true
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator1
+			- ItemBountyNoteClass - VisitingThePureRoot
+			- RequiredItemItemBounties - VisitingThePureRoot
+			- Multi-stageQuest? - false
+		- WoodhurstJailbreak:
+			- ID - WoodhurstJailbreak
+			- DisplayName - Woodhurst Jailbreak
+			- Description - A thief by the name of Marcus Whitefield has been captured and is being held in the Woodhurst Dungeons. To get to him, I am to use the secret entrance in the Woodhurst Underground, across the collapsed section of the sewers.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Find_Marcus":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"A7E5C9DC40D9D7CBDCB4808E5F37DC9E","SourceString":"Break Marcus out of prison","LocalizedString":"Break Marcus out of prison"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "WoodhurstJailbreak2"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator1
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- WoodhurstJailbreak2:
+			- ID - WoodhurstJailbreak2
+			- DisplayName - Woodhurst Jailbreak
+			- Description - The thief I was supposed to break out of prison is dead. It is unclear who murdered him. It seems as if he was already trying to make an escape. I found a ring clenched in his hand - I should bring it to Braid Fast-Fingers and tell him of Marcus' fate.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Return_Ring":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"90CC9487487DF042D53521B3AF759735","SourceString":"Return to Braid","LocalizedString":"Return to Braid"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator1
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- ThievesUmongThieves:
+			- ID - ThievesUmongThieves
+			- DisplayName - Thieves Umong Thieves
+			- Description - Braid Fast-Fingers fears that the highwaymen are banding together to form their own rival company. I need to confirm our suspicions by finding some evidence of communication between the gangs. I should start my search in the Elderglen Woods, where the highwaymen have overtaken an outpost.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Find_Highwaymen_Evidence":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"95855A094043119A2C7704A2726F7F60","SourceString":"Find out if the highwaymen are banding together","LocalizedString":"Find out if the highwaymen are banding together"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- ThineBloodCalls1:
+			- ID - ThineBloodCalls1
+			- DisplayName - Thine Blood Calls
+			- Description - I have had a vision. The Unforgiven are coming. I don't know when or where, but we must prepare. The voice told me to help the people of Eudros and make my name known. I should gain respect in the city of Elderglen to begin with.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Raise_Elderglen_Respect":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"216E060944868A0F1A566EA6E400D7D8","SourceString":"2000 Elderglen respect","LocalizedString":"2000 Elderglen respect"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":2000}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheKeeperOfCows:
+			- ID - TheKeeperOfCows
+			- DisplayName - The Keeper of Cows
+			- Description - The cowherd from the village of Ordwood, Old Man Cormick, has come down is a sickness. I offered to retrieve medicine for him from the Khenmoore physician.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Retrieve_medicine":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"09756AE047E6B2E337A2F3A7B64A4BF9","SourceString":"Retrieve Medicine","LocalizedString":"Retrieve Medicine"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "TheKeeperOfCows_1"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator3
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- TheKeeperOfCows_1:
+			- ID - TheKeeperOfCows
+			- DisplayName - The Keeper of Cows
+			- Description - I have the medicine for Old Man Cormick, the Cattle Herdsman in Ordwood. I should bring it to him as soon as I can.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_medicine":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"C935CA004B87048BCF6E888A8FDB9395","SourceString":"Deliver Medicine","LocalizedString":"Deliver Medicine"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator3
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheWheatFieldGroans:
+			- ID - TheWheatFieldGroans
+			- DisplayName - The Wheat Field Groans
+			- Description - I was told that the wheat field in Millshade has an Undead problem. Every night when the sun is setting, a group of undead rise from the ground. I should kill the Undead for the people of Millshade.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"WheatfieldZombies":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"D8AB253648A2B8A798CFB98B365D99F4","SourceString":"Kill the Undead in the Wheatfield","LocalizedString":"Kill the Undead in the Wheatfield"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":12}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- SheWhoCantRest:
+			- ID - SheWhoCantRest
+			- DisplayName - She Who Can't Rest
+			- Description - I've spoken to the Ghost of Millshade. She is a spirit stuck in the mortal realm for reasons unknown to her. I offered to help her by asking around the town about her previous life.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"GhostOfMillshade_Life":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"8E5757274E9843D292FFC29BC074743A","SourceString":"Ask around Millshade about the ghost","LocalizedString":"Ask around Millshade about the ghost"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "SheWhoCantRest1"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- SheWhoCantRest1:
+			- ID - SheWhoCantRest1
+			- DisplayName - She Who Can't Rest
+			- Description - According to the Priest of Millshade, the ghost used to be a Priestess of Arema. At the time of her death, she had an important amulet on her person. I was told that Bishop Grove in Elderglen once searched for the amulet. I should speak with him.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"TalktoPriests":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"8AEA9C734F2ED10036E533ADA0B35999","SourceString":"Speak with Bishop Grove about the amulet","LocalizedString":"Speak with Bishop Grove about the amulet"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "SheWhoCantRest2"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- SheWhoCantRest2:
+			- ID - SheWhoCantRest2
+			- DisplayName - She Who Can't Rest
+			- Description - Bishop Grove was able to deduce that the Amulet is somewhere in the Khenmoore Woods. He suggested to look through the ruined Dwarven mining facility. 
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"FindTheAmulet":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"4966E847475613A2B1439793F1B2B79B","SourceString":"Find the amulet in the Khenmoore Woods","LocalizedString":"Find the amulet in the Khenmoore Woods"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "SheWhoCantRest3"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- SheWhoCantRest3:
+			- ID - SheWhoCantRest3
+			- DisplayName - She Who Can't Rest
+			- Description - I have found the amulet. I should bring it to the ghost so she knows it is in good hands and that she may rest.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"DeliverTheAmulet":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"D815A1D54C39B18725F85E9EEBD64BEE","SourceString":"Show the amulet to The Millshade Ghost","LocalizedString":"Show the amulet to The Millshade Ghost"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- Embersnap:
+			- ID - Embersnap
+			- DisplayName - Crafting the Embersnap
+			- Description - My Artificer, Thomas Dornscheidt, needs a Manafire-proof bottle. He says I can get one from the alchemist in the village of Millshade.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Embersnap_Alchemist":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"E6D071B84D0ED987ACCF16A8DCFA95B1","SourceString":"Get the bottle from the Millshade Alchemist","LocalizedString":"Get the bottle from the Millshade Alchemist"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "Embersnap2"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- Embersnap2:
+			- ID - Embersnap2
+			- DisplayName - Crafting the Embersnap
+			- Description - I have the Manafire-proof bottle that is needed to craft the Embersnap pistol. I should bring it to Thomas at the Harbinger Stronghold.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Embersnap_Bottle":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"1DF1BD7F48FE9F3B00017F932CB16D96","SourceString":"Bring the bottle to Thomas Dornscheidt","LocalizedString":"Bring the bottle to Thomas Dornscheidt"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- LaunchPack:
+			- ID - LaunchPack
+			- DisplayName - Crafting the Launch Pack
+			- Description - My Artificer, Thomas Dornscheidt, told me that he needs a Windstone to craft me a Launch Pack. According to him, I should be able to find one in an old windmill somewhere in the Glistening Flatlands. I should set up camp there and see what I can find.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Find_windstone":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"BDFF791B4B1E82F88E49FC9E26D1AC7B","SourceString":"Find a Windstone in the Glistening Flatlands","LocalizedString":"Find a Windstone in the Glistening Flatlands"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - LaunchPack2
+			- AcceptNewQuestsOnFinished - "LaunchPack3"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator1
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- LaunchPack2:
+			- ID - LaunchPack2
+			- DisplayName - Crafting the Launch Pack
+			- Description - I found a Windstone in the old windmill in the Glistening Flatlands. I should bring it to Thomas at the Harbinger Stronghold so he can finish crafting the Launch Pack.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_Windstone.":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"8821E4CD4B7264585466FFAC06EA1FE4","SourceString":"Retrieve the Windstone","LocalizedString":"Retrieve the Windstone"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "LaunchPack3"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- Handcannon:
+			- ID - Handcannon
+			- DisplayName - Crafting the Handcannon
+			- Description - My Artificer, Thomas Dornscheidt, requires some Troedian Ore to craft a lightweight cannon barrel. He says I can find some in the Hathill Grasslands, near Khenmoore. I should set up camp there and see if I can find any. 
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Find_TroedianOre":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"6E33227A48E31A462BEEA9BE690A0DBA","SourceString":"Find Troedian Ore","LocalizedString":"Find Troedian Ore"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "Handcannon1"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- Handcannon1:
+			- ID - Handcannon1
+			- DisplayName - Crafting the Handcannon
+			- Description - I found some Troedian Ore. I should bring it to the blacksmith in Khenmoore and see if he can smelt it for me.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Smelt_Ore":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"709D84CD4F8E118A5735648228570CA7","SourceString":"Smelt the Troedian Ore","LocalizedString":"Smelt the Troedian Ore"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "Handcannon2"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- Handcannon2:
+			- ID - Handcannon2
+			- DisplayName - Crafting the Handcannon
+			- Description - The Trodian ore has been smelted. I should bring it back to Thomas at the Harbinger Stronghold so he can finish crafting the Handcannon.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_Ore":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"F2B0B8D341A97916571408A93B9D566A","SourceString":"Bring the troedian metal to Thomas","LocalizedString":"Bring the troedian metal to Thomas"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- LaunchPack3:
+			- ID - LaunchPack3
+			- DisplayName - Crafting the Launch Pack
+			- Description - I've found a Windstone. I should bring it back to Thomas at the Harbinger Stronghold so he can finish crafting the Launch Pack.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_Windstone":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"7A3A0550445EF545C97FA2AE8C89AEE2","SourceString":"Bring Thomas the Windstone.","LocalizedString":"Bring Thomas the Windstone."},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- Whipslash:
+			- ID - Whipslash
+			- DisplayName - Crafting the Whipslash
+			- Description - My Artificer, Thomas Dornscheidt, needs an Unstable Managem. He says there is a fellow Artificer in Woodhurst that will have one. She owns a shop in the city known as Runekeepers.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Woodhurst_Artificer":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"C77E1E7240F404977AB6AFA1813878B5","SourceString":"Talk to the Woodhurst Artificer","LocalizedString":"Talk to the Woodhurst Artificer"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- Whipslash1:
+			- ID - Whipslash1
+			- DisplayName - Crafting the Whipslash
+			- Description - I was able to get an Unstable Managem from the Woodhurst Artificer. I should bring it to Thomas Dornscheidt so he can finish crafting the Whipslash.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Unstable_Managem_Thomas":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"B554E1314A0F7E6C8CEF16B9387F3AE4","SourceString":"Bring Thomas the Unstable Managem","LocalizedString":"Bring Thomas the Unstable Managem"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- Whipslash2:
+			- ID - Whipslash2
+			- DisplayName - Crafting the Whipslash
+			- Description - The Woodhurst Artificer offered to craft me an amulet in place of the Whipslash. I accepted her offer. Next time I'm at the Harbingers Stronghold, I should tell Thomas of my decision.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Thomas_Whipslash":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"E8A4FEF644E6BE9EF2667CA1FE800710","SourceString":"Tell Thomas of your decision","LocalizedString":"Tell Thomas of your decision"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- Relocation:
+			- ID - Relocation
+			- DisplayName - Relocation
+			- Description - An Arcane Blacksmith by the name of Leon Whyte is looking to set up his shop in a new place. I offered him a spot outside the Harbinger Stronghold. To help him move his shop, I told him I would head to Khenmoore and arrange a few wagons to assist in transporting his equipment. The Merchant Guild should be able to help us.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Khenmoore_Wagons":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"D4625F43427E9CD7FC9DD4874BC42F94","SourceString":"Strike a deal with the Khenmoore Trade Guild","LocalizedString":"Strike a deal with the Khenmoore Trade Guild"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "Relocation1"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- Relocation1:
+			- ID - Relocation1
+			- DisplayName - Relocation
+			- Description - I hired three wagons from the Khenmoore Merchant Guild. I should meet up with them in Ordwood to ensure their safety.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Ordwood_Wagons":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"BBE1102249431AB6F6A540B834F34499","SourceString":"Meet the wagons at Ordwood","LocalizedString":"Meet the wagons at Ordwood"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "Relocation2"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- Relocation2:
+			- ID - Relocation2
+			- DisplayName - Relocation
+			- Description - The convoy I hired arrived at Ordwood with news. They spotted bandits trailing them on their journey here. I should take care of them so the convoy can continue its journey. Leon should be able to show me where they were spotted.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Bandit_Ambush":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"B242EBFB4A21B56DB1C4CEA49D47CEEB","SourceString":"Kill Bandits","LocalizedString":"Kill Bandits"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":8}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - Return to Ordwood
+			- AcceptNewQuestsOnFinished - "Relocation3"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- Relocation3:
+			- ID - Relocation3
+			- DisplayName - Relocation
+			- Description - I've killed the bandits. I should return to the convoy in Ordwood and let them know they are safe to continue thier journey.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"ReturnToConvoy":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"688C52174C3C522EC56B7BB18C7D01ED","SourceString":"Return to Leon Whyte in Ordwood","LocalizedString":"Return to Leon Whyte in Ordwood"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "Relocation4"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- Relocation4:
+			- ID - Relocation4
+			- DisplayName - Relocation
+			- Description - The convoy is on it's way to the my stronghold. I should meet them there.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"LeonStronghold":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"D79F2D264D928E57F01EAE81EA5F68A0","SourceString":"Meet Leon at your Stronghold","LocalizedString":"Meet Leon at your Stronghold"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- TheVelosianGuardTrials1:
+			- ID - VelosianGuardTrials1
+			- DisplayName - Joining the Velosian Guard
+			- Description - To join the Velosian Guard, I must complete some trials to prove my aptitude. My first trial is to find and arrest a "criminal" in the Castle Court of Aros in the upper level of the city of Velosia.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"ArrestFakeCriminal":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"026C77E2453C1A2AC4FCA6929DDE5D23","SourceString":"Find and arrest the criminal","LocalizedString":"Find and arrest the criminal"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- ScholarlyDesire:
+			- ID - ScholarlyDesire
+			- DisplayName - Scholarly Desire
+			- Description - I spoke to Esophi, the Mage in charge of studen applicants to The Mages College. To be accepted into the college, I must demonstrate my magical ability to one of the Professors. I should check the Courtyard.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"DemonstrateMagic":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"26DF1FEF48C2DFA4CF05D2B1B14132A8","SourceString":"Demonstrate Magic to a Professor","LocalizedString":"Demonstrate Magic to a Professor"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "ScholarlyDesire1"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- ScholarlyDesire1:
+			- ID - ScholarlyDesire1
+			- DisplayName - Scholarly Desire
+			- Description - I successfully proved my worth to a Professor. I should return to Esophi in the Main Hall of the Mages College and tell her.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"DemonstrateMagic":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"593D65F44CE044C2409CFEB2D52A2936","SourceString":"Return to Esophi","LocalizedString":"Return to Esophi"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- CollegeInitiation:
+			- ID - CollegeInitiation
+			- DisplayName - College Initiation
+			- Description - I've been accepted into the Mages College. I've been instructed to visit the Quartermasters Office to recieve my Manacrystal Charm.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"ManacrystalAttachmentCharm":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"167757F842D9B4D0DE900ABDB87BF058","SourceString":"Speak to the Quartermaster","LocalizedString":"Speak to the Quartermaster"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "CollegeInitiation1"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- CollegeInitiation1:
+			- ID - CollegeInitiation
+			- DisplayName - College Initiation
+			- Description - I've recieved my Manacrystal Charm. I should return to Esofi
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"ReturnToEsofi":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"05536AA94770F3165B7582893D64527C","SourceString":"Return to Esofi","LocalizedString":"Return to Esofi"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheAdventureBegins:
+			- ID - TheAdventureBegins
+			- DisplayName - The Adventure Begins
+			- Description - Geoffrey asked me to eliminate the band of goblins that have holed up just beyond the moat at the Harbinger Stronghold.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Kill_Camping_Gobs":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"C0FBE66941CA69054D6DE2AFE97F6F17","SourceString":"Kill the Goblins","LocalizedString":"Kill the Goblins"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":5}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - Return to Geoffrey
+			- AcceptNewQuestsOnFinished - "TheAdventureBegins2"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- TheAdventureBegins2:
+			- ID - TheAdventureBegins2
+			- DisplayName - The Adventure Begins
+			- Description - Geoffrey asked me to eliminate the band of goblins that have holed up just beyond the moat at the Harbinger Stronghold.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Return_to_Geoffrey":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"9F45008C40859C5848CE70AAE97AF704","SourceString":"Return to Geoffrey","LocalizedString":"Return to Geoffrey"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - Return to Geoffrey
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheStepsOfEsros:
+			- ID - TheStepsOfEsros
+			- DisplayName - The Steps of Esros
+			- Description - I must make the pilgrimage to the top of The Steps of Esros, located within the Elderglen Woods.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"HarbingerPilgrimage":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"75C6B5EC4078B7F7ED0A6FB5FD0591A9","SourceString":"Reach the top of The Steps of Esros","LocalizedString":"Reach the top of The Steps of Esros"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- Engineering101:
+			- ID - Engineering101
+			- DisplayName - Engineering 101
+			- Description - Bomir Gearbeard, the shopkeeper at Gearbeard's in Elderheim, has offered to teach me the basics of Engineering. To start, I need to craft some Blastpowder from the Blaststones he gave me.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Craft_Blastpowder":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"D87C8CEB43396441F6C01E9EEA05BA49","SourceString":"Craft Blastpowder","LocalizedString":"Craft Blastpowder"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":5}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Gearbeard
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- AnExplosiveStart:
+			- ID - AnExplosiveStart
+			- DisplayName - An Explosive Start
+			- Description - Now that I crafted some Blastpowder, I can combine that with a stone to create an Explosive Grenade! I should give it a shot.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Craft_ExplosiveGrenade":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"277F3BBF455434B7EEEC54918A41C21E","SourceString":"Craft Explosive Grenades","LocalizedString":"Craft Explosive Grenades"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":5}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Gearbeard
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- Taming101:
+			- ID - Taming101
+			- DisplayName - Taming 101
+			- Description - Valarie Westmoth of Eldeglen has offered to teach my the basics of Taming! She gave me a basic Small Animal Trap, which I am to use to catch a Rabbit, which are commonly found at the Glennheim Hills. Once I find one, I can place the Small Animal Trap nearby and fill it with Rabbit Bait. Once the Rabbit enters the trap, I can begin the taming process by interacting with it!
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Tame_Rabbit":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"8BFD412C4D1BF27460A59B8C3CD9B27F","SourceString":"Tame a Rabbit","LocalizedString":"Tame a Rabbit"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Valarie Westmoth
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- SlimyBusiness:
+			- ID - SlimyBusiness
+			- DisplayName - Slimy Business
+			- Description - After successfully catching a rabbit, I am now tasked with catching a Green Slime! They're attracted to Raw Ham, so I should use that as bait to get them to trigger the Small Animal Trap.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Tame_GreenSlime":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"70768CD64062357D47EABEA9CDF6A3FF","SourceString":"Tame a Green Slime","LocalizedString":"Tame a Green Slime"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Valarie Westmoth
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- HelpingOutTheSaltyTrout:
+			- ID - HelpingOutTheSaltyTrout
+			- DisplayName - Helping Out The Salty Trout
+			- Description - The fishmonger at the Market Square in Elderglen is having a shortage in Violet Shrimp and Red Wranglers - I offered to help by catching some of those fish and delivering them to her. She says the lake in the Glennheim Hills is a great spot to catch them!
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Catch_VioletShrimp":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"4B96AA414031614EB26E37BCFCDF9CAE","SourceString":"Catch Violet Shrimp","LocalizedString":"Catch Violet Shrimp"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":5}}, {"Catch_RedWrangler":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"FD46311F4212A578EAB8688F540E3D6D","SourceString":"Catch Red Wrangler","LocalizedString":"Catch Red Wrangler"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":3}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Veronica Burly
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheOneEyedFish:
+			- ID - TheOneEyedFish
+			- DisplayName - The One Eyed Fish
+			- Description - The Elderglen Fishmonger has hired me to catch an infamous one-eyed fish known as a "Parfod Grouper". They're found exclusively in Parford Lake.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_ParfordGrouper":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"F3ECAF7040CEB086E645AEBF7BCBC67A","SourceString":"Deliver Parford Grouper to Veronica","LocalizedString":"Deliver Parford Grouper to Veronica"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- PeltsForTheFletcher:
+			- ID - PeltsForTheFletcher
+			- DisplayName - Pelts For The Fletcher
+			- Description - Carrig Furgus, the shopkeeper of The Fletchers Fowl in Elderglen, asked if I can get him 5 deer pelts. He said he'd pay above market price for them.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_Pelts_FletchersFowl":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"B37997D041F916C4C7A565B3364D668F","SourceString":"Deliver Deer Pelt","LocalizedString":"Deliver Deer Pelt"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":5}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- BearPeltsForTheFletcher:
+			- ID - BearPeltsForTheFletcher
+			- DisplayName - Bear Pelts For The Fletcher
+			- Description - Carrig Furgus of the Fletchers Fowl requested 3 bear pelts. He said the densly wooded parts of the Elderglen Woods is a good place to find them.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_BearPelts_FletchersFowl":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"E1F6DD3044D9F5EB682FA8882512A8A5","SourceString":"Deliver Bear Pelts","LocalizedString":"Deliver Bear Pelts"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- SlimeForGearbeard:
+			- ID - SlimeForGearbeard
+			- DisplayName - Slime For Gearbeard
+			- Description - Morrim Gearbeard of Elderglen asked me to retrieve him 10 globs of Green Slime for an experiment. He said there should be plenty of Green Slimes in the Elderglen Woods.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_Greenslimes_Morrim":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"7102538C4C57D67659F7939BA23B32CA","SourceString":"Deliver Green Slime","LocalizedString":"Deliver Green Slime"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":10}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- Runereading101:
+			- ID - Runereading101
+			- DisplayName - Runereading 101
+			- Description - Clayton offered to teach me the basics of Runereading. To begin, I should successfully transliterate a single runeword. He says not to worry about doing it quickly, just to concentrate on translating it correctly. 
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Translate_Runeword":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"17AFCD1B4C8BB38834920EB2731DF698","SourceString":"Translate a runeword","LocalizedString":"Translate a runeword"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- BloodTether:
+			- ID - BloodTether
+			- DisplayName - Blood Tether
+			- Description - I have communed with Esros himself. He told me that he suspects there are Warpstones throughout the land impeding our ability to tether to one another. There seems to be one in the caves under the Steps of Esros. I am to enter the caves, locate and destroy the Warpstone using the prayer that Esros taught me.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"WarpstoneDestroyed":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"25EE126B481B85D1198319A8033F5AD7","SourceString":"Destroy the Warpstone under the Steps of Esros","LocalizedString":"Destroy the Warpstone under the Steps of Esros"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "BloodTether2"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- ForgetfulMaisy:
+			- ID - ForgetfulMaisy
+			- DisplayName - Forgetful Maisy
+			- Description - The barmaid at the Drunken Bard in Elderglen, Maisy, has been extremely forgetful lately. I offered to take up one of her simple duties and water the potted plants outside of The Drunken Bard tavern.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Water_DrunkenBard_Plants":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"C17E21B9404A81F4D1FDEC88EE15FC91","SourceString":"Water the plants outside of the Drunken Bard tavern","LocalizedString":"Water the plants outside of the Drunken Bard tavern"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":4}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Maisy
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheLuteOfTheDrunk:
+			- ID - TheLuteOfTheDrunk
+			- DisplayName - The Lute of the Drunk
+			- Description - The legendary lute of the famous Eldern bard, Wilford Slatewood, was stolen from the Drunken Bard tavern. According to the tavernkeeper, the group that stole the lute has set up camp in the Elderglen Woods. I should head there to see if I can retrieve the lute.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Find_Legendary_Lute":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"1AC0A3FF4E876E4E448EA486248FF740","SourceString":"Find the legendary lute","LocalizedString":"Find the legendary lute"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return the lute to the Drunken Bard tavernkeeper
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- DependenceSubsitiution:
+			- ID - DependenceSubsitiution
+			- DisplayName - Dependence Substitution
+			- Description - Flint Carvelock, the bard that plays at The Drunken Bard tavern, is tired of being held to the standards of the bard that the tavern was named after. - He claims having a dash of Dewdrop would give the impression of being drunk, without the drawbacks. Since he doesn't drink, he needs a subsitute for alcohol. I offered to find him some Dewdrop so we can test his theory. Dewdrop is an illegal substance, so finding it might prove to be a challenge.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_Dewdrop_Bard":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"AAE177B44193647C33105C9A271047D6","SourceString":"Find and deliver Dewdrop to Flint Carvelock","LocalizedString":"Find and deliver Dewdrop to Flint Carvelock"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- FalseHope:
+			- ID - FalseHope
+			- DisplayName - False Hope
+			- Description - The Priest at the Elderheim Church of Arosa asked if I could check on Brom Wheatly, who was supposed to begin his duties as a Priest but hasn't shown up for days. His house is between the stables and the graveyard in Elderglen.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"CheckOnBrom":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"2EB1BFB74408EFEADBD14F9D7C31A7D2","SourceString":"Check on Brom","LocalizedString":"Check on Brom"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "FalseHope_2"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- FalseHope_2:
+			- ID - FalseHope_2
+			- DisplayName - False Hope
+			- Description - Something terrible happened to Brom Wheatly. There are two sets of remains in his home, one with the flesh torn from the bone. I should investigate and see if there is anything inside the home to provide some insight as to what may have happened.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Find_Explaination_Brom":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"C57B6D8F454A3D674FB5CE97EE89D649","SourceString":"Find an explaination for what happened to Brom","LocalizedString":"Find an explaination for what happened to Brom"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "FalseHope_3"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- FalseHope_3:
+			- ID - FalseHope_3
+			- DisplayName - False Hope
+			- Description - It seems that Brom was trying to mix Arcane and Necromantic magic in an attempt to commune with the dead. The ritual seems to have went awry and  brutally killed him in the process. I should return to Father Linn and tell him what I discovered.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Report_Findings_Brom":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"DDAB7E26431D40CE0113018E286E2133","SourceString":"Return to Father Linn","LocalizedString":"Return to Father Linn"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "FalseHope_4"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- FalseHope_4:
+			- ID - FalseHope_4
+			- DisplayName - False Hope
+			- Description - I am to deliver the news of the Brom Wheatly's demise to Bishop Grove. The Bishop can be found in the Chapters Court in Elderglen.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Report_Findings_ToBiship":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"40C7DD7C4453675ED0FF9E84231DB6B9","SourceString":"Deliver news to Bishop Grove","LocalizedString":"Deliver news to Bishop Grove"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- BlessingsForTheDead:
+			- ID - BlessingsForTheDead
+			- DisplayName - Blessings for the Dead
+			- Description - Bishop Grove is putting me to the test for a Priest position! My first test is to bless a grave in the Elderglen Graveyard. Using the Final Rites Arcane prayer, I should be able to perform the blessing without any isse.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Bless_Grave_Elderglen":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"4DA374D24CFA40BA88238996EDF2658D","SourceString":"Bless the new grave in the Elderglen graveyard","LocalizedString":"Bless the new grave in the Elderglen graveyard"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Bishop Grove
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- CorruptedGrounds:
+			- ID - CorruptedGrounds
+			- DisplayName - Corrupted Grounds
+			- Description - My next test for the Priest position is to clear the Unholy Corruption at the church graveyard in Elderglen. Bishop Grove told me to perform a prayer at the corruption sites to expose them to Arcane magic. After that, I am to cast an Arcane spell at the corruption, which should purify the area.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Clear_Elderglen_Church_Corruption":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"EDB77B5443D7AC3E06A732B62A3D6384","SourceString":"Clear the Unholy Corruption Sites at the Elderglen Church graveyard.","LocalizedString":"Clear the Unholy Corruption Sites at the Elderglen Church graveyard."},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":4}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Bishop Grove
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheForestGrave:
+			- ID - TheForestGrave
+			- DisplayName - The Forest Grave
+			- Description - There is a grave deep in the Elderglen Woods that is past-due for purification. I should head to the forest, find the grave and purify the Unholy Corruption surrounding it.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Purify_ElderWoods_Grave":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"917B8B0B44B17D854D18FC88CA45E293","SourceString":"Purify the grave in the Elderglen Woods","LocalizedString":"Purify the grave in the Elderglen Woods"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Bishop Grove
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- BristleOfTheBroom:
+			- ID - BristleOfTheBroom
+			- DisplayName - Birstle of the Broom
+			- Description - [object Object]
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Sweep_Lionsmane_Elderglen":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"20EACDE844075FA682A321AD990AB763","SourceString":"Sweep up the dirt in the Lionsmane Headquarters in Elderglen","LocalizedString":"Sweep up the dirt in the Lionsmane Headquarters in Elderglen"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":5}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- StockForTheWeepingCauldron:
+			- ID - StockForTheWeepingCauldron
+			- DisplayName - Stock for the Weeping Cauldron
+			- Description - The owner of The Weeping Cauldron in Elderglen asked if I could get her 10 Abyss Berries. She says that Wolfdover Timberland is great place to find lots of berry bushes!
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_Berries_Weeping_Cauldron":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"673B62224CD413D5F5097B92F36C2CA5","SourceString":"Deliver 10 Abyss Berries to the Weeping Cauldron","LocalizedString":"Deliver 10 Abyss Berries to the Weeping Cauldron"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":10}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- AshesOfSilvergrog:
+			- ID - AshesOfSilvergrog
+			- DisplayName - Ashes of Silvergrog
+			- Description - A Dwarf by the name of Korfil Silvergrog has hired me to deliver his fathers ashes to the Parford Lake Monastery. I could find a good spot for them in the crypt under the monastery, which is infested with Undead.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_Silvergrog_Ashes":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"302455BD4876FE9F0F67C080B4F31641","SourceString":"Place ashes in Parford Monestary Crypt","LocalizedString":"Place ashes in Parford Monestary Crypt"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Korfil Silvergrog in Elderglen
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheSpellweaver_Archstone:
+			- ID - TheSpellweaver_Archstone
+			- DisplayName - Crafting the Spellweaver
+			- Description - Korfil has expressed his new interest in becoming a Priest of Arosa. To be a priest, one must be adept at spell casting - Something most Dwarves struggle with. To help him in this struggle, I offered to help him forge a Spellweaving Gauntlet. To craft it, I must find an Ethereal Archstone. In the meantime, he will be gathering the other required items.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_Ethereal_Archstone_Gearbeard":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"6470764A414E36AF84978BA146BA1CAA","SourceString":"Deliver an Ethereal Archstone to Korfil Silvergrog","LocalizedString":"Deliver an Ethereal Archstone to Korfil Silvergrog"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "TheSpellWeaver_BeginCrafting"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- TheSpellweaver_Ore:
+			- ID - TheSpellweaver_Ore
+			- DisplayName - Crafting the Spellweaver
+			- Description - Korfil has expressed his new interest in becoming a Priest of Arosa. To be a priest, one must be adept at spell casting - Something most Dwarves struggle with. To help him in this struggle, I offered to help him forge a Spellweaving Gauntlet. To craft it, I must find 10 chunks of Hetrum Ore. In the meantime, he will be gathering the other required items.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_HetrumOre_Gearbeard":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"C109A813441C90660CBE09882E195ACE","SourceString":"Deliver 10 Hetrum Ore to  Korfil Silvergrog","LocalizedString":"Deliver 10 Hetrum Ore to  Korfil Silvergrog"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":10}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "TheSpellWeaver_BeginCrafting"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- TheSpellweaver_Step1:
+			- ID - TheSpellweaver_Step1
+			- DisplayName - The Spellweaver
+			- Description - Korfil has expressed his new interest in becoming a Priest of Arosa. To be a priest, one must be adept at spell casting - Something most Dwarves struggle with. Korfil should be waiting for me to speak with Bomith, who runs the Engineer Shop in Elderglen. 
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Speak_Bomith":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"4DD550164568DDA5AB83A4AEFBCB29CC","SourceString":"Speak with Bomith at Gearbeards Engineer Shop","LocalizedString":"Speak with Bomith at Gearbeards Engineer Shop"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheSpellWeaver_BeginCrafting:
+			- ID - TheSpellWeaver_BeginCrafting
+			- DisplayName - Crafting the Spellweaver
+			- Description - Korfil and I have gathered the required materials to begin the crafting of his Spellweaver Gauntlet. We should speak with Bomith to begin the crafting process!
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Speak_Gearbeared":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"49C355F943E8F311C954B1B9437419B9","SourceString":"Speak to Bomith Gearbeard","LocalizedString":"Speak to Bomith Gearbeard"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "TheSpellWeaver_CompleteCrafting"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- TheSpellWeaver_CompleteCrafting:
+			- ID - TheSpellWeaver_CompleteCrafting
+			- DisplayName - Crafting the Spellweaver
+			- Description - The Spellweaver Gauntlet has been crafted and attuned to Korfil. Now Korfil and I should take it to the Elderglen Church and have it blessed.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Speak_Gearbeared":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"F632D9754EBA4CFA321542B81DA002FD","SourceString":"Have the Spellweaver Gauntlet blessed at the Eldgelen Church","LocalizedString":"Have the Spellweaver Gauntlet blessed at the Eldgelen Church"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheArtOfSmithing:
+			- ID - TheArtOfSmithing
+			- DisplayName - The Art of Smithing
+			- Description - Francis Beufort offered to teach me how to craft weapons. My task is to create Copper Daggers. I can use the smelting oven to refine ores into ingots, and the blacksmiths anvil to shape the weapons.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Craft_Copper_Dagger":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"155CFA77406CA3773F82DBBF0CBD58BE","SourceString":"Craft Copper Daggers","LocalizedString":"Craft Copper Daggers"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- LowOnAtacamite:
+			- ID - LowOnAtacamite
+			- DisplayName - Low on Atacamite
+			- Description - The Elderglen Blacksmith, Francis Beufort, asked me to get him some Atacamite ore. 10 chunks should be enough. He says Atacamite ore can be found deep in caves, or at the Khenmoore Woods.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_AtacamiteOre":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"A97275C34856D58C559BA080FA247030","SourceString":"Deliver Atacamite Ore","LocalizedString":"Deliver Atacamite Ore"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":10}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- GuardhouseWeapons:
+			- ID - GuardhouseWeapons
+			- DisplayName - Guardhouse Weapons
+			- Description - I've been tasked with crafting 10 Copper Shortswords for the Elderglen Guards. Once I have 10 crafted, I should bring them to Francis Beufort.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Craft_Copper_Shortsword":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"6ACF645D45FA1FA3943A3CB0AB8C9106","SourceString":"Craft 10 Copper Shortswords","LocalizedString":"Craft 10 Copper Shortswords"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":10}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Bring the 10 Copper Shortswords to Francis Beufort
+			- AcceptNewQuestsOnFinished - "GuardhouseWeaponsStep2"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- GuardhouseWeaponsStep2:
+			- ID - GuardhouseWeaponsStep2
+			- DisplayName - Guardhouse Weapons
+			- Description - Now that the weapon order has been completed, I need to take the shipment to the Captain of the Guard in Elderglen.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_weapons":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"7CE66ABB48EE957C960884873B4D6370","SourceString":"Deliver weapons to the Captain of the Guard","LocalizedString":"Deliver weapons to the Captain of the Guard"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "GuardhouseWeaponsStep3"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- GuardhouseWeaponsStep3:
+			- ID - GuardhouseWeaponsStep3
+			- DisplayName - Guardhouse Weapons
+			- Description - I've delivered the weapon shipment to the Guardhouse. I should tell Francis that the job is complete.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Return to Francis Beufort":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"F24CEFFE45EBE73A1E019085C7C5C767","SourceString":"Return to Francis Beufort","LocalizedString":"Return to Francis Beufort"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheSoulsapper:
+			- ID - TheSoulsapper
+			- DisplayName - The Soulsapper
+			- Description - Francis Beufort, a blacksmith in Elderglen, has asked me to collect 10 Spirit Essence for him. Spirit Essence can be collected by killing an enemy with Necromantic damage.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_Spirit_Essence_Francis":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"59B21642454F1A7C819964BF9C01D42B","SourceString":"Deliver 10 Spirit Essence to Francis Beufort in Elderglen","LocalizedString":"Deliver 10 Spirit Essence to Francis Beufort in Elderglen"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":10}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheBasicsOfCooking:
+			- ID - TheBasicsOfCooking
+			- DisplayName - The Basics of Cooking
+			- Description - My chef, Charles Hullett, is teaching me how to cook. He gave me a cabbage, carrot and potato to combine at a cooking fire to create a Basic Stew. Once I've cooked the stew, I should return to him.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"BasicStew_Cooked":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"7513EE7B499849A77C54FD9F1BC1EAF1","SourceString":"Cook \"Basic Stew\"","LocalizedString":"Cook \"Basic Stew\""},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Charles Hullett
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheBasicsOfCooking_2:
+			- ID - TheBasicsOfCooking_2
+			- DisplayName - The Basics of Cooking 2
+			- Description - Charles Hullett gave me the ingredients to bake some bread. He said to create a loaf of bread will require 4 flour, which I should be able to do with the ingredients he gave me.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Bread_Cooked":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"4FF6BDEC4B7596D72D408DB5D0B9182A","SourceString":"Bake a loaf of bread","LocalizedString":"Bake a loaf of bread"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Charles Hullett
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- SkullCapsForCharles:
+			- ID - SkullCapsForCharles
+			- DisplayName - Skullcaps for Charles
+			- Description - Charles Hullett has asked me to retrieve 10 Skullcap Mushrooms. He says they're typically found on gravesites. He also mentioned that Wolfdover Timberland is home to a large graveyard in the heart of the woods. Might be a good place to start!
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_Skullcaps_Charles":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"2C2FAEC943DDC0B143E5BD9099E826CB","SourceString":"Deliver 10 Skullcap Mushrooms to Charles Hullett","LocalizedString":"Deliver 10 Skullcap Mushrooms to Charles Hullett"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":10}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- DornscheidsBot:
+			- ID - DornscheidsBot
+			- DisplayName - Dornscheidt's Bot
+			- Description - My Artificer, Thomas Dornscheidt, needs a few items to proceed with his experiment. He needs a Magnifying Lens and 6 Copper Ore. He provided me with the funds to purchase a Magnifying Lens from Gearbeards store in Elderglen.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_MagLens_Thomas":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"F650814B4A7C8A041FA2428098A0B790","SourceString":"Deliver Magnifying Lens","LocalizedString":"Deliver Magnifying Lens"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}, {"Deliver_CopperOre_Thomas":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"B3A00BAA42E6272080F8889E969158F5","SourceString":"Deliver Copper Ore","LocalizedString":"Deliver Copper Ore"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":6}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- MoldOntheWalls:
+			- ID - MoldOntheWalls
+			- DisplayName - Mold On the Walls
+			- Description - One of the groundskeepers, Marek Osterhout, has informed me that Goblin Mold has been growing along the outside of my castles walls. I offered to help him clear some of the mold. 10 bits of the mold should do the trick.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_Groundskeeper_GobMold":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"F56C52E54A7A7479EA28AEA93EEE8066","SourceString":"Deliver Goblin Mold","LocalizedString":"Deliver Goblin Mold"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":10}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- SquallsEndDungHeaps:
+			- ID - SquallsEndDungHeaps
+			- DisplayName - Squalls End Dung Heaps
+			- Description - I told Shania Knapp that I would clean up the cow dung in the pasture at Squalls End.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Clean_Dung_Squall":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"BA2BEDEE4771930180AC28A542A27A88","SourceString":"Clean dung","LocalizedString":"Clean dung"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":10}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Shania Knapp
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- SpookingTheCows:
+			- ID - SpookingTheCows
+			- DisplayName - Spooking the Cows
+			- Description - Something has been scaring the cows of Squalls End every night at midnight. I should see if I can find the cause.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Find out what is scaring the cows":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"CC573CD6425A5F80505517A6BE037403","SourceString":"Find out what is scaring the cows","LocalizedString":"Find out what is scaring the cows"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Shania Knapp
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- SpookingTheCows_2:
+			- ID - SpookingTheCows_2
+			- DisplayName - Spooking the Cows Step 2
+			- Description - I put a lost spirit to rest in Squalls End. I should notify the priest of Squalls End of the duty that I preformed.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"TellPriestOfSquallSpirit":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"E42F44484DF57A1C5221F3B1D3056B87","SourceString":"Speak to the Squalls End Priest","LocalizedString":"Speak to the Squalls End Priest"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- SpookingTheCows_3:
+			- ID - SpookingTheCows_3
+			- DisplayName - Spooking the Cows
+			- Description - There seems to be a lost spirit that is causing issues with the livestock in Squalls End. I should speak with the local priest to put the spirit to rest. Or, if possible, perform the prayer myself.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"TellPriestOfSquallSpirit":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"E42F44484DF57A1C5221F3B1D3056B87","SourceString":"Speak to the Squalls End Priest","LocalizedString":"Speak to the Squalls End Priest"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheOldDruids:
+			- ID - TheOldDruids
+			- DisplayName - The Old Druids
+			- Description - A travelling wizard by the name of Prawix has hired me to retrieve some sort of old Druidic ritual staff. He says there's a hidden underground ritual site beneath the Druid Holy Grounds in the Khenmoore Woods.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Find the Druidic Ritual Staff":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"2FB53AF04EAD7E033CE78C95235F9CC4","SourceString":"Find the Druidic Ritual Staff","LocalizedString":"Find the Druidic Ritual Staff"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Prawix in Khenmoore
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- AHandInTheSnow:
+			- ID - AHandInTheSnow
+			- DisplayName - A Hand in the Snow
+			- Description - A strange staff is somewhere in Whitebrook Haven. According to some old journal entries, it should look like a hand protruding form the snow.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"FindDeathsGrasp":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"75578F3840FB3ED9D179CA852FAD764B","SourceString":"Find the hand-staff in Whitebrook Haven","LocalizedString":"Find the hand-staff in Whitebrook Haven"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- ThePickingOfPockets:
+			- ID - ThePickingOfPockets
+			- DisplayName - The Picking of Pockets
+			- Description - A shady character in Elderglen is testing my sneaking skills to see if I'm up for a job. The test is to pickpocket 4 random people without being caught.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Pick_Pockets":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"857DCC314D3F585D50B29C9CC7127144","SourceString":"Pickpocket anyone","LocalizedString":"Pickpocket anyone"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":4}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to the shady person
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TreasureInTheGuildhall:
+			- ID - TreasureInTheGuildhall
+			- DisplayName - Treasure in the Guildhall
+			- Description - According to the shady character in Elderglen, there's a replica shield in the Lionsmane Guildhall that has a valuable gem attached to it. I've been hired to steal the shield.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Steal_Shield":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"4D2E95934C1541585BE48C9B084E2A6B","SourceString":"Steal shield from Lionsmane Guildhall","LocalizedString":"Steal shield from Lionsmane Guildhall"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Bring the shield to the shady character
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheWoodhurstFence:
+			- ID - TheWoodhurstFence
+			- DisplayName - The Woodhurst Fence
+			- Description - I've been hired to bring this shield crest gem to a fence in Woodhurst by the name of Henry Haworth.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver gem to Woodhurst Fence":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"E7F2EF564F79D06045C623B64446BEF2","SourceString":"Deliver gem to the Woodhurst Fence","LocalizedString":"Deliver gem to the Woodhurst Fence"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheMissingMiner:
+			- ID - TheMissingMiner
+			- DisplayName - The Missing Miner
+			- Description - A woman by the name of Gina Carver asked me to help find her brother who went missing at the Molten Crag. She said he found a cave and planned on returning to it to prospect it.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Find_GineCarversBrother":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"AC26DF68457BF6994C949FA2E4BF9A7E","SourceString":"Locate Gil at the Molten Crag.","LocalizedString":"Locate Gil at the Molten Crag."},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Gina at Elderglen
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheLazyStablehand:
+			- ID - TheLazyStablehand
+			- DisplayName - The Lazy Stablehand
+			- Description - Greg Westmoth, a stablehand at the Westmoth Stables in Elderglen, is paying me to clean up the horse manure.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"CleanHorseManure":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"DF3AF29F413AB9077F830CB9E54A0A4E","SourceString":"Clean manure at Westmoth Stable ","LocalizedString":"Clean manure at Westmoth Stable "},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":8}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Greg Westmoth
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- FoodPrep:
+			- ID - FoodPrep
+			- DisplayName - Food Prep
+			- Description - The Fletchers Fowl tavernkeeper hired me to provide him with 10 Salted Minitrout.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"DeliverSaltedMinitrout":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"46589B0942BAA0C2B9053FA0771463A2","SourceString":"Deliver Salted Minitrout to The Fletchers Fowl tavernkeeper","LocalizedString":"Deliver Salted Minitrout to The Fletchers Fowl tavernkeeper"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":10}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheFletchersBrew:
+			- ID - TheFletchersBrew
+			- DisplayName - The Fletchers Brew
+			- Description - I accepted a delviery job. I must deliver a shipment of Fletchers Fowl Brew to Fredrick Simmons, who should be at the Khenmoore Museum.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver 10 Fletchers Fowl Brew to Fredrick Simmons":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"6EDFDB154CEE8B4CE8DF00A09ACFCB66","SourceString":"Deliver a barrel of Fletchers Fowl Brew to Fredrick Simmons","LocalizedString":"Deliver a barrel of Fletchers Fowl Brew to Fredrick Simmons"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TestingTheBrew:
+			- ID - TestingTheBrew
+			- DisplayName - Testing the Brew
+			- Description - I've learned how to make the famous Fletchers Fowl Brew. I should try making it at a cooking station and return to the tavernkeeper.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Cook_FletchersFowlBrew":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"FA893BC345EB55DB920FD694BDB1F436","SourceString":"Brew a Fletchers Fowl Brew","LocalizedString":"Brew a Fletchers Fowl Brew"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- FaeInTheForest:
+			- ID - FaeInTheForest
+			- DisplayName - Fae in the Forest
+			- Description - The Fae's Fashion shopkeeper in Khenmoore, Saira Elmspring, has asked me to keep my eyes open for any Fae that are in need of help. Fae can be found in forests and, if in need of help, will emit glowing red dust. 
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Find and deliver Fae to Saira":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"43E106114D793AC05C1911BF12EBD4DD","SourceString":"Find and deliver Fae to Saira","LocalizedString":"Find and deliver Fae to Saira"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- AbandonedResearch:
+			- ID - AbandonedResearch
+			- DisplayName - Abandoned Research
+			- Description - A Dwarf by the name of Gralmir Runebuckle has asked me to go to his old research quarters, which is located under the Khenmoore Flatlands, in the abandoned Dwarven mines.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Destroy the research":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"5AACCDAB490E9D726F84DFB6C8A91885","SourceString":"Destroy the research","LocalizedString":"Destroy the research"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- StrenkannsBlastspear:
+			- ID - StrenkannsBlastspear
+			- DisplayName - Strenkann's Blastspear
+			- Description - A Dwarven merchant by the name of Soili Strenkann left a vital part of his Blastspear project in the mines underneath the Khenmoore Woods. He said he buried it in the dirt near the minecart station at the bottom of the mine.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"BlastspearTip":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"1795C6A04291EF6F8640FE97B9FE9680","SourceString":"Blastspear Tip","LocalizedString":"Blastspear Tip"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Soili in Khenmoore
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- BlastspearTestRun:
+			- ID - BlastspearTestRun
+			- DisplayName - Blastspear Test Run
+			- Description - Soili Strenkann asked me to test out his new blastspear! To properly test it, I'll need to kill enemies with the blastspear's charge attack.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Blastspear Kills":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"D2E369984443B88DC188EE91727C2483","SourceString":"Kill enemies with a Blastspear charge attack","LocalizedString":"Kill enemies with a Blastspear charge attack"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":10}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Retun to Soili
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator3
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheWarpstones:
+			- ID - TheWarpstones
+			- DisplayName - The Warpstones
+			- Description - To strengthen my connection with Esros, I must locate and destroy Warpstones that are scattered throughout Eudros. I should destroy 3 and return to Geoffrey to see just how much my connection has grown.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Destroy Warpstone":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"2C91BAA54CD970BA769F87BD09F3FF66","SourceString":"Destroy Warpstones","LocalizedString":"Destroy Warpstones"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":3}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Geoffrey
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TreeHoppers:
+			- ID - TreeHoppers
+			- DisplayName - Tree Hoppers
+			- Description - A bug enthusiast in Millshade by the name of Annes Monteil has offered to pay me to bring her a Tree Hopper - a bug that is found in tall trees, and hops from branch to branch. She suggested that I begin my search at the Tall Trees in the Glennheim Hills
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_TreeHopper":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"E6365CD74DA9AB8C3F2CAAAD630062F6","SourceString":"Deliver Tree Hopper","LocalizedString":"Deliver Tree Hopper"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- MagmaMantid:
+			- ID - MagmaMantid
+			- DisplayName - Magma Mantid
+			- Description - Annes Monteil of Millshade has requested another bug - a Magma Mantid. They can be found near lava, so a good place to search would be the Molten Crag.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_MagmaMantid":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"DBEA0B8046AE4853BEBACBA8F6AD725C","SourceString":"Deliver Magma Mantid","LocalizedString":"Deliver Magma Mantid"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheFogroach:
+			- ID - TheFogroach
+			- DisplayName - The Fogroach
+			- Description - I've been hired to retrieve yet another insect by Annes Monteil of Millshade. This time, I am to capture and deliver a Fogroach, which can be found in icy lcoations. I should begin my search at Whitebrook Haven.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_Fogroach":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"14104E7E43057B9F488B8F9FAF0CA541","SourceString":"Deliver Fogroach","LocalizedString":"Deliver Fogroach"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- AshesOfOldGlennheim:
+			- ID - AshesOfOldGlennheim
+			- DisplayName - Ashes of Old Glennheim
+			- Description - I've been asked to deliver 4 Ash Urns to the Old Glennheim Graveyard at the Glennheim Hills. I was warned that placing the urns might result in Undead rising.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Place ashes at the Glennheim church crypts":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"9A75DD6146D6307E252EB191F23B0764","SourceString":"Place ashes at the Glennheim church crypts","LocalizedString":"Place ashes at the Glennheim church crypts"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":4}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Andreas in Woodhurst
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- RockclimbingAtGlennheim:
+			- ID - RockclimbingAtGlennheim
+			- DisplayName - Rockclimbing At Glennheim
+			- Description - A climbing enthusiest at Squalls End by the name of Will Rowland has asked me to scout out the Glennheim Hills to see if they're a good location to practice climbing.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"CollectClimbingEXP_GlennheimHills":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"043175A940CDA8B22E1942A9378EE17A","SourceString":"Collect 20 climbing EXP Orbs at the Glennheim Hills","LocalizedString":"Collect 20 climbing EXP Orbs at the Glennheim Hills"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":20}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Will Rowland at Squalls End.
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- RockclimbingAtMoonhorn:
+			- ID - RockclimbingAtMoonhorn
+			- DisplayName - Rockclimbing at Moonhorn
+			- Description - Will Rowland has asked me to scout out the Moonhorn Cliffs to see if it's a good spot to practice climbing.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"CollectClimbingEXP_MoonhornCliffs":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"F3D8B58841F3F87E43B7FCB213E8EFFB","SourceString":"Collect 40 climbing EXP Orbs at the Moonhorn Cliffs","LocalizedString":"Collect 40 climbing EXP Orbs at the Moonhorn Cliffs"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":40}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheFamilysPickaxe:
+			- ID - TheFamilysPickaxe
+			- DisplayName - The Family's Pickaxe
+			- Description - According to Leslie Roberts of Millshade, a bandit robbed her uncle during a trip to the Glennheim Hills. The bandit stole a family heirloom of sorts - an old pickaxe. I've been hired to travel to the Glennheim Hills, locate the bandit, and reclaim the pickaxe. 
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"TheFamilysPickaxe_Obtained":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"543918CC4E0871B36E080998BB0A461B","SourceString":"Reclaim the pickaxe","LocalizedString":"Reclaim the pickaxe"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- FirstImpressions:
+			- ID - FirstImpressions
+			- DisplayName - First Impressions
+			- Description - Don Simmons, a nervous man looking to impress a girl, is extremely nervous to meet her. His profuse sweating will ruin his first impression and he asked me to retrive 5 Love Me Not flowers that he can use to create a perfume to cover up his stench.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver 5 Love Me Not flowers to Don Simmons":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"86253B15471C9E425091D9ABE6A866D8","SourceString":"Deliver 5 Love Me Not flowers to Don Simmons","LocalizedString":"Deliver 5 Love Me Not flowers to Don Simmons"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":5}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- firstImpressions-2:
+			- ID - firstImpressions-2
+			- DisplayName - First Impressions
+			- Description - I offered to help deliver a letter to the woman who Don Simmons is interested in. She lives in a house near the city gates in Khemoore.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver Letter":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"01209FBF4B6480FF6F682BB3D2EAD0D3","SourceString":"Deliver letter","LocalizedString":"Deliver letter"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- FirstImpressions-3:
+			- ID - FirstImpressions-3
+			- DisplayName - First Impressions
+			- Description - I've delievered the letter. She asked me to deliver the news that she accepts his offer to have dinner with one another!
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Return to Don Simmons":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"34CE0BBE498C58063660C2B5C35F8F08","SourceString":"Return to Don Simmons","LocalizedString":"Return to Don Simmons"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- RestockingTheDearestLeaf:
+			- ID - RestockingTheDearestLeaf
+			- DisplayName - Restocking The Dearest Leaf
+			- Description - I've been hired to supply 3 sapphire gems to Nova Avila, the shopkeeper of The Dearest Leaf - a jewlery shop in Khenmoore.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver 3 Sapphire to Nova Avila":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"24F2D65C43CC4C2D1C2F00B74AF5141D","SourceString":"Deliver 3 Sapphire to Nova Avila","LocalizedString":"Deliver 3 Sapphire to Nova Avila"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":3}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- CrackingStone:
+			- ID - CrackingStone
+			- DisplayName - Cracking Stone
+			- Description - Theo Macgowan, the blacksmith at my stronghold, offered to help teach me how to mine ore. He said to seek out and mine some coal to get started.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Mine Coal":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"F34FB2024D77DED8822CD5A43ECF1427","SourceString":"Mine 5 Coal Outcrops","LocalizedString":"Mine 5 Coal Outcrops"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":5}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Theo
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- SearchingForCopper:
+			- ID - SearchingForCopper
+			- DisplayName - Searching for Copper
+			- Description - The next step Theo gave me was to mine 5 copper outcrops. He mentioned that I should keep the copper that I gather for the next job he's going to give me. 
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Mine Copper":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"2A3EF9824D57CF469FC08BA56FE677AF","SourceString":"Mine 5 Copper Outcrops","LocalizedString":"Mine 5 Copper Outcrops"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":5}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Theo
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- SmeltingCopper:
+			- ID - SmeltingCopper
+			- DisplayName - Smelting Copper
+			- Description - The next step Theo gave me is to smelt the copper ore into ingots!
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Craft Copper Ingot":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"9469062246571888AAA73E93DB421150","SourceString":"Smelt 3 Copper Ingots","LocalizedString":"Smelt 3 Copper Ingots"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":3}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Theo
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- FormingTheCopper:
+			- ID - FormingTheCopper
+			- DisplayName - Forming the Copper
+			- Description - The final step Theo gave me was to use an anvil to create a copper shortsword using the copper ingots and a pine log.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Craft_Copper_Shortsword":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"783A29D941762A069B69619D8156B2E5","SourceString":"Craft a Copper Shortsword","LocalizedString":"Craft a Copper Shortsword"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Theo
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- Decorating101:
+			- ID - Decorating101
+			- DisplayName - Decorating 101
+			- Description - Mary, a groundskeepe at the Harbingers Stronghold, suggested that I try constructing stick fences to learn how to decorate the grounds.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Construct_StickFence":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"91433B1E40275B8A34A3F9AF5F21A0DE","SourceString":"Construct 5 Stick Fences","LocalizedString":"Construct 5 Stick Fences"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":5}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Mary
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- RenamingTheVillage:
+			- ID - RenamingTheVillage
+			- DisplayName - Renaming the Village
+			- Description - I can rename my village by visiting the Village Overview board, which is near the entrace to the stronghold.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Change_Village_Name":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"C8F0CA344A9FCC31C25CCDB7567700AE","SourceString":"Change the name of your village","LocalizedString":"Change the name of your village"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Mary
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- BeginningConstruction:
+			- ID - BeginningConstruction
+			- DisplayName - Beginning Construction
+			- Description - To learn how to construct buildings for my village, Mary offered to walk me through the process. I should head to the area outside of the stronghold and find a good spot for the Bakery. I can begin construction using the signs in front of empty plots.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Begin_Bakery_Construction":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"4EBCF19242E45ED3466FBB9B21AA06DC","SourceString":"Begin Bakery construction","LocalizedString":"Begin Bakery construction"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Mary
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- BuildingTheBakery:
+			- ID - BuildingTheBakery
+			- DisplayName - Building the Bakery
+			- Description - Now that the construction of the Bakery has begun, I can visit the signpost in front of it to deposit the required materials.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Complete Construction Bakery":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"FD7DCD204E4B126EBE5E5A83C03F2526","SourceString":"Complete construction of Bakery","LocalizedString":"Complete construction of Bakery"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Mary
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheNewStatue:
+			- ID - TheNewStatue
+			- DisplayName - The New Statue
+			- Description - A Marble Sculptor by the name of Kotia Hastings needs Condensed Magma. Using this magma, she can reinforce the marble using a Dwarven technique. She said I could try speaking to the Dwarf in the Velosian dungeon to see if he can help me locate some Condensed Magma.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_COndensedMagma":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"FAE3C57F42E367FF3C9EE5A47CFACDAF","SourceString":"Deliver Condensed Magma","LocalizedString":"Deliver Condensed Magma"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":3}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator5
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- LostHat:
+			- ID - LostHat
+			- DisplayName - Lost Hat
+			- Description - A groundskeeper at my stronghold lost his hat. It seems to be stuck on a pillar within the inner walls. I could climb up and grab it for him.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Retrieve_Groundskeeper_Hat":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"11A0E0EB4148578968AAA69AF38376FB","SourceString":"Retrieve hat for the groundskeeper","LocalizedString":"Retrieve hat for the groundskeeper"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return the hat to the groundskeeper
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- BloodTether2:
+			- ID - BloodTether2
+			- DisplayName - Blood Tether - Stage 2
+			- Description - Return to Geoffrey at the Harbinger Stronghold to update him.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Return to Geoffrey":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"266AD4874A3E3735DE5182862693D6CE","SourceString":"Return to Geoffrey","LocalizedString":"Return to Geoffrey"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- Proof:
+			- ID - Proof
+			- DisplayName - Proof
+			- Description - To prove that my visions are accurate, I am to visit Wolfdover TImberland to see if my vision of a gobin-infested mining rig is true.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Participate in your vision at Wolfdover Timberland":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"FAE6FA404D197D0BF4E56A9712FADC0A","SourceString":"Participate in your vision at Wolfdover Timberland","LocalizedString":"Participate in your vision at Wolfdover Timberland"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "Proof2"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- ThornlingInfestations:
+			- ID - ThornlingInfestations
+			- DisplayName - Thornling Infestations
+			- Description - I've been hired to hunt and kill 10 Thornlings. According to John Forewell, they can be found at Wolfden Priory or the Hills of Delvenaugh. Thornlings hide underground and pop out when they feel vibrations on the ground nearby.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Kill_Thornling":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"8982EE2D49C424CE28FF429089820442","SourceString":"Kill Thornlings","LocalizedString":"Kill Thornlings"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":10}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - Return to John Forewell
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- ClippingBloomfangs:
+			- ID - ClippingBloomfangs
+			- DisplayName - Clipping Bloomfangs
+			- Description - A Woodhurst citizen by the name of John Forewell asked me to find and kill 10 Bloomfangs. He said plenty can be found at Willow's Grove at Wolfden Priory.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Kill_Bloomfang":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"1692B125474E723D11308881073305FA","SourceString":"Kill Bloomfangs","LocalizedString":"Kill Bloomfangs"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":10}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - Return to John Forewell
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheFallenStarBandits:
+			- ID - TheFallenStarBandits
+			- DisplayName - The Fallen Star Bandits
+			- Description - Bandits have overrun the Fallen Star mines, which can be found at Wolfen Priory. Killing 10 bandits at the Fallen Star should help with the bandit problem around Woodhurst for a while.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Kill_Enemies_FallenStar":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"71BC1A724A72AA4FAAFA538B1AB54EE8","SourceString":"Kill Bandits at the Fallen Star","LocalizedString":"Kill Bandits at the Fallen Star"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":10}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Xavier Luftman
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- RelicsOfTheManor:
+			- ID - RelicsOfTheManor
+			- DisplayName - Relics of the Manor
+			- Description - The Autumn Bell Manor is stuck in a perpetual storm. The relics within were stolen, upsetting the spirits resting there. To calm the storm, I must find and return the relics. According to the scholars of Woodhurst, the relics were likely stolen by a group of bandits who have overrun the abandoned mining camp in the Hills of Delvenaugh.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Find the 3 Manor Urns":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"FEAC4D4B40953841C76D6CAF32E56700","SourceString":"Find the 3 Manor Urns","LocalizedString":"Find the 3 Manor Urns"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":3}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return the urns to Jessica Hoffman
+			- AcceptNewQuestsOnFinished - "RelicsOfTheManor_1"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- RelicsOfTheManor_1:
+			- ID - RelicsOfTheManor_1
+			- DisplayName - Relics of the Manor
+			- Description - I found the urns, now I just have to place them back in the Autumn Bell Manor to stop the perpetual storm.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver the 3 urns to the manor":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"91BB83394F5E3DE7F276F09CA066393F","SourceString":"Deliver the 3 urns to the manor","LocalizedString":"Deliver the 3 urns to the manor"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":3}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheWanderingGiant:
+			- ID - TheWanderingGiant
+			- DisplayName - The Wandering Giant
+			- Description - An Undead Bellkeeper has been spotted wandering around Pebblestep Church. It must be searching for souls to harvest for it's master. I've been hired to kill the Bellkeeper by the priest of Woodhurst.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"KillTheBellkeeper":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"D7DE98F947BE214DB6DA518D7F5781DD","SourceString":"Kill the Pebblestep Bellkeeper","LocalizedString":"Kill the Pebblestep Bellkeeper"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to the Woodhurst Priest
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator1
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- BreadAndButter:
+			- ID - BreadAndButter
+			- DisplayName - Bread and Butter
+			- Description - The bakery at Arema is running low on flour due to a very late delivery of wheat from Raven's Reach. I offered to go check what the delay is. I was told to speak with Leo Matteo, who is in charge of wheat deliveries.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"SpeakWithLeo":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"D7519AFE48368DFDB6AF4FA70AD1CFC6","SourceString":"Resolve the situation with Leo","LocalizedString":"Resolve the situation with Leo"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "BreadAndButter1"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- BreadAndButter1:
+			- ID - BreadAndButter1
+			- DisplayName - Bread and Butter
+			- Description - I've spoken with Leo. To resolve the stock issue with Winston, I've offered to harvest 15 wheat and deliver it to Winston myself.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"GatherWheat":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"D718EC0E4982BB64B6335E8021849BA3","SourceString":"Gather wheat from a wheatfield","LocalizedString":"Gather wheat from a wheatfield"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":15}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Deliver the wheat to Winston
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TestSubject:
+			- ID - TestSubject
+			- DisplayName - Test Subject
+			- Description - Darrius Flor, an alchemist's assistant, mislabled a few boxes of transformation potions. To help him identify the potions, I offered to drink a potion from each batch.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Drink_Purple_Potion":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"974EBDA34CA76F1E9ADBF992813758C2","SourceString":"Drink the Purple Potion","LocalizedString":"Drink the Purple Potion"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Report findings to Darrius
+			- AcceptNewQuestsOnFinished - "TestSubject_1"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- TestSubject_1:
+			- ID - TestSubject_1
+			- DisplayName - Test Subject
+			- Description - I've recieved a mysterious green bottle potion to test for Darrius. This is another transformation potion, but the form itself is unknown.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Drink_Green_Potion":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"50C022F14EBB07EB99FA639C7D252CC0","SourceString":"Drink the Green Potion","LocalizedString":"Drink the Green Potion"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Report findings to Darrius
+			- AcceptNewQuestsOnFinished - "TestSubject_2"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- TestSubject_2:
+			- ID - TestSubject_2
+			- DisplayName - Test Subject
+			- Description - I've recieved a mysterious blue bottle potion to test for Darrius. This is another transformation potion, but the form itself is unknown.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Drink_Blue_Potion":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"81DC476F42B64BC4A266D2A18D928E8D","SourceString":"Drink the Blue Potion","LocalizedString":"Drink the Blue Potion"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Report findings to Darrius
+			- AcceptNewQuestsOnFinished - "TestSubject_3"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- TestSubject_3:
+			- ID - TestSubject_3
+			- DisplayName - Test Subject
+			- Description - I finished testing all of the mislabeled potions. I should speak with Germain Keenflame for my reward.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Speak with Germain Keenflame":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"9D33BA8248518A77553E7C87242569E7","SourceString":"Speak with Germain Keenflame","LocalizedString":"Speak with Germain Keenflame"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Report findings to Darrius
+			- AcceptNewQuestsOnFinished - "TestSubject_1"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- BladeAndFang:
+			- ID - BladeAndFang
+			- DisplayName - Blade and Fang
+			- Description - Travellers to Arema are being attacked by Vampires. A priest by the name of Father Aubrey informed me that a Chapter Paladin by the name of Leon Harfort has been following leads on the whereabouts of the Vampires. I should speak with him.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"SpeakWithLeon":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"3C7EBB8C49BF866E8235F89CFE5E7ADC","SourceString":"Speak with Leon","LocalizedString":"Speak with Leon"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "BladeAndFang2"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- Proof2:
+			- ID - Proof2
+			- DisplayName - Proof
+			- Description - My vision came true. I should return to Geoffrey and see what I should do next.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"ReturnToGeoffrey":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"B4586429455FA048ED7633908584DF79","SourceString":"Return to Geoffrey","LocalizedString":"Return to Geoffrey"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- Hark!TheHarbingerComes:
+			- ID - Hark!TheHarbingerComes
+			- DisplayName - Hark! The Harbinger Comes
+			- Description - Now that you know that your visions are true, it is up to you to prove yourself to the world. Geoffrey suggested that I should start in Elderglen and grow my reputation there.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Grow_Reputation_Elderglen":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"C186563845DC2F2D173336B29CE120F2","SourceString":"Gain 750 Respect in Elderglen","LocalizedString":"Gain 750 Respect in Elderglen"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":750}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- FixingTheFences:
+			- ID - FixingTheFences
+			- DisplayName - Fixing the Fences
+			- Description - The owner of the Elderglen stables needs some pine logs to fix a few fences around the stables. He just needs 10 of them.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver10PineLogs":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"DDEED2C1478D537BF77D18B0FB581EB3","SourceString":"Deliver 10 Pine Logs to Ewan Westmoth","LocalizedString":"Deliver 10 Pine Logs to Ewan Westmoth"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":10}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- BladeAndFang2:
+			- ID - BladeAndFang2
+			- DisplayName - Blade and Fang
+			- Description - Leon Harfort, the Chapter Paladin heading the Vampire investigation in Arema, accepted my help. According to Leon, a person who was attacked by a Vampire was recently delivered to the hospital. I should go to the hospital and speak with them to see if they have any information.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"SpeakWithVampireVictim":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"84BED90B4584D961AA1EB1898E4399C0","SourceString":"Speak with Vampire attack victim","LocalizedString":"Speak with Vampire attack victim"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "BladeAndFang3"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- BladeAndFang3:
+			- ID - BladeAndFang3
+			- DisplayName - Blade and Fang
+			- Description - According to Jab Limerik, one of the victims of the recent Vampire attacks, said the Vampire that attacked him rode an abnormally large white horse. Maybe Leon Harfort knows more.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"SpeakWithLeon":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"9EBDD12C455E662629DFEEA25B4A9EF9","SourceString":"Speak with Leon","LocalizedString":"Speak with Leon"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "BladeAndFang4"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- BladeAndFang4:
+			- ID - BladeAndFang4
+			- DisplayName - Blade and Fang
+			- Description - I should speak with the Captain of the Guard, Father Aubrey, and the Gravekeeper. All of whom can be found in the city of Arema.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"FindLeadOnVampire":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"A8B4B73E4DCD6D29F90358967A96B061","SourceString":"Speak with designated individuals at Arema","LocalizedString":"Speak with designated individuals at Arema"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "BladeAndFang5"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- BladeAndFang5:
+			- ID - BladeAndFang5
+			- DisplayName - Blade and Fang
+			- Description - A horse matching the victims description belongs to the Earl of Arema, Darius Wainwright. According to the Captain of the Arema guard, Darius is a recluce and is rarely spotted outside the castle walls. I should speak with Darius and see if I can extract any information from him.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - 
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheBanditsOfBrittlebean:
+			- ID - TheBanditsOfBrittlebean
+			- DisplayName - The Bandits of Brittlebean
+			- Description - Bandits have started taking hostages at Brittlebean Hold. I should rescue as many of them as I can.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Rescue_Brittlebean_Hostage":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"B85988534FE91A10B7E60C83246020A5","SourceString":"Free Hostages at Brittlebean Hold","LocalizedString":"Free Hostages at Brittlebean Hold"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":15}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "None"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- TheBrittlebeanMilitia:
+			- ID - TheBrittlebeanMilitia
+			- DisplayName - The Brittlebean Militia
+			- Description - One of the hostages I freed from the Brittlebean Bandits handed me a note. According to the note, a milita is forming to overthrow the Brittlebean Bandits once and for all. The note says to meet the leader of the militia at the Brittlebean Church.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Meet_BrittlebeanMilitiaCommander":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"ED26DBF84C3E9EA7EF53C9B8A8CF6CC2","SourceString":"Meet Brittlebean Militia Leader","LocalizedString":"Meet Brittlebean Militia Leader"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - "TheHornOfTheMilitia"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator2
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- TheHornOfTheMilitia:
+			- ID - TheHornOfTheMilitia
+			- DisplayName - The Horn of the Militia
+			- Description - I was given a horn (Leadership Skill) that I can use to call the Brittlebean Militia to assist me in combat. I can use the horn to defeat the bandits defending the bridge to Brittlebean Hold.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Retake the Brittlebean Bridge":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"957F13D342A50586B1505E97905C9666","SourceString":"Retake the Brittlebean Bridge (Currently not completeable)","LocalizedString":"Retake the Brittlebean Bridge (Currently not completeable)"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- ShmilmorfsQuest:
+			- ID - ShmilmorfsQuest
+			- DisplayName - Shmilmorf's Quest
+			- Description - A strange, civilized Goblin by the name of Shmilmorf has hired me to deliver 20 Goblin Necklaces to him. He's on a quest to rid the world of as many Goblins as he posibly can, and has his own shop set up in Arema.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_Shmilmorf_Necklace":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"41D04D034BE4264FE3E09EB777D9BB96","SourceString":"Deliver 20 Goblin Necklaces to Shmilmorf","LocalizedString":"Deliver 20 Goblin Necklaces to Shmilmorf"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":20}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- ShivsForShmilmorf:
+			- ID - ShivsForShmilmorf
+			- DisplayName - Shivs for Shmilmorf
+			- Description - Shmilmorf needs 3 Goblin Shivs to restock his shop in Arema. He says that Stitch Snitches typically carry these shivs, and killing them is a sure-fire way to find them.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver 3 Goblin Shivs to Shmilmorf":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"8E20C3FB476218B45CD69AA2190CBE7E","SourceString":"Deliver 3 Goblin Shivs to Shmilmorf","LocalizedString":"Deliver 3 Goblin Shivs to Shmilmorf"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":3}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TrollToll:
+			- ID - TrollToll
+			- DisplayName - Troll Toll
+			- Description - The charismatic Goblin, Shmilmorf, has hired me to kill 5 Hill Trolls. He says the Hills of Delvenaugh are a great place to find them. 
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Kill_HillTroll":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"CE1C59434B575FB404BC62BA781D5EF5","SourceString":"Kill Hill Troll","LocalizedString":"Kill Hill Troll"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":5}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Shmilmorf
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- DeathSealsOfDornhurst:
+			- ID - DeathSealsOfDornhurst
+			- DisplayName - Death Seals of Dornhurst
+			- Description - Nathan Cain, the Gravekeeper of Arema, needs a Death Seal from the Necropolis of Dornhurst. They are quite rare, so if I am to find one, I must be thorough in my search of the Necropolis.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_DeathSeal":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"0497E87946E55A17DD3E8D89EB9D9DBD","SourceString":"Delvier Death Seal to Nathan Cain","LocalizedString":"Delvier Death Seal to Nathan Cain"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TheScriptsOfVelosia:
+			- ID - TheScriptsOfVelosia
+			- DisplayName - The Scripts of Velosia
+			- Description - Acording to the Librarian of Velosia, 5 scrolls have been stolen from the library and placed back in their "rightful locations" by an unknown thief. The scrolls are extemely delicate and must be maintained, which cannot be done properly if they are scattered throughout the world! The first script the I must recover is the Bell Script - it's located somewhere in Wolfden Priory.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Find the Bell Script at Wolfden Priory":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"2C4A730D4E3D7289E912A9A3712F58DD","SourceString":"Find the Bell Script at Wolfden Priory","LocalizedString":"Find the Bell Script at Wolfden Priory"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return the script to the Librarian in Velosia
+			- AcceptNewQuestsOnFinished - "TheScriptsOfVelosia_2"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- TheScriptsOfVelosia_2:
+			- ID - TheScripsOfVelosia_2
+			- DisplayName - The Scripts of Velosia
+			- Description - The next script that I must find will be found at the Hills of Delvenaugh. I should head there and begin my search. The script in question is called the Sorrow Script.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Find the Script at the Hills of Delvenaugh":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"7A79C5D3404BE27071A8B68228AFEE61","SourceString":"Find the Sorrow Script at the Hills of Delvenaugh","LocalizedString":"Find the Sorrow Script at the Hills of Delvenaugh"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return the script to the Librarian in Velosia
+			- AcceptNewQuestsOnFinished - "TheScriptsOfVelosia_3"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- TheScriptsOfVelosia_3:
+			- ID - TheScriptsOfVelosia_3
+			- DisplayName - The Scripts of Velosia
+			- Description - The third script that I must find can be found at Parford Lake. I should search that area for the Script of Dedication.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Find the Script at Parford Lake":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"C9FE8B1D4E94FCC508B2E2B8865F8B8B","SourceString":"Find the Script of Dedication at Parford Lake","LocalizedString":"Find the Script of Dedication at Parford Lake"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return the script to the Librarian in Velosia
+			- AcceptNewQuestsOnFinished - "TheScriptsOfVelosia_4"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- TheScriptsOfVelosia_4:
+			- ID - TheScriptsOfVelosia_4
+			- DisplayName - The Scripts of Velosia
+			- Description - The fourth script, the Sister's Script, will be found at the Three Sister's Forest. I should head there and locate the script.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Find the Script at the Three Sister's Forest":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"3D33E7884206EA233B72AB85EB0EDC17","SourceString":"Find the Script at the Three Sister's Forest","LocalizedString":"Find the Script at the Three Sister's Forest"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return the script to the Librarian in Velosia
+			- AcceptNewQuestsOnFinished - "TheScriptsOfVelosia_5"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- TheScriptsOfVelosia_5:
+			- ID - TheScriptsOfVelosia_5
+			- DisplayName - The Scripts of Velosia
+			- Description - The final script of Velosia can be found at the Molten Crag - The Script of Torment. I should search the Molten Crag for this script.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Find the Script at the the Molten Crag":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"D48EF41344D7C3C31AC376938D6B246D","SourceString":"Find the Script at the the Molten Crag","LocalizedString":"Find the Script at the the Molten Crag"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return the script to the Librarian in Velosia
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- CullingTheBandits:
+			- ID - CullingTheBandits
+			- DisplayName - Culling the Bandits
+			- Description - Bandits have been running rampant throughout Elderheim. I offered to eliminate a few groups of them so the roads are a bit safer for travellers. These bandits can be found in the Overworld (indicated by red crossed blades) and seem to prefer pine forests. 
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Eliminate_Bandit_Ambush":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"FC55B538448C63CD3068CBB2D68A4241","SourceString":"Eliminate Bandit Ambush","LocalizedString":"Eliminate Bandit Ambush"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":3}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- TrueRelaxation:
+			- ID - TrueRelaxation
+			- DisplayName - True Relaxation
+			- Description - According to Vera Reynold, the trick to achieving TRUE relaxation lies at the hot springs in Whitebrook Haven. I should be able to learn how to truly kick back and relax there. If I already know how to "Kick Back", then I should try doing it there at the hot springs.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"KickBackAtHotsprings":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"320309C84CFE32DB0EC0CB8C72DD3DAC","SourceString":"Unlock and use the Kick Back skill at the Whitebrook Haven hot springs","LocalizedString":"Unlock and use the Kick Back skill at the Whitebrook Haven hot springs"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - true
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- StageFright:
+			- ID - StageFright
+			- DisplayName - Stage Fright
+			- Description - A bard by the name of Nathanael Ran asked for my help in curing his stage-fright. I am to set up 20 dummies around the Arema Ampitheater to give him an idea of what it will feel like.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Set_Up_Dummies":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"87DDF30B42857991C9A823A72FD48B42","SourceString":"Set up dummies on Ampitheater Seats","LocalizedString":"Set up dummies on Ampitheater Seats"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":20}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Nathanael
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- MeltingPoint:
+			- ID - MeltingPoint
+			- DisplayName - Melting Point
+			- Description - I've been hired to investigate Gin Badur - the old Dwarven mine underneath Whitebrook Haven. My objective is to see if the Magma Regulator is failing, which might be the cause of the earthquakes at Whitebrook Haven.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Investigate_GinBadur":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"8F2944A64F1C4A4482B7C1A535CBABAE","SourceString":"Investigate Gin Badur","LocalizedString":"Investigate Gin Badur"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- BarkPlague:
+			- ID - BarkPlague
+			- DisplayName - Bark Plague
+			- Description - A group of Ents infected with Bark Plague. One of which has been spotted at the Hills of Delvenaugh. I am to head there and put it out of its misery.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Kill_Ent":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"862892FD41A110E73843D6A730723674","SourceString":"Kill Infected Ent","LocalizedString":"Kill Infected Ent"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Malaya
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator1
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- WoodcuttersPassage:
+			- ID - WoodcuttersPassage
+			- DisplayName - Woodcutter's Passage
+			- Description - An expereienced woodcutter by the name of Itzel Delgado in the city of Woodhurst has offered to craft me a Woodcutter's Harness if I prove that I am a woodcutter. All I have to do is cut down 15 Pine and 10 Birch trees!
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Chop Pine":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"CABF75DD44EEF58AA151AF9A35765D3D","SourceString":"Chop down pine tree","LocalizedString":"Chop down pine tree"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":15}}, {"Chop Birch":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"110F843A42FC404D9B7695A020A88008","SourceString":"Chop down birch tree","LocalizedString":"Chop down birch tree"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":10}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Itzel in Woodhurst
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- HouseBlend:
+			- ID - HouseBlend
+			- DisplayName - House Blend
+			- Description - A woman in Velosia by the name of Tania Durand wants to make her own blend of coffee. I've offered to plant the coffee beans and grow the beans myself at my stronghold.
+			- Type - E_UQC_QuestType::NewEnumerator0
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Harvest_Coffee_Plant":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"7B07D2054F63EBEA0516C081CE32B406","SourceString":"Plant and harvest 10 Coffee Bean plants","LocalizedString":"Plant and harvest 10 Coffee Bean plants"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":10}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Tania
+			- AcceptNewQuestsOnFinished - "HouseBlend_2"
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - true
+		- HouseBlend_2:
+			- ID - HouseBlend_2
+			- DisplayName - House Blend
+			- Description - Now that Tania has fresh coffee beans, she now needs a Gilded Boletus. I should find her one to finish the coffee blend!
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Deliver_GildedBoletus_Tania":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"D32329CE4AEB7DB79224B3A8A3F438C6","SourceString":"Deliver Gilded Boletus to Tania","LocalizedString":"Deliver Gilded Boletus to Tania"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":1}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - [object Object]
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+		- Revenge:
+			- ID - Revenge
+			- DisplayName - Revenge
+			- Description - A man in Velosia by the name of Barlow Amaury has asked me to avenge the death of his son by killing roaming bands of Goblins. They can be found just about anywhere in the Overworld, and are indicated by a red Goblin Faction icon.
+			- Type - E_UQC_QuestType::NewEnumerator2
+			- MaxRepeats - 1
+			- RequiredFinishedQuests - 
+			- Objectives - {"Eliminate_Goblin_Ambush":{"DisplayName_2_503DEB4741846BB0C9A610BA4E1EEC9E":{"Namespace":"","Key":"3739F83C451C064B5F8DE1B1F527B149","SourceString":"Defeat Bands of Goblins (Overworld encounter)","LocalizedString":"Defeat Bands of Goblins (Overworld encounter)"},"RequiredProgress_6_D20AA40E468C9F30237AC4B83D2EAE75":5}}
+			- FinishAutomaticallyOnObjectivesCompleted - false
+			- FinishQuestInfo - Return to Barlow in Velosia
+			- AcceptNewQuestsOnFinished - 
+			- UnlockQuestsOnFinished - 
+			- UnlockedByDefault - true
+			- Removable - true
+			- AutoAbortWhenFailed - false
+			- AutoTrackWhenAccepted - true
+			- Reward - [object Object]
+			- TimeToComplete - 0
+			- ParentCity - E_ParentCity::NewEnumerator0
+			- ItemBountyNoteClass - null
+			- RequiredItemItemBounties - null
+			- Multi-stageQuest? - false
+
+# Mages College Rank
+Path: DataTable /Game/BloodlinesAlpha/UI/CharacterSheet/MagesCollgeRankTable.MagesCollgeRankTable
+
+	- Datas:
+		- Novice:
+			- Guild - Guilds::NewEnumerator2
+			- RequiredEXP - 250
+			- Rank - 1
+			- RankTitle - Novice
+			- RewardItems - 
+			- RewardGold - 0
+			- AvailableQuests - 
+			- SkillReward - 
+		- Apprentice:
+			- Guild - Guilds::NewEnumerator2
+			- RequiredEXP - 350
+			- Rank - 2
+			- RankTitle - Apprentice
+			- RewardItems - 
+			- RewardGold - 150
+			- AvailableQuests - 
+			- SkillReward - 
+		- Acolyte:
+			- Guild - Guilds::NewEnumerator2
+			- RequiredEXP - 500
+			- Rank - 3
+			- RankTitle - Acolyte
+			- RewardItems - 
+			- RewardGold - 250
+			- AvailableQuests - 
+			- SkillReward - 
+
+# Skills
+Path: DataTable /Game/UltimateSkillSystem/SkillsData/SkillsDataTable.SkillsDataTable
+
+	- Datas:
+		- SKILL_FIREBALL:
+			- Name - Fireball
+			- Description - Throw a fireball that explodes on impact.
+			- Icon - Texture2D'520170'
+			- Cooldown - 5
+			- CastngTime - 0.4
+			- GlobalCooldownType - E_GCDType::NewEnumerator2
+			- GlobalCooldownTime - 1.5
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - SoundWave'Magic_Cast_02'
+			- EndCastFireSFX - SoundWave'Explosion_Fireworks_01'
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SKILL_RAINOFARROWS:
+			- Name - Rain of Arrows
+			- Description - Calls down magical arrows from the heavens to rain down upon your enemies.
+			- Icon - Texture2D'Weapon_Arrows_01'
+			- Cooldown - 0
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - null
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Heal_Skill:
+			- Name - Healing Aura
+			- Description - Restores 50 health to you and all friendlies around you. 
+			- Icon - Texture2D'510021'
+			- Cooldown - 10
+			- CastngTime - 1.7
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - BLADES
+			- Skill - Heal
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Meteor_Skill:
+			- Name - Meteor
+			- Description - Summons a meteor to fall onto the battlefield. Extremely powerful.
+			- Icon - Texture2D'510111'
+			- Cooldown - 0
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Meteor
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Ancestors_Shield:
+			- Name - Ancestors' Shield
+			- Description - Summons an ancient Harbinger's shield-bearing troops to create an unbreakable shieldwall.
+			- Icon - Texture2D'520093'
+			- Cooldown - 0
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Ancestors
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Kick_Skill:
+			- Name - Kick Skill
+			- Description - Kick with immense force, sending your enemies flying
+			- Icon - Texture2D'520300'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - Kick
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 100
+			- SpellType - SpellType::NewEnumerator0
+		- PocketBomb:
+			- Name - Pocket Bomb
+			- Description - Toss a small bomb that deals moderate damage, but pushes enemies away from the explosion area.
+			- Icon - Texture2D'500004'
+			- Cooldown - 5
+			- CastngTime - 0.2
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Pocket
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- KunaiSkill:
+			- Name - Throw Kunai
+			- Description - Throw an explosive kunai.
+			- Icon - Texture2D'520270'
+			- Cooldown - 1
+			- CastngTime - 0.89
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 3
+			- ManaCost - 10
+			- SkillclassTabName - BLADES
+			- Skill - ThrowKunai
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 35
+			- SpellType - SpellType::NewEnumerator0
+		- HeavensSpear:
+			- Name - Heavens Spear
+			- Description - Call down a massive spear from the heavens that explodes on impact.
+			- Icon - Texture2D'520101'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - HeavensSpear
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ThrowWeapon:
+			- Name - Throw Weapon
+			- Description - Toss your weapon like a boomerang
+			- Icon - Texture2D'510290'
+			- Cooldown - 2
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 50
+			- SpellType - SpellType::NewEnumerator0
+		- Icicle_Blast:
+			- Name - Icicle Blast
+			- Description - Cast shards of ice from you hands that will shatter upon impact.
+			- Icon - Texture2D'520791'
+			- Cooldown - 3
+			- CastngTime - 0.45
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - IcicleBlastSkill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - SoundWave'Magic_Element_Ice_02'
+			- EndCastFireSFX - SoundWave'Magic_Element_Ice_01'
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Shatter:
+			- Name - Shatter
+			- Description - [object Object]
+			- Icon - Texture2D'520030'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - null
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Corruption_Bullet:
+			- Name - Corruption Bullet
+			- Description - Cast a venomous green fire-like projectile that deals very low impact damage, but deals 225 poison damage over 7.5 seconds.
+			- Icon - Texture2D'510082'
+			- Cooldown - 5
+			- CastngTime - 0.2
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - CorruptionBullet
+			- AttackApplysDebuff? - false
+			- StartCastSFX - SoundWave'Cast_12'
+			- EndCastFireSFX - SoundCue'Projectile_Special_Attack'
+			- Damage - 10
+			- SpellType - SpellType::NewEnumerator2
+		- SummonUndead:
+			- Name - Summon Undead
+			- Description - Summon 5 Undead Pawns to fight along your side.
+			- Icon - Texture2D'Tex_green_12'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - SummonUndead
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Thunderbolt:
+			- Name - Thunderspike
+			- Description - Cast a small ball of lightning that deals a decent amount of damage. No cooldown time, but consumes a good amount of mana.
+			- Icon - Texture2D'510111'
+			- Cooldown - 1
+			- CastngTime - 0.3
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - SoundCue'Thunderbolt'
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator2
+		- SKILL_AXETHROW:
+			- Name - Throw Axe
+			- Description - Throw an axe that deals devistating damage to who or whatever it hits.
+			- Icon - Texture2D'Tex_red_12'
+			- Cooldown - 1
+			- CastngTime - 0.15
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Skill_ExplosiveBarrel:
+			- Name - Explosive Barrel
+			- Description - Place an explosive barrel that will explode when hit or after 10 seconds
+			- Icon - Texture2D'510190'
+			- Cooldown - 0.5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - GADGETS
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Spear_Trap:
+			- Name - Spear Trap
+			- Description - Place a spear trap on the ground that activates as soon as an enemy steps on it.
+			- Icon - Texture2D'Tex_red_11'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - GADGETS
+			- Skill - SpearTrap
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- AutoCrossbow:
+			- Name - Auto Crossbow
+			- Description - Deploy a crossbow that automatically tagets and fires at enemies.
+			- Icon - Texture2D'Tex_yellow_41'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 40
+			- SkillclassTabName - GADGETS
+			- Skill - AutoCrossbow
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- JumpBoots:
+			- Name - Jump Boots
+			- Description - Use your jump boots to launch high into the air.
+			- Icon - Texture2D'520593'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - GADGETS
+			- Skill - JumpBoots
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- FloatSkill:
+			- Name - Float
+			- Description - Make your body as light as a feather.
+			- Icon - Texture2D'520283'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - BLADES
+			- Skill - Float
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ManaRegenerator:
+			- Name - Mana Regenerator
+			- Description - Place a Mana Regenerator.
+			- Icon - Texture2D'Tex_blue_8'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - GADGETS
+			- Skill - ManaRegenerator
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HealthRegenerator:
+			- Name - Health Regenerator
+			- Description - Place a Health Regenerator.
+			- Icon - Texture2D'Tex_red_15'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - GADGETS
+			- Skill - HealthRegenerator
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PoisonArrow:
+			- Name - Poison Arrow
+			- Description - Fire a poisonous arrow.
+			- Icon - Texture2D'500003'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- FireArrow:
+			- Name - Fire Arrow
+			- Description - Enchant and loose an arrow enchanted with manafire!
+			- Icon - Texture2D'520260'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SpinningBlades:
+			- Name - Spinning Blades
+			- Description - Place a spinning blade trap.
+			- Icon - Texture2D'520140'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - None
+			- Skill - SpinningBlades
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BurstShot:
+			- Name - Burst Shot
+			- Description - Fire a single arrow that will burst and fire dozens of smaller arrows into the ground beneath it.
+			- Icon - Texture2D'520622'
+			- Cooldown - 3
+			- CastngTime - 0.8
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 45
+			- SkillclassTabName - BLADES
+			- Skill - BurstShot
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 25
+			- SpellType - SpellType::NewEnumerator0
+		- ArcSlash:
+			- Name - Arc Slash
+			- Description - Wreath your weapon in pure electricity and slash it in a wide arc in front of you.
+			- Icon - Texture2D'520142'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - BLADES
+			- Skill - Arc
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Trishot:
+			- Name - Tri-Shot
+			- Description - Fire 3 magical arrows in quick succession.
+			- Icon - Texture2D'530323'
+			- Cooldown - 7
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - BLADES
+			- Skill - TriShotSkill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 80
+			- SpellType - SpellType::NewEnumerator0
+		- RelentlessBarrage:
+			- Name - Relentless Barrage
+			- Description - Rapidly fire 7 arrows that deal 20 damage each!
+			- Icon - Texture2D'520332'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - RANGED
+			- Skill - RelentlessBarrageSkill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 50
+			- SpellType - SpellType::NewEnumerator0
+		- Cataclysm:
+			- Name - Cataclysm
+			- Description - Rise into the air and unleash several extremely powerful magical projectiles.
+			- Icon - Texture2D'520222'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Cataclysm
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- CranialRupture:
+			- Name - Cranial Rupture
+			- Description - This spell ignites the insides of the target. The magical steam from the fire makes the targets head pop off upon death.
+			- Icon - Texture2D'Tex_yellow_19'
+			- Cooldown - 10
+			- CastngTime - 0.1
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - CranialRupture
+			- AttackApplysDebuff? - false
+			- StartCastSFX - SoundCue'Fire_Summon_Short'
+			- EndCastFireSFX - null
+			- Damage - 75
+			- SpellType - SpellType::NewEnumerator0
+		- RuthlessBurst:
+			- Name - Ruthless Burst
+			- Description - Rapidly slash your sword in front of you, dealing substantial damage to anything in your way.
+			- Icon - Texture2D'Tex_blue_6'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - BLADES
+			- Skill - RuthlessBurst
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Skewer:
+			- Name - Mighty Pierce
+			- Description - Stab your weapon forward, dealing x5 weapon damage while also causing enemies to be launched backwards.
+			- Icon - Texture2D'Tex_red_13'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - BLADES
+			- Skill - Skewer
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ElementalGrenadeFIRE:
+			- Name - Elemental Grenade - FIRE
+			- Description - Toss an fire grenade that deals moderate damage
+			- Icon - Texture2D'520123'
+			- Cooldown - 10
+			- CastngTime - 0.5
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - BLADES
+			- Skill - Elemental
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ArrowEnchanterFIRE:
+			- Name - Arrow Enchanter - FIRE
+			- Description - Cast a fire enchantment ring. Any arrows shot through the ring will be enchanted with fire.
+			- Icon - Texture2D'Tex_ff_09'
+			- Cooldown - 25
+			- CastngTime - 0.69
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - RANGED
+			- Skill - ArrowEnchanterFIRE
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ChainSlice:
+			- Name - Chain Slice
+			- Description - Slice in rapic succession while moving forward.
+			- Icon - Texture2D'520100'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - BLADES
+			- Skill - ChainSlice
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SlowingAura:
+			- Name - Slowing Aura
+			- Description - Summon an aura that will slow any enemy that steps on it.
+			- Icon - Texture2D'510300'
+			- Cooldown - 20
+			- CastngTime - 0.2
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- LaunchingPillar:
+			- Name - Launching Pillar
+			- Description - Cast a proximity spell that is only activated when you step on it. Summons a pillar of ice under your feet.
+			- Icon - Texture2D'520000'
+			- Cooldown - 20
+			- CastngTime - 0.2
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - LaunchingPillar
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator3
+		- EnchantmentRingICE:
+			- Name - Arrow Enchanter - ICE
+			- Description - Cast an ice enchantment ring. Any arrows shot through the ring will be enchanted with ice.
+			- Icon - Texture2D'Tex_emerald_1'
+			- Cooldown - 25
+			- CastngTime - 0.69
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - RANGED
+			- Skill - ArrowEnchanterICE
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ParalyzingRitual:
+			- Name - Paralyzing Ritual
+			- Description - Slowly freezes any enemy that it touches for a short amount of time.
+			- Icon - Texture2D'Tex_green_22'
+			- Cooldown - 15
+			- CastngTime - 0.69
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - ParalyzingRitual
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PureForce:
+			- Name - Pure Force
+			- Description - Cast a ball of pure force. Send weak enemies flying.
+			- Icon - Texture2D'Tex_blue_15'
+			- Cooldown - 5
+			- CastngTime - 0.3
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - PureForceSkill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - SoundCue'WindBolts'
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BloodmoonTempest:
+			- Name - Bloodmoon Tempest
+			- Description - Summon a condenced bloodmoon. Fire into the sky for maximum effect.
+			- Icon - Texture2D'520221'
+			- Cooldown - 60
+			- CastngTime - 1.4
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Bloodmoon
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Overload:
+			- Name - Overload
+			- Description - Charge your weapon full of energy, then fires a projectile from your weapon.
+			- Icon - Texture2D'510270'
+			- Cooldown - 5
+			- CastngTime - 1.3
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - BLADES
+			- Skill - Overload
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 100
+			- SpellType - SpellType::NewEnumerator0
+		- CloudBurst:
+			- Name - Cloud Burst
+			- Description - [object Object]
+			- Icon - Texture2D'510280'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - BLADES
+			- Skill - Overload
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- CloudStrike:
+			- Name - Cloud Strike
+			- Description - [object Object]
+			- Icon - Texture2D'Tex_yellow_16'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - BLADES
+			- Skill - CloudStrike
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ImpactArrow:
+			- Name - Impact Arrow
+			- Description - This arrow is quick to fire and deals great damage. It also fires an impulse upon impact, making enemies fly.
+			- Icon - Texture2D'Tex_red_11'
+			- Cooldown - 5
+			- CastngTime - 0.5
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - RANGED
+			- Skill - ImpactArrow
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 150
+			- SpellType - SpellType::NewEnumerator0
+		- GreatJump:
+			- Name - Great Jump
+			- Description - Launch yourself high into the air!
+			- Icon - Texture2D'520342'
+			- Cooldown - 2
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - GreatJump
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- QuickDodge:
+			- Name - Quick Dodge
+			- Description - [object Object]
+			- Icon - Texture2D'520052'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - QuickDodge
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RandomTeleportation:
+			- Name - Random Teleportation
+			- Description - Disperse into a mist and relocate to a nearby location extremely quickly. Useful when cornered.
+			- Icon - Texture2D'520293'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - RandomTeleportation
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- MortalCrash:
+			- Name - Mortal Crash
+			- Description - A devastating uppercut that can send enemies flying.
+			- Icon - Texture2D'520812'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - BLADES
+			- Skill - MortalCrash
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Haste:
+			- Name - Haste
+			- Description - Enhance yourself with magic that allows you to move quickly for a short duration
+			- Icon - Texture2D'520593'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - Haste
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ThrowSpear:
+			- Name - Throw Spear
+			- Description - Toss your spear dealing double the weapons damage!
+			- Icon - Texture2D'520800'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - BLADES
+			- Skill - ThrowSpear
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PrecisionPierce:
+			- Name - Precision Pierce
+			- Description - A deadly, fast stab. Causes bleeding.
+			- Icon - Texture2D'Tex_yellow_26'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - BLADES
+			- Skill - PrecisionPierce
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SweepingEvade:
+			- Name - Sweeping Evade
+			- Description - Jump backwards while sweeping your weapon behind you.
+			- Icon - Texture2D'520370'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - BLADES
+			- Skill - SweepingEvade
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- LeachingSlash:
+			- Name - Leaching Slash
+			- Description - A fast, tearing slash that deals damage as well as leeches health from the enemy.
+			- Icon - Texture2D'Tex_red_31'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - LeachingSlash
+			- AttackApplysDebuff? - false
+			- StartCastSFX - SoundWave'Dark_Spell_01'
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- GliderSkill:
+			- Name - Glider
+			- Description - Deploy a glider, allowing you to slowly glide to the ground.
+			- Icon - Texture2D'Tex_blue_2'
+			- Cooldown - 20
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - GADGETS
+			- Skill - Glider
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BottomlessBarrel:
+			- Name - Bottomless Barrel
+			- Description - Enchant your firearm with magical properties that allow you to fire without reloading for a short period of time.
+			- Icon - Texture2D'520360'
+			- Cooldown - 120
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 65
+			- SkillclassTabName - RANGED
+			- Skill - UnlimitedAmmoSkill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- CrushingBlow:
+			- Name - Crushing Blow
+			- Description - Leap forward and swing your halberd downward, dealing significant damage to all in its path,
+			- Icon - Texture2D'Tex_yellow_27'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - BLADES
+			- Skill - CrushingBlow
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- DashingStrike:
+			- Name - Dashing Strike
+			- Description - A quick, deadly strike.
+			- Icon - Texture2D'520370'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - DashingStrike
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Ambush:
+			- Name - Ambush
+			- Description - Wreathe yourself in smoke and leap into the air before slamming to the ground, causing a small explosion.
+			- Icon - Texture2D'520780'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - BLADES
+			- Skill - Ambush
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Whispform:
+			- Name - Whisp-form
+			- Description - Take on the form of a whisp and triple your movement speed. Enemies cannot see you in this form.
+			- Icon - Texture2D'Tex_violet_7'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Whisp-form
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ParalyzingStab:
+			- Name - Paralyzing Stab
+			- Description - This stab deals substantial damage and also paralyzes the enemy.
+			- Icon - Texture2D'Tex_green_6'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - BLADES
+			- Skill - ParalyzingStab
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 30
+			- SpellType - SpellType::NewEnumerator0
+		- BombBullet:
+			- Name - Bomb Bullet
+			- Description - Launch a small grenade from the barrel of your gun.
+			- Icon - Texture2D'Tex_yellow_2'
+			- Cooldown - 12
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - RANGED
+			- Skill - GrenadeBullet
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ShrinkCurse:
+			- Name - Shrink Curse
+			- Description - A spell that shrinks the target, slows movement and subjects them to increased damage.
+			- Icon - Texture2D'500006'
+			- Cooldown - 10
+			- CastngTime - 0.2
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - ShrinkCurseSkill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - SoundCue'DarkMagic_Fast'
+			- EndCastFireSFX - SoundCue'DarkMagic_Fast'
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Impale:
+			- Name - Impale
+			- Description - Thrust your spear into the enemy, dealing damage and causing them to bleed
+			- Icon - Texture2D'520773'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - BLADES
+			- Skill - Impale
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RadialShield:
+			- Name - Radial Shield
+			- Description - Summons a dome shield around you that protects you from any incoming projectiles
+			- Icon - Texture2D'510133'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - DomeShield
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ThrowKunai:
+			- Name - Throw Kunai
+			- Description - Quickly Throw a Kunai. Doesn't deal much damage, but can be useful in many situations.
+			- Icon - Texture2D'520270'
+			- Cooldown - 0.5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - BLADES
+			- Skill - ThrowKunai
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 35
+			- SpellType - SpellType::NewEnumerator0
+		- Emberspark:
+			- Name - Emberspark
+			- Description - The most standard of Pyromancy spells - a simple fireball! Has a chance to ignite enemies.
+			- Icon - Texture2D'520170'
+			- Cooldown - 0.5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - SoundCue'Firebolts'
+			- EndCastFireSFX - SoundCue'Firebolts'
+			- Damage - 25
+			- SpellType - SpellType::NewEnumerator2
+		- ArcingEnergy:
+			- Name - Arcing Energy
+			- Description - Fire a bolt of magical energy that arcs to random enemies upon impact!
+			- Icon - Texture2D'510133'
+			- Cooldown - 3
+			- CastngTime - 0.4
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - SoundCue'Thunderbolt'
+			- Damage - 100
+			- SpellType - SpellType::NewEnumerator2
+		- Emberwall:
+			- Name - Emberwall
+			- Description - Conjure a wall of flame. Any enemies that walk through it will be ignited.
+			- Icon - Texture2D'Tex_red_30'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - SoundCue'Firebolts'
+			- EndCastFireSFX - SoundWave'Fire_Spell_15'
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IcicleSpike:
+			- Name - Icicle Spike
+			- Description - A trap-type spell. When an enemy steps on the affected area, a spike of ice punches through the ground under their feet.
+			- Icon - Texture2D'520792'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - SoundWave'Ice_Spell_17'
+			- EndCastFireSFX - SoundWave'Ice_Spell_02'
+			- Damage - 150
+			- SpellType - SpellType::NewEnumerator0
+		- Flamewinds:
+			- Name - Flamewinds
+			- Description - Summon a tornado of flame that ignites enemies and sends them flying into the air
+			- Icon - Texture2D'520343'
+			- Cooldown - 50
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SummonUndeadWarrior:
+			- Name - Summon Undead Warrior
+			- Description - Summon and undead warrior to fight at your side
+			- Icon - Texture2D'SK_Character_Skeleton_Soldier_01'
+			- Cooldown - 10
+			- CastngTime - 0.4
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - SummonUndeadWarrior
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - SoundWave'Shadow_Attack_9'
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SummonUndeadPawn:
+			- Name - Summon Undead Pawn
+			- Description - Summon a weak undead pawn to assist you in battle.
+			- Icon - Texture2D'SK_Character_Skeleton_Soldier_01'
+			- Cooldown - 15
+			- CastngTime - 0.4
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - SummonUndeadPawn
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - SoundWave'Shadow_Attack_9'
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SummonWolfFamiliar:
+			- Name - Summon Wolf Familiar
+			- Description - Summon a spirit of a wolf to aid you in battle.
+			- Icon - Texture2D'520793'
+			- Cooldown - 15
+			- CastngTime - 0.4
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - SummonWolfFamiliar
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - SoundWave'Shadow_Attack_9'
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ShieldCharge:
+			- Name - Shield Charge
+			- Description - Raise your shield and sprint forward, knocking enemies down and out of the way!
+			- Icon - Texture2D'Tex_red_1'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - ShieldCharge
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- TeleportationArrow:
+			- Name - Teleportation Arrow
+			- Description - Fire an arrow that will teleport you to its location upon impact.
+			- Icon - Texture2D'520113'
+			- Cooldown - 15
+			- CastngTime - 0.25
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Invisibility:
+			- Name - Invisibility
+			- Description - Turn invisible for 15 seconds
+			- Icon - Texture2D'Tex_blue_35'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 75
+			- SkillclassTabName - MAGIC
+			- Skill - Invisibility
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator3
+		- Push:
+			- Name - Radial Push
+			- Description - Pushes any physics-based object within range in the direction you are facing! Can also knock over weaker enemies and stagger stronger ones.
+			- Icon - Texture2D'Tex_Brown_19'
+			- Cooldown - 5
+			- CastngTime - 0.2
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - SoundWave'Arcane_Spell_07'
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- AntiGravity:
+			- Name - AntiGravity
+			- Description - Enchants all nearby physics-based objects with antigravity for a short amount of time.
+			- Icon - Texture2D'520283'
+			- Cooldown - 10
+			- CastngTime - 0.5
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - SoundWave'Arcane_Spell_07'
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PushSingle:
+			- Name - Concentrated Force
+			- Description - Pushes the nearest physics-based object with great force.
+			- Icon - Texture2D'Tex_violet_28'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PullSingle:
+			- Name - Retrieval
+			- Description - Pulls the nearest physics-based object toward you.
+			- Icon - Texture2D'520980'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- AntiGravitySingle:
+			- Name - Concentrated Antigravity
+			- Description - The nearest physics-based object within range is enchanted with anti-gravity for a few seconds.
+			- Icon - Texture2D'520283'
+			- Cooldown - 10
+			- CastngTime - 0.5
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - SoundWave'Arcane_Spell_07'
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SpawnRocks:
+			- Name - Conjure Rock
+			- Description - Summons a medium sized rock. Hit to use as a projectile!
+			- Icon - Texture2D'T_Geomancer14'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SpawnBoulder:
+			- Name - Conjure Boulder
+			- Description - Summons a massive boulder.
+			- Icon - Texture2D'510104'
+			- Cooldown - 6
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SpawnLandslide:
+			- Name - Landslide
+			- Description - Spawns dozens of small rocks.
+			- Icon - Texture2D'520273'
+			- Cooldown - 20
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 40
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SummonStonePlatform:
+			- Name - Stone Platform
+			- Description - [object Object]
+			- Icon - Texture2D'Tex_yellow_5'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- AntigravityRain:
+			- Name - AntigravityRain
+			- Description - Raises all physics objects around you into the air before slamming them back down to the ground with great force.
+			- Icon - Texture2D'Tex_violet_8'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RadialPull:
+			- Name - Radial Pull
+			- Description - Pulls all nearby physics objects toward you.
+			- Icon - Texture2D'Tex_blue_16'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- TelekeneticSpin:
+			- Name - TelekeneticSpin
+			- Description - Spins the nearest physics object in place.
+			- Icon - Texture2D'Tex_blue_15'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - None
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RadialTelekeneticSpin:
+			- Name - Radial Telekenetic Spin
+			- Description - Makes all nearby physics objects spin in place.
+			- Icon - Texture2D'Tex_blue_15'
+			- Cooldown - 20
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - None
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SummonRockSpear:
+			- Name - Conjure Rockspear
+			- Description - Summons a floating rock, charged with explosive energy. Make it hit surfaces or enemies with enough force and it will explode!
+			- Icon - Texture2D'Tex_yellow_5'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IncreaseMass:
+			- Name - Increase Mass
+			- Description - Increases the weight of the nearest physics object. Useful when you need a heavy object when none are available! 
+			- Icon - Texture2D'Tex_Brown_20'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - None
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IncreaseSize:
+			- Name - Increase Size
+			- Description - Increases the size of the nearest physics object.
+			- Icon - Texture2D'Tex_Brown_20'
+			- Cooldown - 15
+			- CastngTime - 0.1
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ObjectTeleporter:
+			- Name - Object Teleporter
+			- Description - Spawns a portal for physics-based objects. Throw the runestone to the location you want the exit portal to appear - after the portal is spawned, throw objects through the entry portal! 
+			- Icon - Texture2D'Tex_blue_25'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - ObjectTeleporter
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BigBomb:
+			- Name - Big Bomb
+			- Description - Toss a big bomb that deals moderate damage, but pushes enemies away from the explosion area.
+			- Icon - Texture2D'500004'
+			- Cooldown - 5
+			- CastngTime - 0.2
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 200
+			- SpellType - SpellType::NewEnumerator0
+		- Duplicator:
+			- Name - Duplicator
+			- Description - Duplicates the nearest physics object
+			- Icon - Texture2D'520063'
+			- Cooldown - 10
+			- CastngTime - 0.2
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- AirKick:
+			- Name - Air Kick
+			- Description - Perform a spinning kick that blasts forth an orb of air.
+			- Icon - Texture2D'520640'
+			- Cooldown - 3
+			- CastngTime - 0.5
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Air
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - SoundCue'Wind_Magic'
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- GroundStomp:
+			- Name - GroundStomp
+			- Description - Slam your foot into the ground, staggering nearby enemies and throwing nearby objects into the air.
+			- Icon - Texture2D'520070'
+			- Cooldown - 20
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - GroundStomp
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- EarthPunch:
+			- Name - [object Object]
+			- Description - [object Object]
+			- Icon - Texture2D'520070'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Earth
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BoulderStomp:
+			- Name - Boulder Stomp
+			- Description - Stomp your foot into the ground, launching a medium-size boulder out of the ground and into the air directly in front of you.
+			- Icon - Texture2D'510151'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - GroundStomp
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SummonTree:
+			- Name - Summon Tree
+			- Description - Stomp the ground, summoning a tree to grow from the earth in front of you!
+			- Icon - Texture2D'Tex_green_26'
+			- Cooldown - 20
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - SummonTree
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RockRamp:
+			- Name - Impaling Rock
+			- Description - Slam the ground making a sharp rock pierce out of the earth in front of you.
+			- Icon - Texture2D'510064'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - RockRamp
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Firebounce:
+			- Name - Bouncing Fireball
+			- Description - Fire a bouncing orb of flame that explodes when it impacts with an enemy. If the orb does not touch an enemy, it will explode after a few seconds. Can also be picked up.
+			- Icon - Texture2D'520341'
+			- Cooldown - 6
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ArcaneBolt:
+			- Name - Arcane Bolt
+			- Description - Fire a small bolt of Arcane magic. Can be fired in quick succession!
+			- Icon - Texture2D'Tex_blue_22'
+			- Cooldown - 0.25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 25
+			- SpellType - SpellType::NewEnumerator2
+		- ArcaneOrb:
+			- Name - Arcane Orb
+			- Description - A larger version of Arcane Bolt. More magic, more damage, longer cooldown.
+			- Icon - Texture2D'Tex_Blue_39'
+			- Cooldown - 1.5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - SoundWave'Magic_Cast_10'
+			- EndCastFireSFX - null
+			- Damage - 50
+			- SpellType - SpellType::NewEnumerator2
+		- MinorSelfHealing:
+			- Name - Minor Self-Healing
+			- Description - Heal youself 50 points.
+			- Icon - Texture2D'Tex_red_15'
+			- Cooldown - 15
+			- CastngTime - 3
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 50
+			- SpellType - SpellType::NewEnumerator3
+		- SpawnPebble:
+			- Name - Summon Pebble
+			- Description - Summon a small rock from the ground. Can be picked up and used as a weapon or thrown.
+			- Icon - Texture2D'Tex_gray_7'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Meteor:
+			- Name - Meteor
+			- Description - Call down a massive meteor from the skies to annihilate your enemies. Will arch through the sky to impact at the area you point at when casting the spell.
+			- Icon - Texture2D'T_Pyromancer18'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 500
+			- SpellType - SpellType::NewEnumerator2
+		- MoltenMissile:
+			- Name - Molten Missile
+			- Description - Cast a ball of molten metal that allows for mortar-like attacks!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FireMoltenShell'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PrecisionPush:
+			- Name - Precision Push
+			- Description - Pushes the object you are looking at with great force. Must be looking at physics-based object to have effect.
+			- Icon - Texture2D'imgonline-com-ua-ReplaceColor-9Q4NhyyvnCntf'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PrecisionPull:
+			- Name - Precision Pull
+			- Description - Pulls the object you are looking at towards you. Must be looking at physics-based object to have effect.
+			- Icon - Texture2D'imgonline-com-ua-ReplaceColor-dj3GUcWP5XlR6y9a'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- LightningStrike:
+			- Name - Lightning Strike
+			- Description - Summons a bolt of lightning from the sky
+			- Icon - Texture2D'510120'
+			- Cooldown - 6
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- LightningFury:
+			- Name - Lightning Fury
+			- Description - HOLD and RELEASE to summon several bolts of lightning from the sky
+			- Icon - Texture2D'T_Electromancer11'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ArcBeam:
+			- Name - Arc Beam
+			- Description - Fire a beam of pure electricity from your hands. Can enchant physics objects with electricity for 15 seconds.
+			- Icon - Texture2D'510343'
+			- Cooldown - 35
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ArcBeam1:
+			- Name - Purge Bolt
+			- Description - Fire an extremely fast bolt of electricity that explodes with great force. Can enchant objects with electricity
+			- Icon - Texture2D'520060'
+			- Cooldown - 6
+			- CastngTime - 0.2
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 60
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- MoltenBeam:
+			- Name - Molten Beam
+			- Description - A concentrated beam of molten lead. Ignites enemies and objects.
+			- Icon - Texture2D'Tex_yellow_30'
+			- Cooldown - 35
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- StabStrike:
+			- Name - Stab Strike
+			- Description - Jump into the air and quickly stab diagonally downwards, dealing damage and making enemies bleed
+			- Icon - Texture2D'520122'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - BLADES
+			- Skill - StabStrike
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BurningStrikes:
+			- Name - Burning Strikes
+			- Description - Swing your weapon extremely fast and finish with an aerial strike, wreathed in flame
+			- Icon - Texture2D'520121'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 40
+			- SkillclassTabName - BLADES
+			- Skill - StabStrike1
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 25
+			- SpellType - SpellType::NewEnumerator0
+		- FireRune:
+			- Name - Fire Rune
+			- Description - Throw any physics object into the Rune Ring and it will ingite with magical fire.
+			- Icon - Texture2D'520123'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- FreezeSpike:
+			- Name - Frostbolt
+			- Description - A bolt of ice that freezes anything it touches
+			- Icon - Texture2D'T_Nhance_RPG_Icons_IcePrison'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- FrostBeam:
+			- Name - Frost Beam
+			- Description - A concentrated beam of frost that freezes all in its path
+			- Icon - Texture2D'520062'
+			- Cooldown - 35
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IceRune:
+			- Name - Ice Rune
+			- Description - Throw any physics object into the Rune Ring and it will freeze in place. Useful when objects are being thrown at you.
+			- Icon - Texture2D'Tex_blue_4'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IceWall:
+			- Name - Ice Wall
+			- Description - Conjure a huge wall of ice that lasts for 15 seconds before melting.
+			- Icon - Texture2D'Tex_blue_30'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ChargedBlade:
+			- Name - Charged Blade
+			- Description - Charge your weapon for a devastating stab which blasts a beam of energy out of the tip of your weapon.
+			- Icon - Texture2D'520090'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - BLADES
+			- Skill - ChargedBlade
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 100
+			- SpellType - SpellType::NewEnumerator0
+		- BatterUp:
+			- Name - Batter Up
+			- Description - Stomp the ground, launching nearby objects into the air then preform a spinning attack that launches objects in front of you with great force
+			- Icon - Texture2D'510221'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - BLADES
+			- Skill - BatterUp
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 100
+			- SpellType - SpellType::NewEnumerator0
+		- ShieldShove:
+			- Name - Shield Shove
+			- Description - Swing your shield in front of you. Doesn't deal a whole lot of damage, but makes weak enemies ragdoll and tough enemies stagger. 
+			- Icon - Texture2D'Tex_red_5'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - ShieldShove
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 30
+			- SpellType - SpellType::NewEnumerator0
+		- ThrowShield:
+			- Name - Throw Shield
+			- Description - Throw your shield with great force before calling it back to your hand.
+			- Icon - Texture2D'T_Guardian8'
+			- Cooldown - 2
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - ThrowShield
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 25
+			- SpellType - SpellType::NewEnumerator0
+		- ThunderCut:
+			- Name - Thunder Cut
+			- Description - Charge your weapon with electrical magic then jump forward, cutting in front of you and calling a bolt of lightning to strike in front of you.
+			- Icon - Texture2D'Tex_yellow_7'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 60
+			- SkillclassTabName - None
+			- Skill - StabStrike2
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 200
+			- SpellType - SpellType::NewEnumerator0
+		- LeapThrash:
+			- Name - Leap Thrash
+			- Description - Leap forward and slice downward, causing a great deal of damage.
+			- Icon - Texture2D'Tex_yellow_16'
+			- Cooldown - 6
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - LeapThrash
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- QuakingSmash:
+			- Name - Quaking Smash
+			- Description - Slam the ground, staggering enemies with a slight chance of ragdolling them. Afer the third strike, unleash an earth-based attack, ravaging enemies in your path.
+			- Icon - Texture2D'520242'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - BLADES
+			- Skill - StabStrike3
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 100
+			- SpellType - SpellType::NewEnumerator0
+		- HomingArrow:
+			- Name - Homing Arrow
+			- Description - Fire this arrow into the air. After a short moment, it will automatically shoot toward the nearest enemy.
+			- Icon - Texture2D'Tex_yellow_34'
+			- Cooldown - 5
+			- CastngTime - 0.8
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - RANGED
+			- Skill - HomingArrow
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 100
+			- SpellType - SpellType::NewEnumerator0
+		- SpreadShot:
+			- Name - Spreadshot
+			- Description - Fire three arrows at once in a cone in front of you. Each arrow does 70 damage.
+			- Icon - Texture2D'Tex_green_4'
+			- Cooldown - 5
+			- CastngTime - 0.5
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - RANGED
+			- Skill - Spreadshot
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 70
+			- SpellType - SpellType::NewEnumerator0
+		- FrostArrow:
+			- Name - Frost Arrow
+			- Description - Fire an arrow that has a chance to freeze enemies.
+			- Icon - Texture2D'Tex_blue_14'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 70
+			- SpellType - SpellType::NewEnumerator0
+		- Savagery:
+			- Name - Savagery
+			- Description - An incredibly powerful strike that decapitates enemies if it deals the killing blow.
+			- Icon - Texture2D'Tex_red_12'
+			- Cooldown - 6
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - BLADES
+			- Skill - StabStrike4
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 150
+			- SpellType - SpellType::NewEnumerator0
+		- DevistatingBlow:
+			- Name - Devistating Blow
+			- Description - A heavy two handed strike. Deals substantial damage.
+			- Icon - Texture2D'520301'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - DevistatingBlow
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 120
+			- SpellType - SpellType::NewEnumerator0
+		- WideSweep:
+			- Name - Wide Sweep
+			- Description - A quick low sweep that can hit many enemies at once.
+			- Icon - Texture2D'WhiteSlash'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - WideSweep
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 80
+			- SpellType - SpellType::NewEnumerator0
+		- UnyieldingSlash:
+			- Name - Unyielding Slash
+			- Description - A powerful downward slash that, upon impact, releases a small explosion.
+			- Icon - Texture2D'520322'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - BLADES
+			- Skill - WideSweep
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 100
+			- SpellType - SpellType::NewEnumerator0
+		- RainArrows:
+			- Name - Rain of Arrows
+			- Description - Loose 3 arrows into the air that burst into smaller arrows that rain down upon your enemies.
+			- Icon - Texture2D'Tex_yellow_6'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BoarCharge:
+			- Name - Boar Charge
+			- Description - Summon a boar that charges at the marker that is placed on the ground when casting the spell.
+			- Icon - Texture2D'Tex_red_23'
+			- Cooldown - 20
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Eruption:
+			- Name - Eruption
+			- Description - Cause an eruption of fire to spew from the ground where ever you might be looking.
+			- Icon - Texture2D'520171'
+			- Cooldown - 10
+			- CastngTime - 0.25
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Manahammer:
+			- Name - Manahammer
+			- Description - Summon a spinning hammer made of pure mana. Enemies hit by the hammer take 75 damage and are sent flying.
+			- Icon - Texture2D'520812'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 45
+			- SkillclassTabName - None
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- KingdomCome:
+			- Name - Kingdom Come
+			- Description - Cast an orb of dark magic that explodes the target from the inside. If the enemy is killed by the explosion, all of their limbs are dismembered in the explosion.
+			- Icon - Texture2D'520153'
+			- Cooldown - 25
+			- CastngTime - 0.2
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - KingdomCome
+			- AttackApplysDebuff? - false
+			- StartCastSFX - SoundCue'DarkMagic_Fast'
+			- EndCastFireSFX - SoundCue'DarkMagic_Fast'
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RockEruption:
+			- Name - Rock Eruption
+			- Description - Cause an eruption of fire to spew from the ground where ever you might be looking.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FireRain'
+			- Cooldown - 10
+			- CastngTime - 0.25
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RapidStrikes:
+			- Name - Rapid Strikes
+			- Description - Slow time then unleash a series of strikes.
+			- Icon - Texture2D'520102'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - RapidStrikes
+			- Skill - RapidStrikes
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 25
+			- SpellType - SpellType::NewEnumerator0
+		- ToTheHeavens:
+			- Name - To The Heavens
+			- Description - Make all nearby enemies fly into the air before being propelled back to the ground at high speeds.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyBeam_2'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HelplesslyFloating:
+			- Name - Helplessly Floating
+			- Description - Make all light to mid-weight enemies float into the air for a few seconds before dropping back to the ground.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ArcaneWings'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 40
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- TimeWarpBubble:
+			- Name - Timewarp Bubble
+			- Description - Summon a large bubble that slows down projectiles and enemies.
+			- Icon - Texture2D'T_TranquilityOrb'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- GaleOfFrost:
+			- Name - GaleOfFrost
+			- Description - Freeze all enemies around you for 10 seconds.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_Snowflake'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IhersRevenge:
+			- Name - Ihers Revenge
+			- Description - Summon the Spear of Iher to impale an enemy. 
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyPeak'
+			- Cooldown - 20
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Charge:
+			- Name - Charge
+			- Description - Motivate your troops with a battlecry! Increases friendly troop attack and movement speed
+			- Icon - Texture2D'Tex_red_10'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MELEE
+			- Skill - Charge
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Shieldwall:
+			- Name - Shieldwall
+			- Description - Orders all shield-bearing troops to form a line and raise their shields. Doubles their defence.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowBarrier'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - Leadership
+			- Skill - ShieldWall
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- FollowMe:
+			- Name - Follow Me!
+			- Description - All nearby troops abandon their current task and follow you. Useful when getting out of tight spots!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyHand'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - Leadership
+			- Skill - FollowMe
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ArcherVolley:
+			- Name - Archer Volley
+			- Description - Orders all of your bow or crossbow-wielding troops to release two volleys of arrows.
+			- Icon - Texture2D'520261'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 40
+			- SkillclassTabName - Leadership
+			- Skill - Archer
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- MusketVolley:
+			- Name - Musket Volley
+			- Description - Orders all of your musket-wielding troops to fire at the designated location.
+			- Icon - Texture2D'520350'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 40
+			- SkillclassTabName - Leadership
+			- Skill - Musket
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WeaponEnchantmentFire:
+			- Name - Fire Weapon
+			- Description - Imbue your weapon with Manafire. Your weapon will now ignite enemies.
+			- Icon - Texture2D'520120'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 40
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WeaponEnchantmentIce:
+			- Name - Ice Weapon
+			- Description - Imbue your weapon with Manafrost. You weapon now chills the enemy, slowing their movement.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_IceEmpower'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 40
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WeaponEnchantmentElectricity:
+			- Name - Electric Weapon
+			- Description - Imbue your weapon with Manathunder. Your weapon deals more damage and has a chance to blast enemies away upon killing them.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HammerOfThunder'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 40
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WindsOfEllismere:
+			- Name - Winds Of Ellismere
+			- Description - Cast six slowing projectiles then finish with a powerful leaping strike! 
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NightmareBlade'
+			- Cooldown - 35
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - BLADES
+			- Skill - RapidStrikes1
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 100
+			- SpellType - SpellType::NewEnumerator0
+		- TitansFlurry:
+			- Name - Titans Flurry
+			- Description - Double your unarmed damage and unleash a flurry of extremely rapid blows.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ManaEntagle'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - RapidStrikes2
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HarrowingArrow:
+			- Name - Harrowing Arrow
+			- Description - [object Object]
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ArcaneArrow'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- LiquidMetalArrow:
+			- Name - Liquid Metal Arrow
+			- Description - [object Object]
+			- Icon - Texture2D'T_BloodArrow'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- StoneShield:
+			- Name - Stone Shield
+			- Description - Stomp the ground, summoning a block of stone in front of you. SHOVE the block to send it sliding forwards!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_EarthWall'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RockFist:
+			- Name - Rock Fist
+			- Description - Use when unarmed. Turn your fists to stone. While spell is active, unarmed attacks deal 3x damage!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NatureUnity'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- EarthEnergyBall:
+			- Name - Earth Energy Ball
+			- Description - Kick while dragging your foot on the ground, creating a ball of earthen energy that quickly blasts off your foot!
+			- Icon - Texture2D'T_OrbOfDragonScale'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- MendingMelody:
+			- Name - Mending Melody
+			- Description - A soothing tune that heals you!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NatureHeal'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SongOfIllumination:
+			- Name - Song of Illumination
+			- Description - Summons a small orb of light that follows you.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyWhirlpool'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- InfernosRefrain:
+			- Name - Inferno's Refrain
+			- Description - A tune that ignites the ground around you!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FireTwist'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PlucksOfPoison:
+			- Name - Plucks of Poison
+			- Description - A dark tune that summons a cloud of poisonous gas.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_EmbraceTheLife'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Cindertune:
+			- Name - Cindertune
+			- Description - A fierce melody that casts a ball of fire!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyStrike'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WeightlessHymn:
+			- Name - Weightless Hymn
+			- Description - A beautiful tune that makes all nearby enemies and objects weightless!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ManaGlimmer'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Stormsong:
+			- Name - StormSong
+			- Description - A haunting song that changes the weather!
+			- Icon - Texture2D'T_FrozenLightning'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Cloudwake:
+			- Name - Cloudwake
+			- Description - A light song that summons a cloud that can be grappled and walked on.
+			- Icon - Texture2D'Tex_blue_13'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Pestilence:
+			- Name - Pestilence
+			- Description - Cast a ball of disease that poisons enemies.
+			- Icon - Texture2D'Tex_green_5'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BlinkStrikes:
+			- Name - Blink Strikes
+			- Description - Automatically target 3 enemies, teleport to them and slash them with your weapon multiple times!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_SoulEmpower'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - BlinkStrikes
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- MindsEyeArrow:
+			- Name - Minds Eye Arrow
+			- Description - Shoot an arrow that allows you to see through the arrows perspective and control it with your mind!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyArrow'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- TossEnemy:
+			- Name - TossEnemy
+			- Description - Pick up and throw your target!
+			- Icon - Texture2D'T_Brawler2'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Discombobulate:
+			- Name - Discombobulate
+			- Description - [object Object]
+			- Icon - Texture2D'T_HandsOfBlood'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MELEE
+			- Skill - Discombobulate
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HammerThrow:
+			- Name - Fire Bonk
+			- Description - Throw an enchanted flaming hammer that detonates after a short period.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FieryHammer'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - None
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IceBubble:
+			- Name - Ice Bubble
+			- Description - A sphere of frost magic. Enemies that reside in the sphere for too long are frozen solid.
+			- Icon - Texture2D'T_WaterBomb'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- FlashCleave:
+			- Name - Flash Cleave
+			- Description - Warp forwad and slash your weapon, dealing 3x the weapons damage.
+			- Icon - Texture2D'T_NaturesAmplification'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - FlashCleave
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- NatureLightning:
+			- Name - Nature Lightning
+			- Description - Lift into the air before casting 3 bolts of bolts of pure natural energy.
+			- Icon - Texture2D'T_NatureLighting'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ConjurePalisade:
+			- Name - Conjure Palisade
+			- Description - Summon a deadly spike wall, just waiting for you to kick an enemy into it.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ChaosArmor'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- CarrionFlock:
+			- Name - Carrion Flock
+			- Description - Summon a ravenous flock of carrion birds from your palm that attach to enemies and deal sigificant damage over time.
+			- Icon - Texture2D'T_Druid10'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HellhandSmash:
+			- Name - Hellhand Toss
+			- Description - Summon a great skeletal hand from the depths of hell to launch your enemies through the air.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_BloodHand'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator2
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RoanansCall:
+			- Name - Roanan's Call
+			- Description - Transform into a Direwolf for 30 seconds. Pressing E at any time will transform you back to your human form.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_SoulGrowl'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- TarosRevenge:
+			- Name - Taro's Revenge
+			- Description - Transform into the physical form of Taro, the mighty flamed hawk.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_Phoenix'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Reapwing:
+			- Name - Reapwing Form
+			- Description - Transform into a Reaping, plaguing those in your path.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ChaosWing'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Whitherskull:
+			- Name - Whitherskull
+			- Description - Throw a sentient metallic skull with great force. Upon impact, the skull lets out a scream and launches in a random direction.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_BloodRage'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Rimebeak:
+			- Name - Rimebeak Form
+			- Description - Transform into a Rimebeak, a large, ice-element bird.
+			- Icon - Texture2D'T_IceSpear'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Thunderbill:
+			- Name - Thunderbill Form
+			- Description - Transform into the lightning-wreathed bird, the Thunderbill. 
+			- Icon - Texture2D'T_SpiritualLightning'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- MissileBird:
+			- Name - Carrion Missile
+			- Description - Transform into a bird that explodes upon impact!
+			- Icon - Texture2D'T_Phoenix'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- DragonForm:
+			- Name - Fire Dragon Form
+			- Description - Take the form of a fire dragon. 
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FireBreath'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IgnitionKick:
+			- Name - Ignition Kick
+			- Description - A deadly double kick. The first kick launches the target into the air, the second kick impacts the enemy with great force and ignites them.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowSpeed'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - Kick
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BowOfTheAncients:
+			- Name - Bow of the Ancients
+			- Description - Summon the Bow of the Ancients, a shortbow that shoots extremely fast, explosive arrows. Lasts 15 seconds.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_SoulArrow'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ShadowBlink:
+			- Name - Shadow Blink
+			- Description - Warp behind your targeted enemy perform a series of devastating stab attacks. The first hit does x3 damage.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowStab'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - ShadowBlink
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- NatureLightning_0:
+			- Name - Nature Lightning
+			- Description - Lift into the air before casting 3 bolts of bolts of pure natural energy.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NightmareBolt'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BarrelForm:
+			- Name - Random Object Form
+			- Description - Transform into a random piece of furniture! Jumping when in this form launches the object in the direction you are looking.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_EarthDice'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - None
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BalloonArrow:
+			- Name - Balloon Arrow
+			- Description - Shoot a balloon attached to an arrow. Lifts physics objects and enemies, provided you attach enough balloons.
+			- Icon - Texture2D'Tex_emerald_2'
+			- Cooldown - 2
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- LorginsAnvil:
+			- Name - Lorgin's Anvil
+			- Description - Summon a massive anvil that, if it hits the ground hard enough, launches nearby enemies into the air.
+			- Icon - Texture2D'T_HammerOfJustice'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RingOfLightning:
+			- Name - Ring of Lightning
+			- Description - Any arrows/bullets shot through the ring are transformed into bolts of thunder.
+			- Icon - Texture2D'T_FrozenMoon'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - LightningRing
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- GrapplePointArow:
+			- Name - Grapple Arrow
+			- Description - Shoot a massive wooden spike that attaches to nearly any surface, allowing you to attach you grapple hook to it.
+			- Icon - Texture2D'T_NatureStrike'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HarvestingSeason:
+			- Name - Harvesting Season
+			- Description - Summon a handful of angry pitchfork-wielding peasants. Also summons a pitchfor for you so that you can join in on the angry mob.
+			- Icon - Texture2D'Tex_red_10'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- NecroGrip:
+			- Name - Necrotic Grip
+			- Description - Curse the targeted ground with undead magic. Undead hands grab at the ankles of any passerby!
+			- Icon - Texture2D'T_PoisonedHand'
+			- Cooldown - 50
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- EntForm:
+			- Name - Ent Form
+			- Description - Transform into a massive but slow ent!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NatureAmbush'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ShieldSurf:
+			- Name - Shield Surf
+			- Description - Toss your shield under your feet and surf!! Careful, hitting objects or falling too far will cause you to ragdoll!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_CorruptionShield'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SpringShroom:
+			- Name - Spring Shroom
+			- Description - Summon a giant, super bouncy mushroom!
+			- Icon - Texture2D'520552'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BombShroomBarrage:
+			- Name - Spore Bombs
+			- Description - Cast 3 bolts of nature bolts that spread through the ground and sprout several explosive shrooms each. Natural minefields!
+			- Icon - Texture2D'Druid_376'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- StonePrison:
+			- Name - Prison of Stone
+			- Description - Encase your target in a stone prison, weakening them. Any damage done to the enemy while imprisoned is doubled.
+			- Icon - Texture2D'Tex_yellow_31'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ExplosiveChickenForm:
+			- Name - Explosive Chicken Form
+			- Description - Turn into a chicken! Pressing E will cause the chicken to explode.
+			- Icon - Texture2D'Cooked_Chicken'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ChainJail:
+			- Name - Chain Jail
+			- Description - Throw an elemental chain that immobilzes your target. Hitting the chain with an elemental spell will cause the chain to absorb the element and magnify its damage!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_GhostChain'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - ChainJail
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- AnimateSteed:
+			- Name - Animate Steed
+			- Description - Turn any physics-based object into a mount!
+			- Icon - Texture2D'520302'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- VolcanicTrap:
+			- Name - Volcanic Trap
+			- Description - Summon a small volcano that waits for enemies to get close before erupting!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FireBlast'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SpectralArena:
+			- Name - Spectral Arena
+			- Description - Marks an enemy to duel in the Spectral Arena. All damage input, output, mana consumption and all rewards are doubled. 
+			- Icon - Texture2D'T_Nhance_RPG_Icons_UnholySpirit'
+			- Cooldown - 120
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - None
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RockPillar:
+			- Name - Rock Pillar
+			- Description - Summon a pillar of rock that can be used to reach high places or to get out of a sticky situation.
+			- Icon - Texture2D'T_Geomancer15'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- AnimateArachnid:
+			- Name - Animate Arachnid
+			- Description - Turn any physics-based object into a spider mount for 30 seconds!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_SpiderWeb'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- AnimateBat:
+			- Name - Animate Bat
+			- Description - Give any physics object wings and make it into a mount! Press space while mounted to flap wings!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ChaosWing'
+			- Cooldown - 50
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BloodSword:
+			- Name - Ichorian Blade
+			- Description - Summon an Ichorian Blade - A powerful sword that only lasts for 35 seconds.
+			- Icon - Texture2D'BloodMage_95'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 60
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ReanimateCorpse:
+			- Name - Reanimate Corpse
+			- Description - Cast this spell on any enemy corpse to reanimate it. The body will wander and attack any enemies.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_SoulGrave'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SpectralWarriors:
+			- Name - Spectral Warriors
+			- Description - Summon 3 Spectral Warriors for a short time.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyInfusion'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- DwarvenBombSpider:
+			- Name - Spider Bomb
+			- Description - Deploy a spider bomb that walks forwards and detonates when near and enemy or when hit by a projectile.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FireBomb'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - GADGETS
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ExplodeCorpse:
+			- Name - Explode Corpse
+			- Description - Cast this spell upon a corpse. After a short delay, the corpse bursts, creating a deadly, bloodly explosion.
+			- Icon - Texture2D'T_Pyromancer13'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BarrelBarrage:
+			- Name - Barrel Barrage
+			- Description - Summons a barrage of barrels.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowBombs'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - GADGETS
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- EntsGate:
+			- Name - Ents Gate
+			- Description - Summon two portals!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NaturePortal_2'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- StasisBlast:
+			- Name - Stasis Blast
+			- Description - Paralyze an enemy - every hit to the enemy will increase the force applied to them when the paralysis expires.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FrozenArm'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BloodGolem:
+			- Name - Blood Golem
+			- Description - Summon a Blood Golem. Grows with every kill!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_BloodAbomination'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SpiritAmulet:
+			- Name - Spirit Amulet
+			- Description - Toss a Spiritstone that will absorb a stunned animal!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_SpiritAmulet'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SpectralDash:
+			- Name - Spectral Dash
+			- Description - Warp in the direction you are looking. 2 charges before triggering cooldown.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_DeathSwing'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - SpectralDash
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- AbyssKnives:
+			- Name - Abyss Knives
+			- Description - Throw magical daggers that stick into any surface and detonate after a short delay. 3 charges before triggering cooldown.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowThrow'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- MagnetSpikes:
+			- Name - Magnet Spikes
+			- Description - Throw two spikes that stick to any surface. If close enough, the spikes will pull together.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_DeathScepter'
+			- Cooldown - 0.25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BloodSpear:
+			- Name - Blood Spear
+			- Description - Draw blood from yourself or another and shape it into a spear, which is then thrown.
+			- Icon - Texture2D'BloodMage_311'
+			- Cooldown - 6
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Switcharoo:
+			- Name - Switcharoo
+			- Description - Initial cast marks physics object or enemy. Second cast swaps your position with the marked target!
+			- Icon - Texture2D'T_PoisonWhirl'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ChainArrows:
+			- Name - Chain Arrows
+			- Description - Shoot two arrows that link together via a magical chain. 
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyChains'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RouseThePeople:
+			- Name - Rouse the People
+			- Description - Play your lute and attract nearby people. As you play, the people watching slowly donate gold to you.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_CorruptionGold'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- FrozenEarth:
+			- Name - Frozen Earth
+			- Description - Allows you to glide while firing 3 bolts of ice!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FrostRain'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IceShard:
+			- Name - Ice Shard
+			- Description - Shoot a small shard of ice from your fingertip.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_IceShard'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SpearOfIce:
+			- Name - Spear Of Ice
+			- Description - Shoot a long, sharp spear of ice that impales enemies before shattering!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ManaSpike'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PathofIce:
+			- Name - Path of Ice
+			- Description - Cast a beam of frost magic that freezes any surface it touches, turning it into frozen ground, which enemies can slip on!
+			- Icon - Texture2D'T_Cryomancer9'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IcicleBeam:
+			- Name - Icicle Beam
+			- Description - Cast a beam of ice that creates large icicles that, after a short time, shoot off of the surface they're attached to.
+			- Icon - Texture2D'T_Cryomancer2'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ConjureIce:
+			- Name - Conjure Ice
+			- Description - Cast a beam of concentrated frost magic that, upon impact with a surface, instantly freezes into a block of ice that you can walk on.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_IceStream'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IgnitionBeam:
+			- Name - Ignition Beam
+			- Description - A beam of magma that ingites any surface it hits!
+			- Icon - Texture2D'T_HolyRing'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Engulf:
+			- Name - Engulf
+			- Description - Blast a wave of flames from your palm. Short range, but ignites anything the flames touch.
+			- Icon - Texture2D'T_FlameWave'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Steamjet:
+			- Name - Steamjet
+			- Description - Summon a jet of steam that deals no damage, but can be used to launch enemies, objects or even yourself!
+			- Icon - Texture2D'520350'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ConjureStormCloud:
+			- Name - Stormcloud
+			- Description - First cast summons a moving thundercloud. Second cast stops the cloud in its position and strike the ground beneath it!
+			- Icon - Texture2D'T_SpiritualLightning'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Thunderstep:
+			- Name - Thunderstep
+			- Description - Warp forward with your very being imbued with manathunder. If you warp towards the ground from a height, you will cause a thunderous explosion around you.
+			- Icon - Texture2D'T_Electromancer15'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Thunderstep
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Thunderkiss:
+			- Name - Thunderkiss
+			- Description - Paralyze your enemies, making it difficult for them to land hits.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ManaBeam'
+			- Cooldown - 20
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ThrowRock:
+			- Name - Throw Rock
+			- Description - Chuck a fist-sized rock.
+			- Icon - Texture2D'510221'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WoodcuttersAxe:
+			- Name - Woodcutters Axe
+			- Description - Throw an axe!
+			- Icon - Texture2D'Tex_red_12'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Flare:
+			- Name - Flare
+			- Description - A simple spell that can provide light when needed.
+			- Icon - Texture2D'T_SunOrb'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- GoblinForm:
+			- Name - Goblin Form
+			- Description - Turn into a Goblin Whelp. Tricks enemies, so they will not attack you (unless you attack them)
+			- Icon - Texture2D'T_RaisedSpirit'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RockBarrier:
+			- Name - Rock Barrier
+			- Description - Stomp the ground, calling forth a circle of stone to protect you.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_EarthWall'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- FlareArrow:
+			- Name - Flare Arrow
+			- Description - Shoot a magical arrow that provides a great source of light!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyStrike'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Rimeshot:
+			- Name - Rimeshot
+			- Description - Shoot an arrow of frost, freezing all in its path.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_SoulArrow'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- CannonShotArrow:
+			- Name - Cannon Shot Arrow
+			- Description - Shoot an arrow that morphs into a cannonball after a short time!
+			- Icon - Texture2D'T_OrbofShadow'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Trapshot:
+			- Name - Trap Shot
+			- Description - Shoot two arrows to create a tripwire that causes enemies to ragdoll!
+			- Icon - Texture2D'Tex_emerald_10'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Statuification:
+			- Name - Statuification
+			- Description - Turn the target into stone for a brief period.
+			- Icon - Texture2D'Tex_blue_34'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ChiropsWing:
+			- Name - Chirops Wing
+			- Description - Wreath yourself in magical bats that carry you forwards!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_SoulBats'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - ChiropsWing
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- DelayedDetonation:
+			- Name - Delayed Detonation
+			- Description - Makes any physics object inflate and explode! Detonation happens after 2 seconds.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FireBomb'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Recall:
+			- Name - Recall
+			- Description - Throw your weapon then pull yourself to its location!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ChaosEnchantment'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Feed:
+			- Name - Feed
+			- Description - Feed on the blood of your victim. Your vampiric blood makes the victim black out during the bite and immediately seals the bite wound when your teeth are removed.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowRoar'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ConjureTornado:
+			- Name - Conjure Tornado
+			- Description - Gonjure a tornado that can throw objects and enemies, or even provide you with some lift!
+			- Icon - Texture2D'T_SnowWhirlwind'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- MistOfTheNight:
+			- Name - Mist of the Night
+			- Description - Take the form of a magical mist for 5 seconds.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowBreath'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ShadeCloud:
+			- Name - Shade Cloud
+			- Description - Fear the sun no more. Cast into the air to give yourself shade.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowExplosion_2'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ShadowMeld:
+			- Name - Shadow Meld
+			- Description - Become a one with the shadows, literally. Melt into the ground and gain increased movment speed and invisibility. If you leave the shadows, you'll be forced to reveal yourself.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowRaise'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- EarthenPull:
+			- Name - Earthen Pull
+			- Description - Initial cast marks area for extraction - follow up casts pulls rocks from the marked location and launches them at your target.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_UnholyStone'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- NightVision:
+			- Name - Night Vision
+			- Description - Enhance your vision for the night or any dark area.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_UnholyVision'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- AnthoArrows:
+			- Name - Antho Arrows
+			- Description - An arrow wreathed in bees!
+			- Icon - Texture2D'Tex_green_5'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Manashield:
+			- Name - Manashield
+			- Description - Summon a shield of mana, stopping any projectile in its tracks.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_MagicShield_2'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Billow:
+			- Name - Billowing Winds
+			- Description - Summon winds from your hand, allowing you to push objects and enemies and also provides some lift to you!
+			- Icon - Texture2D'T_WaterStrick'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Flamethrower:
+			- Name - Flamethrower
+			- Description - Attaches a geyser of flame onto any surface!
+			- Icon - Texture2D'T_Eruption'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SelfPropulsion:
+			- Name - Self Propulsion
+			- Description - Cast a concentrated jet of flame from your palm, allowing you to fly for a very short duration.
+			- Icon - Texture2D'T_FireInOurHands'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Emberspike:
+			- Name - Emberspike
+			- Description - Throw a spike of magma that, after a few seconds, detonates, spraying magma in a cone.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ChaoticSpikes'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Cinderbullet:
+			- Name - Cinder Bullet
+			- Description - Shoot a small projectile of manafire that deals little damage but can be fired in quick succession.
+			- Icon - Texture2D'T_Fireball'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SolarBlast:
+			- Name - Solar Blast
+			- Description - Call down a small meteor from the sun. Takes a short time to hit the target, but the results are deadly.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_CorruptionBeam'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- KindleBurst:
+			- Name - Kindleburst
+			- Description - Stomp the ground, calling forth a burst of flame at the targeted location.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_CorruptionFire'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 40
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- EruptiveSlag:
+			- Name - Eruptive Slag
+			- Description - Throw a ball of concentrated manafire that sticks to any surface before detonating.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_LavaOrb'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Consumed:
+			- Name - Rend Flesh
+			- Description - Cast on a corpse. Lifts the body from the ground and makes the flesh burst from their bones.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowRaise'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Tear:
+			- Name - Tear
+			- Description - A short-range spell that mimics deadly claws - can even tear bones from flesh!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NightmareSlash'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- DeathlyTouch:
+			- Name - Deathly Touch
+			- Description - Summon a deathly hand that launches forward, damaging and slowing enemies.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_RaiseDead'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ExpelSoul:
+			- Name - Expel Soul
+			- Description - Rip a fragment of your targets soul from thier body, turning it against them.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_SoulDrain'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 40
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- CranialCompanion:
+			- Name - Cranial Companion
+			- Description - If killed by the spell (or if spell is casted on a corpse), the targets head will rip off of its body and become your companion for a short time. Holding RMB and Left Clicking will launch the skull!
+			- Icon - Texture2D'T_SkullOfHate'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- MortalFear:
+			- Name - Mortal Fear
+			- Description - Let out a ghostly scream, making nearby enemies flee in fear.
+			- Icon - Texture2D'T_SpiritualRage'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WatchersPortal:
+			- Name - Watchers Portal
+			- Description - Summon a Watchers Portal that spawns 10 small Watchers that seek targets and explode!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowWhirl'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 60
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WatcherSpawn:
+			- Name - Watcher Spawn
+			- Description - Summon a Watcher from your palm that seeks the nearest enemy.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowEye'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ConjureWatcherArachnid:
+			- Name - Watcher Arachnid
+			- Description - Possess any physics object with a Watcher. Any enemies nearby will be targeted by the Watcher, launching homing projectiles at them.
+			- Icon - Texture2D'T_Water_Eye'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BoneRain:
+			- Name - Bone Rain
+			- Description - Summon a barrage of exploding bones that launch in an arch.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_UnholyBolt'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- DisruptiveDistraction:
+			- Name - Disruptive Distraction
+			- Description - Cast on any physics object to make it yell out insults to attract NPC's!
+			- Icon - Texture2D'520141'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BoneSplinter:
+			- Name - Bone Splinter
+			- Description - Throw a spear of bone that can impale enemies. After a short delay, the spear explodes, sending splinters in all directions
+			- Icon - Texture2D'T_NatureSpikes'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Skullnade:
+			- Name - Skullnade
+			- Description - Summon and throw an enchanted skull that detonates after 2 seconds!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_BloodSkull'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BlazingTrail:
+			- Name - Blazing Trail
+			- Description - Glide forward, leaving a trail of flame behind you.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_Fireborn'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - BlazingTrail
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- NecroBolt:
+			- Name - Necro Bolt
+			- Description - Cast an extremely fast bolt of dark magic. If there is a target close enough, the bolt will attempt to seek the closest target.
+			- Icon - Texture2D'T_ShadowBolt'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 8
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BoneSpikes:
+			- Name - Bone Spikes
+			- Description - Call forth a cone of bone spikes from the ground!
+			- Icon - Texture2D'500008'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Rimeblast:
+			- Name - Rimeblast
+			- Description - Throw a grenade of ice that explodes and freezes neaby enemies and objects
+			- Icon - Texture2D'T_IceBall'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 40
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IceSpikes:
+			- Name - Ice Spike
+			- Description - Summon icicles to burst out of the ground in a line in front of you!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_IceGlacier'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IceNeedle:
+			- Name - Ice Needle
+			- Description - Small shards of ice that deal little damage, but chill enemies. 
+			- Icon - Texture2D'T_Cryomancer18'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- GlacierBurst:
+			- Name - Glacier Burst
+			- Description - Summon crystalized ice to burst from the ground, damaging and impaling enemies in its way.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_IcySpikes'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Spinslash:
+			- Name - Spinslash
+			- Description - Spin with your weapon extended, damaging enemies all around you. Deals x3 weapon damage.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FrozenWhirl'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- AchillesSlash:
+			- Name - Achilles Slash
+			- Description - A low slash that slows enemies, and if this attack deals the killing blow, chops legs off.
+			- Icon - Texture2D'Tex_red_13'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Plunge:
+			- Name - Plunge
+			- Description - When in the air, activate this skill to plunge to the ground!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FireSword'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RelentlessImpalement:
+			- Name - Relentless Pummeling
+			- Description - Grab your target, immobilizing them. LMB to bash with your pommel and RMB to throw the enemy! 
+			- Icon - Texture2D'T_BloodStrike'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- VisceralImpalement:
+			- Name - Visceral Impalement
+			- Description - Run your weapon through the belly of your enemy, dealing x6 weapon damage.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolySword'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ShieldPlow:
+			- Name - Shield Plow
+			- Description - Charge forward with your shield, dealing damage to any who stand in your way.
+			- Icon - Texture2D'T_Guardian1'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Frontflip:
+			- Name - Frontflip
+			- Description - Give yourself an extra mid-air boost! 
+			- Icon - Texture2D'520620'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BendThyKnee:
+			- Name - Bend Thy Knee
+			- Description - Stab your weapon downwards into the enemy, dealing x3 weapon damage before ripping it out, dealing x3 damage again.
+			- Icon - Texture2D'T_Berserker8'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Embersplit:
+			- Name - Embersplit
+			- Description - Leap into the air and whip your weapon horizontally in front of you, creating a wall of flame.
+			- Icon - Texture2D'520143'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- DelayedSlashes:
+			- Name - Delayed Slashes
+			- Description - 4 deadly slashes that each deal x2 weapon damage. The final attack parries enemies that are under 50% health!
+			- Icon - Texture2D'T_NerthStrice'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SunderSlash:
+			- Name - Sunder Slash
+			- Description - Quickly dash forward while slashing your weapon. Deals x3 weapon damage. Can hit multiple enemies.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FrozenBlade'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RendingPierce:
+			- Name - Rending Pierce
+			- Description - A quick, deadly strike.
+			- Icon - Texture2D'T_Berserker3'
+			- Cooldown - 2
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - RendingPierce
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ThePatientBlade:
+			- Name - The Patient Blade
+			- Description - Enter a stance with your weapon at the ready. Right before an enemy attacks, attack! Perfect hits deal x6 weapon damage. Missing the perfect attack deals x2 weapon damage.
+			- Icon - Texture2D'520033'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Whirlwind:
+			- Name - Whirlwind
+			- Description - Spin extremely fast with your weapon outward, consuming stamina for every second the skill is active.
+			- Icon - Texture2D'520410'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 5
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- FlashSlash:
+			- Name - Flash Slash
+			- Description - Rip forwards, slashing your weapon. After a short delay, whomever was in your path takes damage. Deals x5 weapon damage.
+			- Icon - Texture2D'520352'
+			- Cooldown - 2
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- StickyBomb:
+			- Name - Sticky Bomb
+			- Description - Place a sticky bomb on any surface. Casting after placing bomb detonates it.
+			- Icon - Texture2D'520192'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - GADGETS
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- AntiGravityCapsule:
+			- Name - Anti-Gravity Capsule
+			- Description - [object Object]
+			- Icon - Texture2D'520801'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - GADGETS
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- JumpLift:
+			- Name - Jumplift
+			- Description - Place a jumplift - a runestone that pushes objects upward!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ManaBoots'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - GADGETS
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- InversionSphere:
+			- Name - Inversion Sphere
+			- Description - Throw an Invesion 
+			- Icon - Texture2D'520811'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - GADGETS
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PierceOfPhykles:
+			- Name - Pierce of Phykles
+			- Description - A powerful frontal stab that deals x5 weapon damage!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_UnholyArrow'
+			- Cooldown - 0
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ProphetsSpear:
+			- Name - Prophet's Spear
+			- Description - Slash your spear in front of you, defying gravity as you slash. Each slash deals x3 weapon damage.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_DeathSwing'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- OpeningStab:
+			- Name - Opening Stab
+			- Description - A slash-stab combo! The first slash parries enemies. The second attack deals x3 weapon damage.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NightmareBlade'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WarpStab:
+			- Name - Warp Stab
+			- Description - Flash forward while slashing both of your daggers!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowStab'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Fleetfoot:
+			- Name - Fleetfoot
+			- Description - Enhance your movement speed for 20 seconds!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ManaFeet'
+			- Cooldown - 40
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- InfinitySlash:
+			- Name - Infinity Slash
+			- Description - An extremely rapid series of slashes and stabs! 
+			- Icon - Texture2D'510353'
+			- Cooldown - 6
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SpearOCopter:
+			- Name - Spear-O-Copter
+			- Description - Spin your spear above your head, creating enough lift to hover! Attack while hovering to perform a dive attack
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolySwirl'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Kebab:
+			- Name - Kebab
+			- Description - [object Object]
+			- Icon - Texture2D'T_BloodArrow'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ChainDagger:
+			- Name - Chain Dagger
+			- Description - Throw your dagger with a chain attached to it. Upon hitting an enemy or physics object, it will be pulled towards you.
+			- Icon - Texture2D'T_Rogue16'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - ChainDagger
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Disembowel:
+			- Name - Disembowel
+			- Description - Grab your target and repeatedly stab them in the stomach by mashing the left mouse button. Right click to throw enemy.
+			- Icon - Texture2D'T_Rogue11'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- DaggerStep:
+			- Name - Dagger Step
+			- Description - Throw one of your daggers. If the dagger hits an enemy, you teleport to the enemy and stab them with your other dagger, dealing x10 weapon damage.
+			- Icon - Texture2D'T_Rogue12'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - DaggerStep
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Bloodrage:
+			- Name - Bloodrage
+			- Description - Enchant your blood with pure rage. All melee damage is doubled, but with each beat of your heart, blood bursts from your mouth, damaging you.
+			- Icon - Texture2D'T_Berserker14'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Bloodleech:
+			- Name - Bloodleech
+			- Description - Drain a small amount of blood from the target and use it to heal yourself.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_BloodDrop'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ConsumeVitality:
+			- Name - Consume Vitality
+			- Description - Hold your hand in the air, absorbing the blood essence from all nearby enemies.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_BloodHealth'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- VisceraStorm:
+			- Name - Viscera Storm
+			- Description - The targeted enemy is pulled into the air and their blood explodes from their pores, turning into bloodspikes and damaging all neaby foes.
+			- Icon - Texture2D'T_BloodSpikes'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BloodExchange:
+			- Name - Blood Exchange
+			- Description - Exchange your own blood for mana. 
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowTouch'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- MeatPuppet:
+			- Name - Meat Puppet
+			- Description - Take control of a body, dead or alive. Press E while puppeting to detonate the controlled body's blood. While puppeting, your health is slowly drained.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_RottenFlesh'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 100
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BloodTotem:
+			- Name - Blood Totem
+			- Description - Create a totem of blood that regenerates your mana if you are close enough.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NightmareCrystal'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Smokebomb:
+			- Name - Smoke Bomb
+			- Description - Toss a smoke bomb, disappearing from sight for a short period!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowExplosion_2'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - GADGETS
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Shuriken:
+			- Name - Shuriken
+			- Description - Toss a shuriken that deals minor damage.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ArcaneShuriken'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 1
+			- SkillclassTabName - GADGETS
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- EarthenCrush:
+			- Name - Earthen Crush
+			- Description - [object Object]
+			- Icon - Texture2D'510104'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Stormshield:
+			- Name - Stormshield
+			- Description - Charge your shield with manathunder and throw it! If the shield hits an enemy, the electricity will arc to nearby enemies.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_MagicLightningShield'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Stormshield
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ShieldGlider:
+			- Name - Shield Glide
+			- Description - Hold your shield over your head, allowing you to glide!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_CorruptionShield'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ShieldFoothold:
+			- Name - Shield Foothold
+			- Description - Throw a phantom version of your shield that plants itself into whatever surface it hits, making a platfrom for you.
+			- Icon - Texture2D'T_Guardian18'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ShieldProjection:
+			- Name - Shield Projection
+			- Description - Cast a spell that creates a dome in front of you the pushes away enemies and physics objects.
+			- Icon - Texture2D'T_Guardian13'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Totem:
+			- Name - Totem
+			- Description - Plant your staff into the ground, having it act as a turret.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NatureStaff'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RollingBoulder:
+			- Name - Rolling Boulder
+			- Description - Create a large boulder that rolls forward, crushing enemies!
+			- Icon - Texture2D'520633'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WhisperOfTheWild:
+			- Name - Whisper of the Wild
+			- Description - Produce a gentle beam of magic that charms and calms animals.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NaturePower'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ExcaliBurn:
+			- Name - Excali-burn
+			- Description - Raise your weapon above your head and ignite it with holy magic before slamming the magical energy down in front of you.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_SwordOfFlame'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ChangeWeather:
+			- Name - ChangeWeather
+			- Description - Change the weather! If it is raining, change it to clear skies and vice versa.
+			- Icon - Texture2D'513013'
+			- Cooldown - 120
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 100
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Manaflower:
+			- Name - Manaflowers
+			- Description - Summon a flower that slowly grows into a mana-producing bulb that you can pick up!
+			- Icon - Texture2D'T_Druid2'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- UnlimitedPower:
+			- Name - Unlimited Power
+			- Description - [object Object]
+			- Icon - Texture2D'T_SpiritualLightning'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Spark:
+			- Name - Spark
+			- Description - The most basic form of Electromancy - a damaging spark. Has a low chance of electrifying enemies.
+			- Icon - Texture2D'T_Electromancer7'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ChargeArc:
+			- Name - Charge Arc
+			- Description - Cast a high-damage bolt that deals pure damage. Does not electrify enemies.
+			- Icon - Texture2D'T_Electromancer17'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 25
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ThrowRunecard:
+			- Name - Throw Runecard
+			- Description - Throw a Runecard with deadly power!
+			- Icon - Texture2D'T_BookofSkills'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Embercharge:
+			- Name - Embercharge
+			- Description - Charge a medium-sized fireball that detonates on impact!
+			- Icon - Texture2D'T_Eruption'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ReflectiveRiposte:
+			- Name - Reflective Riposte
+			- Description - Twirl your spear in front of you, blocking attacks and reversing non-magic projectiles.
+			- Icon - Texture2D'T_ArcaneWhirl'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - ReflectiveRiposte
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SpearCharge:
+			- Name - Spear Charge
+			- Description - Hold your spear outward in front of you and dash forward!  Deals x5 weapon damage.
+			- Icon - Texture2D'T_NatureArrow'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PaladinsRain:
+			- Name - Paladin's Rain
+			- Description - Summon holy blades to rain from the sky at the target area!
+			- Icon - Texture2D'T_Paladin10'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HolyVolley:
+			- Name - Holy Volley
+			- Description - Call forth a volley of holy arrows to rain down in an arch at the target location.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyShot'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - HolyVolley
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Reposition:
+			- Name - Reposition
+			- Description - Blink toward the direction you are facing.
+			- Icon - Texture2D'T_ArcaneSpeed'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - RespositionSkill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- DeathsClaw:
+			- Name - Death's Claw
+			- Description - A short-range spell that summons a skeletal hand to claw at enemies!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowPoison'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Slide:
+			- Name - Slide
+			- Description - Drop down and slide, increasing move speed slightly. Can also trip enemies!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowSpeed'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ScoutBeetle:
+			- Name - Scout Beetle
+			- Description - Take the form of a tiny, harmless beetle. Upon exiting the form, you are returned to the location that the spell was cast.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_UnholyVision'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- EviseratingBlink:
+			- Name - Eviscerating Blink
+			- Description - An advanced form of Warp Stab - this attack has longer range, locks onto targets and pulls you towards them before performing a deadly attack.
+			- Icon - Texture2D'T_Rogue3'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - EviseratingBlink
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RadialSweep:
+			- Name - Radial Sweep
+			- Description - Sweep your weapon in a 360 degree slash!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FrozenWhirl'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - None
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ShoulderCharge:
+			- Name - Shoulder Charge
+			- Description - Charge with the butt of your weapon outward. Any unfortunate soul in your way will be taken for a ride before being thrown through the air!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_CorruptionEmpower'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- AssassinsKunai:
+			- Name - Assassin's Kunai
+			- Description - Slow time and defy gravity! Left click to throw kunai. After 3 are thrown, the skill ends.
+			- Icon - Texture2D'T_Rogue10'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- DevistatingSmash:
+			- Name - Devistating Smash
+			- Description - Lurch forward, slashing your weapon, dealing x5 weapon damage!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolySlash'
+			- Cooldown - 4
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ClotOrb:
+			- Name - Clot Orb
+			- Description - An exploding orb of blood that restores health based on the amount of damage dealt.
+			- Icon - Texture2D'T_BloodEye'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Overpowder:
+			- Name - Overpow(d)er
+			- Description - Fill your weapon to the brim with blastpowder. Clicking at the right time unleshes a cone of flame that will blast enemies away!
+			- Icon - Texture2D'T_Flamethrower'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RicochetBullet:
+			- Name - Ricochet Bullet
+			- Description - Fire a bullet that ricochets off any surface! The more ricochets, the more power. Reach 5 bounces for insane damage!
+			- Icon - Texture2D'520341'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- InstantReload:
+			- Name - Instant Reload
+			- Description - Reload your weapon in the blink of an eye!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FireWatch'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BayonetCharge:
+			- Name - Bayonet Charge
+			- Description - Affix a bayonet to your weapon and charge! Fire your weapon after impact for maximum effect.
+			- Icon - Texture2D'520773'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- GlueGlob:
+			- Name - Slime Glob
+			- Description - Shoot a bullet covered in slime that coats the impact area! Enemies attempting to traverse the slime will be slowed significantly.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NaturePoisonedStep'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ExplosiveBullet:
+			- Name - Blast Bullet
+			- Description - Fire an explosive bullet with a small blast radius. Also provides enough kick to boost your jumps!
+			- Icon - Texture2D'520361'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HandheldFlamethrower:
+			- Name - Handheld Flamethrower
+			- Description - Throw flames from your weapons muzzle for 3 seconds!
+			- Icon - Texture2D'520350'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- FocusedShot:
+			- Name - Focused Shot
+			- Description - Enter a focused state, slowing your movement. Fire at the right time to deal significant damage and knock the enemy off their feet!
+			- Icon - Texture2D'520563'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SuppressiveFire:
+			- Name - Suppressive Fire
+			- Description - Freely fire your weapon without reloading for the duration of the skill!
+			- Icon - Texture2D'520360'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PoisonBullet:
+			- Name - Poison Bullet
+			- Description - Fire a bullet coated with poison. Deals minor impact damage, but significant damage over time.
+			- Icon - Texture2D'T_PoisonGun'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- GasCloudBullet:
+			- Name - Gas Cloud Bullet
+			- Description - Fire a bullet packed with poisonous gas. Upon impact, the bullet bursts, covering the area in poisonous gas!
+			- Icon - Texture2D'T_PoisonBlister'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Buckshot:
+			- Name - Buckshot
+			- Description - Fire a barrel full of pellets for a shotgun-like blast!
+			- Icon - Texture2D'520353'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SleepDart:
+			- Name - Sleep Dart
+			- Description - Fire a dart that will put anything it hits to sleep.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_MagicMoonBuff'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- VineBurst:
+			- Name - Vine Burst
+			- Description - Call forth deadly vines from the ground!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NatureRoots'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BurstBulb:
+			- Name - Burst Bulb
+			- Description - Summon a large, unstable Bust Bulb. Detonates when it takes damage, or after 10 seconds.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NatureRegrowth'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- MortarArrow:
+			- Name - Mortar Arrow
+			- Description - Fire a magical arrow that detonates on impact. Fires in an arch, like a mortar.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NatureArrowfall'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- LeapingSmash:
+			- Name - Leaping Smash
+			- Description - Launch yourself forward, weapon at the ready. Attacking while in the air will perform a mid-air strike, while landing on the ground will execute a radial damage attack.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_BloodAxeStrike'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- UpwardSlash:
+			- Name - Upward Slash
+			- Description - Swing your weapon upward, making lightweight enemies that you strike fly into the air! Deals base weapon damage.
+			- Icon - Texture2D'520301'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - UpwardSlash
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- CataclysmicSplit:
+			- Name - Cataclysmic Split
+			- Description - Swing your weapon downwards, dealing 2.5x weapon damage. Cleaves or slams enemies, depending on equipped weapon type.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FireSword'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - BLADES
+			- Skill - CataclysmicSplit
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- FocusedDecimation:
+			- Name - Focused Decimation
+			- Description - Hone your power, pouring it into your blade. For max damage, wait for the third charge! Click to perform the attack.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolySword'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - FocusedDecimation
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ImpalingRush:
+			- Name - Impaling Rush
+			- Description - Charge forward with your weapon, unleashing a devistating stab attack that deals x5 weapon damage and pushes enemies away.
+			- Icon - Texture2D'520402'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - BLADES
+			- Skill - ImpalingRush
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RipAndTear:
+			- Name - Rip And Tear
+			- Description - Unleash a flurry of attacks with your weapon! Each impact has a 10% chance to cause bleeding.
+			- Icon - Texture2D'510351'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- EtherealArcherVolley:
+			- Name - Ethereal Archer Volley
+			- Description - Call upon your ancestor's army to form a volley line behind you that rains down a massive amount of arrows!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_SpiritArrow'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- EtherealCharge:
+			- Name - Ethereal Charge
+			- Description - Call upon your ancestor's army to form a shield wall in front of you that rushes forward at your command.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowGuard'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BruteForce:
+			- Name - Brute Force
+			- Description - An upward swing with a slight windup. Deals 2.5x weapon damage. Has a chance to ragdoll enemies.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_AxeSwing'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - BLADES
+			- Skill - BruteForce
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RepeatedImpalement:
+			- Name - Repeated Impalement
+			- Description - A triple-stab attack that can cause bleeding!
+			- Icon - Texture2D'T_Berserker4'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- DownwardSlash:
+			- Name - Downward Slash
+			- Description - A simple but powerful downward slash!
+			- Icon - Texture2D'T_Barbarian2'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Downward
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- CatapultingShield:
+			- Name - Catapulting Shield
+			- Description - Use your shield to smack enemies into the air!
+			- Icon - Texture2D'T_Paladin13'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - CatapultShield
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PhantomBlades:
+			- Name - Phantom Blades
+			- Description - Charge your weapon with energy, then fling that energy out in the form of several blades!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_UnholyBlast'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- DragonFire:
+			- Name - Dragon Fire
+			- Description - Requires a blastspear. Focus the power of the blaststone and let loose a burst of flame from the tip of the blastspear!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyBeam'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RisingStrike:
+			- Name - Rising Strike
+			- Description - Swing your fist upwards with great force, launching yourself and the enemy you hit into the air!
+			- Icon - Texture2D'T_HandsOfBlood'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - RisingStrike
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HammerStrike:
+			- Name - Hammer Strike
+			- Description - Clasp your hands together and slam them downwards!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyHand'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - BLADES
+			- Skill - HammerStrike
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- FistProjection:
+			- Name - Fist Projection
+			- Description - A single, incredibly fast punch that creates a shockwave projectile that can ragdoll enemies.
+			- Icon - Texture2D'T_Brawler20'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ThousandDeaths:
+			- Name - Thousand Deaths
+			- Description - Swing your fists at immense speeds, striking enemies dozens of times before ending the attack with a powerful jab.
+			- Icon - Texture2D'520353'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- AnkleToss:
+			- Name - Ankle Toss
+			- Description - Grab a ragdolled enemy by the ankels and spin them around, hitting enemies around you, then let them go!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ManaEmpower'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MELEE
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ThroatGrab:
+			- Name - Throat Grab
+			- Description - Grab an enemy by their throat. Either mash LMB to repeatadly strike them, or click RMB to toss them.
+			- Icon - Texture2D'T_Brawler10'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- DropKick:
+			- Name - Drop Kick
+			- Description - Launch yourself forward with your leg outwards!
+			- Icon - Texture2D'520662'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - DropKick
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- MoltenCrack:
+			- Name - Molten Crack
+			- Description - Slam your weapon into the ground, splitting the earth and  making magma erupt from the cracks!
+			- Icon - Texture2D'520030'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - MoltenCrack
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IcePillar:
+			- Name - Ice Pillar
+			- Description - Grow a pillar of ice at the targeted area! Hold to grow, release to end cast.
+			- Icon - Texture2D'520000'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IceShatter:
+			- Name - Shatter
+			- Description - An advanced form of Spear of Ice - Upon throwing, the spear bursts into small shards, allowing for multiple targets to be hit.
+			- Icon - Texture2D'T_IceSpikes'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SpinningWeapon:
+			- Name - Spinning Weapon
+			- Description - Throw your weapon, making it spin rapidly before returning to your hand.
+			- Icon - Texture2D'510290'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- NecroticChoke:
+			- Name - Necrotic Choke
+			- Description - Using Necrotic magic, you grab the targeted enemy by the throat and can throw or drop them.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_UnholyDrain'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- CursedGround:
+			- Name - Cursed Ground
+			- Description - Curse the ground underneath you, allowing you to absorb mana from any enemy who treads upon it. 
+			- Icon - Texture2D'T_Nhance_RPG_Icons_UnholyFire'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 60
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ConjureSmallHorde:
+			- Name - Conjure Small Horde
+			- Description - Summon 15 mindless skeletons that do nothing but run at enemies and shatter. Will follow you if no enemies are nearby.
+			- Icon - Texture2D'Necromancer_126'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Sweep:
+			- Name - Sweep
+			- Description - Swing your spear horizontally, knocking all enemies in front of you off their feet! Deals x3 weapon damage.
+			- Icon - Texture2D'520370'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- TemplarsCannon:
+			- Name - Templars Cannon
+			- Description - Summon an orb of arcane light. Hitting the orb with any attack turns the incoming damage into projectiles that seek out nearby enemies!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyWhirlpool'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HolybladePillars:
+			- Name - Holyblade Pillars
+			- Description - Plunge your weapon into the ground, summoning massive Holy Blades to burst from the ground around you.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyBeam_2'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SoulBeam:
+			- Name - Soul Beam
+			- Description - A beam of soul energy that has a chance to absorb additional Spirit Essence from corpses.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_UnholyBeam'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PaladinsJudgment:
+			- Name - Paladin's Judgment
+			- Description - Summon a hammer of light that slams downward, crushing foes.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HammerOfLight'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HolyRetribution:
+			- Name - Holy Retribution
+			- Description - Summon a massive sword into your hands and perform a single, devistating slash!
+			- Icon - Texture2D'T_HolyShock'
+			- Cooldown - 7
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PrayerForTheDying:
+			- Name - Prayer for the Dying
+			- Description - This skill is best used against ragdolled or already dead enemies. Plunge your weapon downwards in front of you - if the attack strikes a dead enemy, Divine Favor will be granted. Grants Arcane AND One Handed EXP.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FireCross'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BlindingReflection:
+			- Name - Blinding Reflection
+			- Description - Raise your shield in front of you, casting a cone of blinding light!
+			- Icon - Texture2D'T_EarthShock'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HallowedGround:
+			- Name - Hallowed Ground
+			- Description - An advanced form of the Final Rites prayer - blesses the ground around you.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyMeditation'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- FinalRites:
+			- Name - Final Rites
+			- Description - The most basic spell that every Arcane scholar knows. Can be used to bless corpses to put their souls to rest, granting you Divine Favor. Also provides minor healing.
+			- Icon - Texture2D'T_Priest9'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ThrowPie:
+			- Name - Throw Pie
+			- Description - [object Object]
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FireClaw'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HolyJavelin:
+			- Name - Holy Javelin
+			- Description - Summon and throw a javelin made of arcane magic! Applies Divine Bond to targets until the javelin bursts.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyArrow'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PoisonousBolt:
+			- Name - Poisonous Bolt
+			- Description - Shoot a bolt of poison from your palm that deals minor damage upon impact and poisons enemies.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NatureSlimeBlast'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HeavySweep:
+			- Name - Heavy Sweep
+			- Description - Swing your weapon horizontally in front of you, dealing x3 weapon damage. Has a chance to cause Bleed as well.
+			- Icon - Texture2D'T_BloodLash'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Battlecry:
+			- Name - Battlecry
+			- Description - Let out a ear-splitting battlecry that dizzies nearby enemies for 8 seconds!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_DemoralizingShout'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HurricaneSlash:
+			- Name - Hurricane Slash
+			- Description - Focus your energy into a powerful sweep attack that creates a cone of force in front of you!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ManaWave'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WeakeningStab:
+			- Name - Weakening Stab
+			- Description - Plunge your spear forwards, weakening targets.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NightmareBlade'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- CranialImpact:
+			- Name - Cranial Impact
+			- Description - Smack your spear downwards, nailing an enemy's head, making them dizzy!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_CorruptionEmpower'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SpearKick:
+			- Name - Spear Kick
+			- Description - Use your spear to leap forwards, leg extended!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_MagicSpeed'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PrayerOfForgiveness:
+			- Name - Prayer of Forgiveness
+			- Description - A prayer taught to you by Esros himself. Used to destroy Warpstones.
+			- Icon - Texture2D'T_ShinyHand'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BleedSpear:
+			- Name - Bleed Spear
+			- Description - Quickly rip your spear in and out of the target, causing them to bleed. Deals base weapon damage. 
+			- Icon - Texture2D'T_BloodArrow'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- KiBeam:
+			- Name - Ki Beam
+			- Description - HOLD CAST to focus your inner energy into a unstable ball of pure mana. Release to unleash the energy!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ColdOrb'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ArosasArrow:
+			- Name - Arosa's Arrow
+			- Description - Fire a blessed arrow that, if it kills the targeted enemy, puts their soul to rest, granting you Divine Favor.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NatureGoldenArrow'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- DruidicBolts:
+			- Name - DruidicBolts
+			- Description - Fire 3 magical bolts in quick succession!
+			- Icon - Texture2D'T_NatureArrows'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- DevistationArrow:
+			- Name - Devistation Arrow
+			- Description - Fire an arrow that, upon impact with an enemy, causes nearby enemies to flee in terror!
+			- Icon - Texture2D'T_ArcaneArrow'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- TripleShot:
+			- Name - Triple Shot
+			- Description - Fire a quick 3 round burst!
+			- Icon - Texture2D'520111'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Overdraw:
+			- Name - Overdraw
+			- Description - Pull your bowstring until your bow is on the verge of snapping, then release!
+			- Icon - Texture2D'T_Hunter11'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- QuadStabs:
+			- Name - Quad Stabs
+			- Description - Perform 4 stabs in quick succession that deal x2 weapon damage each!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_SpiritStab'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- MonksCross:
+			- Name - Monk's Cross
+			- Description - An incredibly powerful punch that requires focus to reach its full potential.
+			- Icon - Texture2D'T_HandsOfBlood'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ThrowArosaFlyer:
+			- Name - Throw Church Flyer
+			- Description - Spread the gospel of Arosa! Chance to gain Divine Favor if your flyer hits a civilian. Also progresses Church of Arosa flyer objective, if active..
+			- Icon - Texture2D'T_Nhance_RPG_Icons_CorruptionKnowledge'
+			- Cooldown - 0.5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - Leadership
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SkullShatter:
+			- Name - Skull Shatter
+			- Description - A 3-hit ability that, when all 3 hits connect with an enemy, it makes them dizzy!
+			- Icon - Texture2D'520321'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HallowedEarth:
+			- Name - Hallowed Earth
+			- Description - Bless the targeted ground with Arcane Light - Any enemy that treads upon this ground takes minor Arcane damage and is debuffed with Divine Bond.
+			- Icon - Texture2D'T_Priest12'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RestorativeAura:
+			- Name - Restorative Aura
+			- Description - A minor healing spell that restores a small amount of health.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NatureHeal'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- StaffBeam:
+			- Name - Staff Beam
+			- Description - After a short charge up, cast a blast of electrical mana from your staff!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ManaBeam'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WardOfProtection:
+			- Name - Ward of Protection
+			- Description - Create a bubble shield that prevents enemies from getting too close. Can be upgraded to block projectiles as well.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ManaShield'
+			- Cooldown - 12
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ArcaneBurst:
+			- Name - Arcane Burst
+			- Description - Fire a volley of enemy-seeking Arcane projectiles!
+			- Icon - Texture2D'T_HolyFire_00'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Detonate:
+			- Name - Detonate
+			- Description - Focus pyromantic energy at the edge of your staff before detonating it. Ignites enemies and surfaces in a cone in front of you!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FireBlast'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ArcaneTap:
+			- Name - Arcane Tap
+			- Description - An advanced form of an Arcane prayer that has a wide radius.
+			- Icon - Texture2D'T_Priest8'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ThunderStaff:
+			- Name - Thunderstaff
+			- Description - Charge your staff with electrical magic, then blast it out in the form of a bolt!
+			- Icon - Texture2D'T_Electromancer6'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PoisonousWhaft:
+			- Name - Poisonous Whaft
+			- Description - Swipe your staff in front of you while summoning a cloud of poisonous gas!
+			- Icon - Texture2D'T_Druid16'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- StaffLight:
+			- Name - Staff Light
+			- Description - Summon a light upon your staff that acts as a torch. Hold RMB to increase the light's power.
+			- Icon - Texture2D'T_Priest14'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ArcBolt:
+			- Name - Arc Bolt
+			- Description - A short range bolt of lightning that, upon hitting an enemy, arcs to other nearby enemies.
+			- Icon - Texture2D'T_Electromancer1'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ThunderousSmite:
+			- Name - Thunderous Smite
+			- Description - HOLD and RELEASE to summon a lightning bolt to strike at the desired location!
+			- Icon - Texture2D'T_FrozenLightning'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WalkingCapacitor:
+			- Name - Walking Capacitor
+			- Description - HOLD to cast a continuous flow of electrical energy that deals steady damage and has a chance to electrify enemies.
+			- Icon - Texture2D'T_Electromancer18'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- LightningRod:
+			- Name - Lightning Rod
+			- Description - Toss an electical rod that sticks into surfaces and arcs electircal damage to nearby enemies. 
+			- Icon - Texture2D'T_Electromancer9'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BlazeSpear:
+			- Name - Blaze Spear
+			- Description - Ignite your spear with manafire and perform a quick forward jab that ignites enemies.
+			- Icon - Texture2D'T_Pyromancer10'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- EarthSpikes:
+			- Name - Earth Spikes
+			- Description - Stomp your foot, calling forth a burst of earthly spikes from the ground.
+			- Icon - Texture2D'T_Geomancer10'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Earthen_Crush:
+			- Name - Earthen Crush
+			- Description - Summon a large rock that floats in the air. Pressing cast while the floating rock is spawned causes it to slam to the ground. Can be used as a platform as well as a trap! 15 mana to summon the rock, 15 mana to slam it down.
+			- Icon - Texture2D'T_Geomancer12'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ElectricalRemnant:
+			- Name - Electrical Remnant
+			- Description - Summon an orb of electricity that seeks out enemies who tread to close. High (80%) chance to electrify enemies!
+			- Icon - Texture2D'T_Electromancer10'
+			- Cooldown - 0.25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WillowsRun:
+			- Name - Willows Run
+			- Description - Take the form of a Rabbit. With no attack, this form is best use as a means of movement.
+			- Icon - Texture2D'T_Hunter14'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- QuakeToss:
+			- Name - Quake Toss
+			- Description - Call forth earthen energy that moves along the ground and seeks nearby enemies. Upon impacting with an enemy, it launches them into the air!
+			- Icon - Texture2D'T_Geomancer4'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Stonegrip:
+			- Name - Stonegrip
+			- Description - Command the ground to encase the targets feet in stone, holding them in place!
+			- Icon - Texture2D'T_Geomancer9'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- EarthHammer:
+			- Name - Earth Hammer
+			- Description - Summon a hammer for a single, devistating downward strike!
+			- Icon - Texture2D'T_Geomancer3'
+			- Cooldown - 7
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BlessingOfTheEarth:
+			- Name - Blessing of the Earth
+			- Description - HOLD TO CAST. Encase yourself in stone and enter a meditative state that allows you to use the mana from the earth to heal yourself.
+			- Icon - Texture2D'T_Geomancer5'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- StalagtiteSpear:
+			- Name - Stalactite Spear
+			- Description - Toss a spear of stone that can impale enemies!
+			- Icon - Texture2D'T_Geomancer11'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- CrushingSlabs:
+			- Name - Crushing Slabs
+			- Description - Summon a pair of stone slabs to raise from the ground and slam into one another. Enemies caught between them are sure to have a bad time.
+			- Icon - Texture2D'T_Geomancer18'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SummonFirefly:
+			- Name - Summon Firefly
+			- Description - Summon a single, large firefly that floats around the area it was summoned, waiting to seek out and explode on a target!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolySparks'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Peck:
+			- Name - Peck
+			- Description - Summon a bird to fly at and peck the targeted enemy.
+			- Icon - Texture2D'T_Druid11'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BoarRush:
+			- Name - Boar Rush
+			- Description - Transform into a boar and perform a single, deadly rush attack.
+			- Icon - Texture2D'T_BeastMaster16'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- TurretPlant:
+			- Name - Turret Rose
+			- Description - Summon a cursed rose that spits projectiles at nearby enemies.
+			- Icon - Texture2D'T_Druid8'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- CarrionLift:
+			- Name - Carrion Lift
+			- Description - Summon a large bird that will attempt to lift the target enemy off the ground and hold them in the air.
+			- Icon - Texture2D'T_ShapeShifter18'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BearClaw:
+			- Name - Bear Claw
+			- Description - Become an ethereal bear and perform a double-strike attack then return to your human form.
+			- Icon - Texture2D'T_ShapeShifter15'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BearRoar:
+			- Name - Bear Roar
+			- Description - Transform into a bear and let out a deafening roar that makes enemies flee in fear
+			- Icon - Texture2D'T_ShapeShifter1'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Soar:
+			- Name - Soar
+			- Description - Briefly take the form of a Raven, shooting upwards into the air!
+			- Icon - Texture2D'T_ShapeShifter19'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- EtherealSparrow:
+			- Name - Ethereal Sparrow
+			- Description - Take the form of a ghostly sparrow. Short lifetime, so best used upon mid-range enemies.
+			- Icon - Texture2D'T_ShapeShifter11'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- FieldOfIvy:
+			- Name - Field of Ivy
+			- Description - Summon a field of ivy to grow from the ground. Enemies who walk through the ivy are slowed significantly.
+			- Icon - Texture2D'T_Druid3'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BoulderForm:
+			- Name - Boulder Form
+			- Description - Launch yourself into the air, taking the form of a small boulder!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ChaosBolt'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RollingBoulderForm:
+			- Name - Rolling Boulder Form
+			- Description - Roll on the ground, morphing yourself into a rolling boulder.
+			- Icon - Texture2D'520633'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- NeckSlash:
+			- Name - Neck Slash
+			- Description - A quick horizontal slash that aims for an enemy's throat! Deals x2 weapon damage and causes bleeding.
+			- Icon - Texture2D'T_Berserker5'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RunThrough:
+			- Name - Run Through
+			- Description - Plunge your weapon forwards! Deals 3x damage to enemies. 6x if ragdolled, 12x if unconscious!
+			- Icon - Texture2D'T_Berserker4'
+			- Cooldown - 7
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Pommel:
+			- Name - Pommel
+			- Description - Smack the enemy with the pommel of your weapon, making them dizzy for 3 seconds! Deals base weapon damage.
+			- Icon - Texture2D'T_WaterSword'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HorizontalSlash:
+			- Name - Horizontal Slash
+			- Description - A standard, fast, horizontal slash. Deals x6 weapon damage. Hitting surfaces creates SPARKS
+			- Icon - Texture2D'T_Berserker17'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ReachingThrust:
+			- Name - Wide Slash
+			- Description - A massively powerful strike that has a long wind-up. Deals x5 weapon damage!
+			- Icon - Texture2D'T_Berserker9'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SparkSlash:
+			- Name - Sparkslash
+			- Description - A quick, somewhat weak slash that is mostly intended to be used to create SPARKS when striking a surface. Deals 1.5x weapon damage.
+			- Icon - Texture2D'T_Barbarian20'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- KickBack:
+			- Name - Kick Back
+			- Description - Sit down and relax! Health regenerates twice as fast while kicking back.
+			- Icon - Texture2D'T_Druid7'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Backbreaker:
+			- Name - Backbreaker
+			- Description - Produce your pickaxe and perform a devistating downward smash. Instantly loots mining outcrops.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ChaosCrater'
+			- Cooldown - 20
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IceShield:
+			- Name - Ice Shield
+			- Description - Quickly summon a shield of ice in front of you. Blocks all projectiles, and can even launch enemies if cast underneath them!
+			- Icon - Texture2D'T_Cryomancer15'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- TreeOfRespite:
+			- Name - Tree of Respite
+			- Description - Summon a magical tree that increases magic, stamina and health regeneration.
+			- Icon - Texture2D'T_Druid2'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ThrowSnowball:
+			- Name - Throw Snowball
+			- Description - Throw a snowball! Deals 15 damage.
+			- Icon - Texture2D'FrostMage_87'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Absorb:
+			- Name - Absorb
+			- Description - Absorb spirit energy. While this spell does deal minor damage, its intended purpose is to absorb Lost Spirits, converting their energy into Necromancer EXP.
+			- Icon - Texture2D'Necromancer_329'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IceBoomerang:
+			- Name - Ice Boomerang
+			- Description - Throw a boomerang-shaped shard of ice that returns to your hand after impact.
+			- Icon - Texture2D'FrostMage_18'
+			- Cooldown - 7
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HypeUp:
+			- Name - Hype Up
+			- Description - An crowd-pleasing skill, meant for use in an arena. Hype up the crowd, enticing them to throw you items.
+			- Icon - Texture2D'T_Barbarian4'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - LEADERSHIP
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- MiniMeteorite:
+			- Name - Mini Meteorite
+			- Description - Call down a small meteorite that explodes upon impact, causing the impact area to be covered in flames.
+			- Icon - Texture2D'BloodMage_304'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- CurbStomp:
+			- Name - Curb Stomp
+			- Description - A hefty stomp. Best used on ragdolled enemies. x10 unarmed damage if done on an unconscious enemy.
+			- Icon - Texture2D'T_Deathknight11'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- NoseJab:
+			- Name - Nose Jab
+			- Description - Strike your enemy in the nose, causing them to become DIZZY. 25% chance to knock them unconscious.
+			- Icon - Texture2D'T_Brawler1'
+			- Cooldown - 4
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- LegSwipe:
+			- Name - Leg Swipe
+			- Description - Sweep your leg at your opponents feet, making them trip! Deals x3 Unarmed damage
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ManaFeet'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WerewolfForm:
+			- Name - Werewolf Form
+			- Description - Become a Werewolf. Form lasts for 10 minutes.
+			- Icon - Texture2D'T_ShapeShifter2'
+			- Cooldown - 0
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SummonSkeleton:
+			- Name - Summon Skeleton
+			- Description - Summon a single, mindless skeleton that will run into the nearest enemy, shattering upon impact. Deals 50 damage.
+			- Icon - Texture2D'T_Necromancer2'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SphynxCatForm:
+			- Name - Sphynx Cat Form
+			- Description - Take the form of a unique, furless cat!
+			- Icon - Texture2D'T_Druid6'
+			- Cooldown - 0
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RavenForm:
+			- Name - Raven Form
+			- Description - Take the form of a basic raven for 30 seconds.
+			- Icon - Texture2D'T_Druid10'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WhisperOfTheDruids:
+			- Name - Whisper of the Druids
+			- Description - Atune yourself to an object that is enchanted by nature itself. Druidic runestones, altars and maybe even some rock stacks can be activated with this spell.
+			- Icon - Texture2D'T_Druid20'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Tombstone:
+			- Name - Tombstone
+			- Description - Summon a big, heavy tombstone above the target location! Upon impact, the tombstone shatters, dealing 150 damage to all enemies around it.
+			- Icon - Texture2D'Necromancer_208'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- TheHornOfBrittlebean:
+			- Name - The Horn of Brittlebean
+			- Description - Blare the Horn of Brittlebean, calling upon the Brittlbean Militia to assist you in combat!
+			- Icon - Texture2D'T_DemonHunter5'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - LEADERSHIP
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- StrumOfRepulsion:
+			- Name - Strum of Repulsion
+			- Description - Attune yourself to your lute and strum a single chord that creates a cone of force in the direction you are looking.
+			- Icon - Texture2D'T_Priest20'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- CloudCatch:
+			- Name - Cloud Catch
+			- Description - Summon a cloud underneath yourself that prevents fall damage and slowly descends.
+			- Icon - Texture2D'FrostMage_455'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BloodRain:
+			- Name - Blood Rain
+			- Description - Rain blood from the sky above you. Deals minor damage and weakens enemies.
+			- Icon - Texture2D'BloodMage_415'
+			- Cooldown - 0
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- MadstronomersPlanetarium:
+			- Name - Madstronomer's Planetarium
+			- Description - Summon a system of small planets that rotate around you for 30 seconds, damaging enemies they hit.
+			- Icon - Texture2D'Druid_344'
+			- Cooldown - 45
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BearForm:
+			- Name - Bear Form
+			- Description - Tranform into a bear! Form lasts for 1 minute.
+			- Icon - Texture2D'T_BeastMaster1'
+			- Cooldown - 0
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - None
+			- Skill - null
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HipLantern:
+			- Name - Hip Lantern
+			- Description - Attach a small lantern to your hip that lights up a small area around you! Lasts 2 minutes.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_Lantern'
+			- Cooldown - 125
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - GADGETS
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Pumpkinade:
+			- Name - Pumpkinade
+			- Description - Throw an explosive pumpkin-like grenade that deals 150 damage upon detonation!
+			- Icon - Texture2D'Druid_116'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SummonWalker:
+			- Name - Summon Walker
+			- Description - Summon a single Undead Walker to fight at your side!
+			- Icon - Texture2D'Necromancer_413'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SummonRipper:
+			- Name - Summon Ripper
+			- Description - Summon a sword-wielding skeleton to fight with you!
+			- Icon - Texture2D'Necromancer_125'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SummonBreaker:
+			- Name - Summon Breaker
+			- Description - Summon a big, hammer-wielding skeleton to fight with you!
+			- Icon - Texture2D'Necromancer_446'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 60
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ReapingScythe:
+			- Name - Reaping Scythe
+			- Description - Summon a scythe that spins around you for 8 seconds, cutting all in it's path! Deals 15 damage per hit.
+			- Icon - Texture2D'Necromancer_270'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SoulGrapple:
+			- Name - Soul Grapple
+			- Description - Cast on an enemy with less than 20% health to warp to their location and explode them from within.
+			- Icon - Texture2D'Necromancer_259'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Zipline:
+			- Name - Zipline
+			- Description - Set up a zipline that launches a rope that allows you to traverse between the launch point and the impact point. Press JUMP at any time to jump off of the rope.
+			- Icon - Texture2D'Engineer_229'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - GADGETS
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+
+# All Loot Respawn
