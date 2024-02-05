@@ -1,4 +1,5 @@
 Path:DataTable /Game/UltimateSkillSystem/SkillsData/SkillsDataTable.SkillsDataTable
+
 	- Datas:
 		- SKILL_FIREBALL:
 			- Name - Fireball
