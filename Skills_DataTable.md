@@ -1,0 +1,8258 @@
+Path:DataTable /Game/UltimateSkillSystem/SkillsData/SkillsDataTable.SkillsDataTable
+	- Datas:
+		- SKILL_FIREBALL:
+			- Name - Fireball
+			- Description - Throw a fireball that explodes on impact.
+			- Icon - Texture2D'520170'
+			- Cooldown - 5
+			- CastngTime - 0.4
+			- GlobalCooldownType - E_GCDType::NewEnumerator2
+			- GlobalCooldownTime - 1.5
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - SoundWave'Magic_Cast_02'
+			- EndCastFireSFX - SoundWave'Explosion_Fireworks_01'
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SKILL_RAINOFARROWS:
+			- Name - Rain of Arrows
+			- Description - Calls down magical arrows from the heavens to rain down upon your enemies.
+			- Icon - Texture2D'Weapon_Arrows_01'
+			- Cooldown - 0
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - null
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Heal_Skill:
+			- Name - Healing Aura
+			- Description - Restores 50 health to you and all friendlies around you. 
+			- Icon - Texture2D'510021'
+			- Cooldown - 10
+			- CastngTime - 1.7
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - BLADES
+			- Skill - Heal
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Meteor_Skill:
+			- Name - Meteor
+			- Description - Summons a meteor to fall onto the battlefield. Extremely powerful.
+			- Icon - Texture2D'510111'
+			- Cooldown - 0
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Meteor
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Ancestors_Shield:
+			- Name - Ancestors' Shield
+			- Description - Summons an ancient Harbinger's shield-bearing troops to create an unbreakable shieldwall.
+			- Icon - Texture2D'520093'
+			- Cooldown - 0
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Ancestors
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Kick_Skill:
+			- Name - Kick Skill
+			- Description - Kick with immense force, sending your enemies flying
+			- Icon - Texture2D'520300'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - Kick
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 100
+			- SpellType - SpellType::NewEnumerator0
+		- PocketBomb:
+			- Name - Pocket Bomb
+			- Description - Toss a small bomb that deals moderate damage, but pushes enemies away from the explosion area.
+			- Icon - Texture2D'500004'
+			- Cooldown - 5
+			- CastngTime - 0.2
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Pocket
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- KunaiSkill:
+			- Name - Throw Kunai
+			- Description - Throw an explosive kunai.
+			- Icon - Texture2D'520270'
+			- Cooldown - 1
+			- CastngTime - 0.89
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 3
+			- ManaCost - 10
+			- SkillclassTabName - BLADES
+			- Skill - ThrowKunai
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 35
+			- SpellType - SpellType::NewEnumerator0
+		- HeavensSpear:
+			- Name - Heavens Spear
+			- Description - Call down a massive spear from the heavens that explodes on impact.
+			- Icon - Texture2D'520101'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - HeavensSpear
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ThrowWeapon:
+			- Name - Throw Weapon
+			- Description - Toss your weapon like a boomerang
+			- Icon - Texture2D'510290'
+			- Cooldown - 2
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 50
+			- SpellType - SpellType::NewEnumerator0
+		- Icicle_Blast:
+			- Name - Icicle Blast
+			- Description - Cast shards of ice from you hands that will shatter upon impact.
+			- Icon - Texture2D'520791'
+			- Cooldown - 3
+			- CastngTime - 0.45
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - IcicleBlastSkill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - SoundWave'Magic_Element_Ice_02'
+			- EndCastFireSFX - SoundWave'Magic_Element_Ice_01'
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Shatter:
+			- Name - Shatter
+			- Description - [object Object]
+			- Icon - Texture2D'520030'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - null
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Corruption_Bullet:
+			- Name - Corruption Bullet
+			- Description - Cast a venomous green fire-like projectile that deals very low impact damage, but deals 225 poison damage over 7.5 seconds.
+			- Icon - Texture2D'510082'
+			- Cooldown - 5
+			- CastngTime - 0.2
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - CorruptionBullet
+			- AttackApplysDebuff? - false
+			- StartCastSFX - SoundWave'Cast_12'
+			- EndCastFireSFX - SoundCue'Projectile_Special_Attack'
+			- Damage - 10
+			- SpellType - SpellType::NewEnumerator2
+		- SummonUndead:
+			- Name - Summon Undead
+			- Description - Summon 5 Undead Pawns to fight along your side.
+			- Icon - Texture2D'Tex_green_12'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - SummonUndead
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Thunderbolt:
+			- Name - Thunderspike
+			- Description - Cast a small ball of lightning that deals a decent amount of damage. No cooldown time, but consumes a good amount of mana.
+			- Icon - Texture2D'510111'
+			- Cooldown - 1
+			- CastngTime - 0.3
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - SoundCue'Thunderbolt'
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator2
+		- SKILL_AXETHROW:
+			- Name - Throw Axe
+			- Description - Throw an axe that deals devistating damage to who or whatever it hits.
+			- Icon - Texture2D'Tex_red_12'
+			- Cooldown - 1
+			- CastngTime - 0.15
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Skill_ExplosiveBarrel:
+			- Name - Explosive Barrel
+			- Description - Place an explosive barrel that will explode when hit or after 10 seconds
+			- Icon - Texture2D'510190'
+			- Cooldown - 0.5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - GADGETS
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Spear_Trap:
+			- Name - Spear Trap
+			- Description - Place a spear trap on the ground that activates as soon as an enemy steps on it.
+			- Icon - Texture2D'Tex_red_11'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - GADGETS
+			- Skill - SpearTrap
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- AutoCrossbow:
+			- Name - Auto Crossbow
+			- Description - Deploy a crossbow that automatically tagets and fires at enemies.
+			- Icon - Texture2D'Tex_yellow_41'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 40
+			- SkillclassTabName - GADGETS
+			- Skill - AutoCrossbow
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- JumpBoots:
+			- Name - Jump Boots
+			- Description - Use your jump boots to launch high into the air.
+			- Icon - Texture2D'520593'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - GADGETS
+			- Skill - JumpBoots
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- FloatSkill:
+			- Name - Float
+			- Description - Make your body as light as a feather.
+			- Icon - Texture2D'520283'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - BLADES
+			- Skill - Float
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ManaRegenerator:
+			- Name - Mana Regenerator
+			- Description - Place a Mana Regenerator.
+			- Icon - Texture2D'Tex_blue_8'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - GADGETS
+			- Skill - ManaRegenerator
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HealthRegenerator:
+			- Name - Health Regenerator
+			- Description - Place a Health Regenerator.
+			- Icon - Texture2D'Tex_red_15'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - GADGETS
+			- Skill - HealthRegenerator
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PoisonArrow:
+			- Name - Poison Arrow
+			- Description - Fire a poisonous arrow.
+			- Icon - Texture2D'500003'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- FireArrow:
+			- Name - Fire Arrow
+			- Description - Enchant and loose an arrow enchanted with manafire!
+			- Icon - Texture2D'520260'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SpinningBlades:
+			- Name - Spinning Blades
+			- Description - Place a spinning blade trap.
+			- Icon - Texture2D'520140'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - None
+			- Skill - SpinningBlades
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BurstShot:
+			- Name - Burst Shot
+			- Description - Fire a single arrow that will burst and fire dozens of smaller arrows into the ground beneath it.
+			- Icon - Texture2D'520622'
+			- Cooldown - 3
+			- CastngTime - 0.8
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 45
+			- SkillclassTabName - BLADES
+			- Skill - BurstShot
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 25
+			- SpellType - SpellType::NewEnumerator0
+		- ArcSlash:
+			- Name - Arc Slash
+			- Description - Wreath your weapon in pure electricity and slash it in a wide arc in front of you.
+			- Icon - Texture2D'520142'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - BLADES
+			- Skill - Arc
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Trishot:
+			- Name - Tri-Shot
+			- Description - Fire 3 magical arrows in quick succession.
+			- Icon - Texture2D'530323'
+			- Cooldown - 7
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - BLADES
+			- Skill - TriShotSkill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 80
+			- SpellType - SpellType::NewEnumerator0
+		- RelentlessBarrage:
+			- Name - Relentless Barrage
+			- Description - Rapidly fire 7 arrows that deal 20 damage each!
+			- Icon - Texture2D'520332'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - RANGED
+			- Skill - RelentlessBarrageSkill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 50
+			- SpellType - SpellType::NewEnumerator0
+		- Cataclysm:
+			- Name - Cataclysm
+			- Description - Rise into the air and unleash several extremely powerful magical projectiles.
+			- Icon - Texture2D'520222'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Cataclysm
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- CranialRupture:
+			- Name - Cranial Rupture
+			- Description - This spell ignites the insides of the target. The magical steam from the fire makes the targets head pop off upon death.
+			- Icon - Texture2D'Tex_yellow_19'
+			- Cooldown - 10
+			- CastngTime - 0.1
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - CranialRupture
+			- AttackApplysDebuff? - false
+			- StartCastSFX - SoundCue'Fire_Summon_Short'
+			- EndCastFireSFX - null
+			- Damage - 75
+			- SpellType - SpellType::NewEnumerator0
+		- RuthlessBurst:
+			- Name - Ruthless Burst
+			- Description - Rapidly slash your sword in front of you, dealing substantial damage to anything in your way.
+			- Icon - Texture2D'Tex_blue_6'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - BLADES
+			- Skill - RuthlessBurst
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Skewer:
+			- Name - Mighty Pierce
+			- Description - Stab your weapon forward, dealing x5 weapon damage while also causing enemies to be launched backwards.
+			- Icon - Texture2D'Tex_red_13'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - BLADES
+			- Skill - Skewer
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ElementalGrenadeFIRE:
+			- Name - Elemental Grenade - FIRE
+			- Description - Toss an fire grenade that deals moderate damage
+			- Icon - Texture2D'520123'
+			- Cooldown - 10
+			- CastngTime - 0.5
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - BLADES
+			- Skill - Elemental
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ArrowEnchanterFIRE:
+			- Name - Arrow Enchanter - FIRE
+			- Description - Cast a fire enchantment ring. Any arrows shot through the ring will be enchanted with fire.
+			- Icon - Texture2D'Tex_ff_09'
+			- Cooldown - 25
+			- CastngTime - 0.69
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - RANGED
+			- Skill - ArrowEnchanterFIRE
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ChainSlice:
+			- Name - Chain Slice
+			- Description - Slice in rapic succession while moving forward.
+			- Icon - Texture2D'520100'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - BLADES
+			- Skill - ChainSlice
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SlowingAura:
+			- Name - Slowing Aura
+			- Description - Summon an aura that will slow any enemy that steps on it.
+			- Icon - Texture2D'510300'
+			- Cooldown - 20
+			- CastngTime - 0.2
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- LaunchingPillar:
+			- Name - Launching Pillar
+			- Description - Cast a proximity spell that is only activated when you step on it. Summons a pillar of ice under your feet.
+			- Icon - Texture2D'520000'
+			- Cooldown - 20
+			- CastngTime - 0.2
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - LaunchingPillar
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator3
+		- EnchantmentRingICE:
+			- Name - Arrow Enchanter - ICE
+			- Description - Cast an ice enchantment ring. Any arrows shot through the ring will be enchanted with ice.
+			- Icon - Texture2D'Tex_emerald_1'
+			- Cooldown - 25
+			- CastngTime - 0.69
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - RANGED
+			- Skill - ArrowEnchanterICE
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ParalyzingRitual:
+			- Name - Paralyzing Ritual
+			- Description - Slowly freezes any enemy that it touches for a short amount of time.
+			- Icon - Texture2D'Tex_green_22'
+			- Cooldown - 15
+			- CastngTime - 0.69
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - ParalyzingRitual
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PureForce:
+			- Name - Pure Force
+			- Description - Cast a ball of pure force. Send weak enemies flying.
+			- Icon - Texture2D'Tex_blue_15'
+			- Cooldown - 5
+			- CastngTime - 0.3
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - PureForceSkill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - SoundCue'WindBolts'
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BloodmoonTempest:
+			- Name - Bloodmoon Tempest
+			- Description - Summon a condenced bloodmoon. Fire into the sky for maximum effect.
+			- Icon - Texture2D'520221'
+			- Cooldown - 60
+			- CastngTime - 1.4
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Bloodmoon
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Overload:
+			- Name - Overload
+			- Description - Charge your weapon full of energy, then fires a projectile from your weapon.
+			- Icon - Texture2D'510270'
+			- Cooldown - 5
+			- CastngTime - 1.3
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - BLADES
+			- Skill - Overload
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 100
+			- SpellType - SpellType::NewEnumerator0
+		- CloudBurst:
+			- Name - Cloud Burst
+			- Description - [object Object]
+			- Icon - Texture2D'510280'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - BLADES
+			- Skill - Overload
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- CloudStrike:
+			- Name - Cloud Strike
+			- Description - [object Object]
+			- Icon - Texture2D'Tex_yellow_16'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - BLADES
+			- Skill - CloudStrike
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ImpactArrow:
+			- Name - Impact Arrow
+			- Description - This arrow is quick to fire and deals great damage. It also fires an impulse upon impact, making enemies fly.
+			- Icon - Texture2D'Tex_red_11'
+			- Cooldown - 5
+			- CastngTime - 0.5
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - RANGED
+			- Skill - ImpactArrow
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 150
+			- SpellType - SpellType::NewEnumerator0
+		- GreatJump:
+			- Name - Great Jump
+			- Description - Launch yourself high into the air!
+			- Icon - Texture2D'520342'
+			- Cooldown - 2
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - GreatJump
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- QuickDodge:
+			- Name - Quick Dodge
+			- Description - [object Object]
+			- Icon - Texture2D'520052'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - QuickDodge
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RandomTeleportation:
+			- Name - Random Teleportation
+			- Description - Disperse into a mist and relocate to a nearby location extremely quickly. Useful when cornered.
+			- Icon - Texture2D'520293'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - RandomTeleportation
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- MortalCrash:
+			- Name - Mortal Crash
+			- Description - A devastating uppercut that can send enemies flying.
+			- Icon - Texture2D'520812'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - BLADES
+			- Skill - MortalCrash
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Haste:
+			- Name - Haste
+			- Description - Enhance yourself with magic that allows you to move quickly for a short duration
+			- Icon - Texture2D'520593'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - Haste
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ThrowSpear:
+			- Name - Throw Spear
+			- Description - Toss your spear dealing double the weapons damage!
+			- Icon - Texture2D'520800'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - BLADES
+			- Skill - ThrowSpear
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PrecisionPierce:
+			- Name - Precision Pierce
+			- Description - A deadly, fast stab. Causes bleeding.
+			- Icon - Texture2D'Tex_yellow_26'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - BLADES
+			- Skill - PrecisionPierce
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SweepingEvade:
+			- Name - Sweeping Evade
+			- Description - Jump backwards while sweeping your weapon behind you.
+			- Icon - Texture2D'520370'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - BLADES
+			- Skill - SweepingEvade
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- LeachingSlash:
+			- Name - Leaching Slash
+			- Description - A fast, tearing slash that deals damage as well as leeches health from the enemy.
+			- Icon - Texture2D'Tex_red_31'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - LeachingSlash
+			- AttackApplysDebuff? - false
+			- StartCastSFX - SoundWave'Dark_Spell_01'
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- GliderSkill:
+			- Name - Glider
+			- Description - Deploy a glider, allowing you to slowly glide to the ground.
+			- Icon - Texture2D'Tex_blue_2'
+			- Cooldown - 20
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - GADGETS
+			- Skill - Glider
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BottomlessBarrel:
+			- Name - Bottomless Barrel
+			- Description - Enchant your firearm with magical properties that allow you to fire without reloading for a short period of time.
+			- Icon - Texture2D'520360'
+			- Cooldown - 120
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 65
+			- SkillclassTabName - RANGED
+			- Skill - UnlimitedAmmoSkill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- CrushingBlow:
+			- Name - Crushing Blow
+			- Description - Leap forward and swing your halberd downward, dealing significant damage to all in its path,
+			- Icon - Texture2D'Tex_yellow_27'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - BLADES
+			- Skill - CrushingBlow
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- DashingStrike:
+			- Name - Dashing Strike
+			- Description - A quick, deadly strike.
+			- Icon - Texture2D'520370'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - DashingStrike
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Ambush:
+			- Name - Ambush
+			- Description - Wreathe yourself in smoke and leap into the air before slamming to the ground, causing a small explosion.
+			- Icon - Texture2D'520780'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - BLADES
+			- Skill - Ambush
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Whispform:
+			- Name - Whisp-form
+			- Description - Take on the form of a whisp and triple your movement speed. Enemies cannot see you in this form.
+			- Icon - Texture2D'Tex_violet_7'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Whisp-form
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ParalyzingStab:
+			- Name - Paralyzing Stab
+			- Description - This stab deals substantial damage and also paralyzes the enemy.
+			- Icon - Texture2D'Tex_green_6'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - BLADES
+			- Skill - ParalyzingStab
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 30
+			- SpellType - SpellType::NewEnumerator0
+		- BombBullet:
+			- Name - Bomb Bullet
+			- Description - Launch a small grenade from the barrel of your gun.
+			- Icon - Texture2D'Tex_yellow_2'
+			- Cooldown - 12
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - RANGED
+			- Skill - GrenadeBullet
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ShrinkCurse:
+			- Name - Shrink Curse
+			- Description - A spell that shrinks the target, slows movement and subjects them to increased damage.
+			- Icon - Texture2D'500006'
+			- Cooldown - 10
+			- CastngTime - 0.2
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - ShrinkCurseSkill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - SoundCue'DarkMagic_Fast'
+			- EndCastFireSFX - SoundCue'DarkMagic_Fast'
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Impale:
+			- Name - Impale
+			- Description - Thrust your spear into the enemy, dealing damage and causing them to bleed
+			- Icon - Texture2D'520773'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - BLADES
+			- Skill - Impale
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RadialShield:
+			- Name - Radial Shield
+			- Description - Summons a dome shield around you that protects you from any incoming projectiles
+			- Icon - Texture2D'510133'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - DomeShield
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ThrowKunai:
+			- Name - Throw Kunai
+			- Description - Quickly Throw a Kunai. Doesn't deal much damage, but can be useful in many situations.
+			- Icon - Texture2D'520270'
+			- Cooldown - 0.5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - BLADES
+			- Skill - ThrowKunai
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 35
+			- SpellType - SpellType::NewEnumerator0
+		- Emberspark:
+			- Name - Emberspark
+			- Description - The most standard of Pyromancy spells - a simple fireball! Has a chance to ignite enemies.
+			- Icon - Texture2D'520170'
+			- Cooldown - 0.5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - SoundCue'Firebolts'
+			- EndCastFireSFX - SoundCue'Firebolts'
+			- Damage - 25
+			- SpellType - SpellType::NewEnumerator2
+		- ArcingEnergy:
+			- Name - Arcing Energy
+			- Description - Fire a bolt of magical energy that arcs to random enemies upon impact!
+			- Icon - Texture2D'510133'
+			- Cooldown - 3
+			- CastngTime - 0.4
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - SoundCue'Thunderbolt'
+			- Damage - 100
+			- SpellType - SpellType::NewEnumerator2
+		- Emberwall:
+			- Name - Emberwall
+			- Description - Conjure a wall of flame. Any enemies that walk through it will be ignited.
+			- Icon - Texture2D'Tex_red_30'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - SoundCue'Firebolts'
+			- EndCastFireSFX - SoundWave'Fire_Spell_15'
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IcicleSpike:
+			- Name - Icicle Spike
+			- Description - A trap-type spell. When an enemy steps on the affected area, a spike of ice punches through the ground under their feet.
+			- Icon - Texture2D'520792'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - SoundWave'Ice_Spell_17'
+			- EndCastFireSFX - SoundWave'Ice_Spell_02'
+			- Damage - 150
+			- SpellType - SpellType::NewEnumerator0
+		- Flamewinds:
+			- Name - Flamewinds
+			- Description - Summon a tornado of flame that ignites enemies and sends them flying into the air
+			- Icon - Texture2D'520343'
+			- Cooldown - 50
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SummonUndeadWarrior:
+			- Name - Summon Undead Warrior
+			- Description - Summon and undead warrior to fight at your side
+			- Icon - Texture2D'SK_Character_Skeleton_Soldier_01'
+			- Cooldown - 10
+			- CastngTime - 0.4
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - SummonUndeadWarrior
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - SoundWave'Shadow_Attack_9'
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SummonUndeadPawn:
+			- Name - Summon Undead Pawn
+			- Description - Summon a weak undead pawn to assist you in battle.
+			- Icon - Texture2D'SK_Character_Skeleton_Soldier_01'
+			- Cooldown - 15
+			- CastngTime - 0.4
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - SummonUndeadPawn
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - SoundWave'Shadow_Attack_9'
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SummonWolfFamiliar:
+			- Name - Summon Wolf Familiar
+			- Description - Summon a spirit of a wolf to aid you in battle.
+			- Icon - Texture2D'520793'
+			- Cooldown - 15
+			- CastngTime - 0.4
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - SummonWolfFamiliar
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - SoundWave'Shadow_Attack_9'
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ShieldCharge:
+			- Name - Shield Charge
+			- Description - Raise your shield and sprint forward, knocking enemies down and out of the way!
+			- Icon - Texture2D'Tex_red_1'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - ShieldCharge
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- TeleportationArrow:
+			- Name - Teleportation Arrow
+			- Description - Fire an arrow that will teleport you to its location upon impact.
+			- Icon - Texture2D'520113'
+			- Cooldown - 15
+			- CastngTime - 0.25
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Invisibility:
+			- Name - Invisibility
+			- Description - Turn invisible for 15 seconds
+			- Icon - Texture2D'Tex_blue_35'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 75
+			- SkillclassTabName - MAGIC
+			- Skill - Invisibility
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator3
+		- Push:
+			- Name - Radial Push
+			- Description - Pushes any physics-based object within range in the direction you are facing! Can also knock over weaker enemies and stagger stronger ones.
+			- Icon - Texture2D'Tex_Brown_19'
+			- Cooldown - 5
+			- CastngTime - 0.2
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - SoundWave'Arcane_Spell_07'
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- AntiGravity:
+			- Name - AntiGravity
+			- Description - Enchants all nearby physics-based objects with antigravity for a short amount of time.
+			- Icon - Texture2D'520283'
+			- Cooldown - 10
+			- CastngTime - 0.5
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - SoundWave'Arcane_Spell_07'
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PushSingle:
+			- Name - Concentrated Force
+			- Description - Pushes the nearest physics-based object with great force.
+			- Icon - Texture2D'Tex_violet_28'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PullSingle:
+			- Name - Retrieval
+			- Description - Pulls the nearest physics-based object toward you.
+			- Icon - Texture2D'520980'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- AntiGravitySingle:
+			- Name - Concentrated Antigravity
+			- Description - The nearest physics-based object within range is enchanted with anti-gravity for a few seconds.
+			- Icon - Texture2D'520283'
+			- Cooldown - 10
+			- CastngTime - 0.5
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - SoundWave'Arcane_Spell_07'
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SpawnRocks:
+			- Name - Conjure Rock
+			- Description - Summons a medium sized rock. Hit to use as a projectile!
+			- Icon - Texture2D'T_Geomancer14'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SpawnBoulder:
+			- Name - Conjure Boulder
+			- Description - Summons a massive boulder.
+			- Icon - Texture2D'510104'
+			- Cooldown - 6
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SpawnLandslide:
+			- Name - Landslide
+			- Description - Spawns dozens of small rocks.
+			- Icon - Texture2D'520273'
+			- Cooldown - 20
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 40
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SummonStonePlatform:
+			- Name - Stone Platform
+			- Description - [object Object]
+			- Icon - Texture2D'Tex_yellow_5'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- AntigravityRain:
+			- Name - AntigravityRain
+			- Description - Raises all physics objects around you into the air before slamming them back down to the ground with great force.
+			- Icon - Texture2D'Tex_violet_8'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RadialPull:
+			- Name - Radial Pull
+			- Description - Pulls all nearby physics objects toward you.
+			- Icon - Texture2D'Tex_blue_16'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- TelekeneticSpin:
+			- Name - TelekeneticSpin
+			- Description - Spins the nearest physics object in place.
+			- Icon - Texture2D'Tex_blue_15'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - None
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RadialTelekeneticSpin:
+			- Name - Radial Telekenetic Spin
+			- Description - Makes all nearby physics objects spin in place.
+			- Icon - Texture2D'Tex_blue_15'
+			- Cooldown - 20
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - None
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SummonRockSpear:
+			- Name - Conjure Rockspear
+			- Description - Summons a floating rock, charged with explosive energy. Make it hit surfaces or enemies with enough force and it will explode!
+			- Icon - Texture2D'Tex_yellow_5'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IncreaseMass:
+			- Name - Increase Mass
+			- Description - Increases the weight of the nearest physics object. Useful when you need a heavy object when none are available! 
+			- Icon - Texture2D'Tex_Brown_20'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - None
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IncreaseSize:
+			- Name - Increase Size
+			- Description - Increases the size of the nearest physics object.
+			- Icon - Texture2D'Tex_Brown_20'
+			- Cooldown - 15
+			- CastngTime - 0.1
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ObjectTeleporter:
+			- Name - Object Teleporter
+			- Description - Spawns a portal for physics-based objects. Throw the runestone to the location you want the exit portal to appear - after the portal is spawned, throw objects through the entry portal! 
+			- Icon - Texture2D'Tex_blue_25'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - ObjectTeleporter
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BigBomb:
+			- Name - Big Bomb
+			- Description - Toss a big bomb that deals moderate damage, but pushes enemies away from the explosion area.
+			- Icon - Texture2D'500004'
+			- Cooldown - 5
+			- CastngTime - 0.2
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 200
+			- SpellType - SpellType::NewEnumerator0
+		- Duplicator:
+			- Name - Duplicator
+			- Description - Duplicates the nearest physics object
+			- Icon - Texture2D'520063'
+			- Cooldown - 10
+			- CastngTime - 0.2
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- AirKick:
+			- Name - Air Kick
+			- Description - Perform a spinning kick that blasts forth an orb of air.
+			- Icon - Texture2D'520640'
+			- Cooldown - 3
+			- CastngTime - 0.5
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Air
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - SoundCue'Wind_Magic'
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- GroundStomp:
+			- Name - GroundStomp
+			- Description - Slam your foot into the ground, staggering nearby enemies and throwing nearby objects into the air.
+			- Icon - Texture2D'520070'
+			- Cooldown - 20
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - GroundStomp
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- EarthPunch:
+			- Name - [object Object]
+			- Description - [object Object]
+			- Icon - Texture2D'520070'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Earth
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BoulderStomp:
+			- Name - Boulder Stomp
+			- Description - Stomp your foot into the ground, launching a medium-size boulder out of the ground and into the air directly in front of you.
+			- Icon - Texture2D'510151'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - GroundStomp
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SummonTree:
+			- Name - Summon Tree
+			- Description - Stomp the ground, summoning a tree to grow from the earth in front of you!
+			- Icon - Texture2D'Tex_green_26'
+			- Cooldown - 20
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - SummonTree
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RockRamp:
+			- Name - Impaling Rock
+			- Description - Slam the ground making a sharp rock pierce out of the earth in front of you.
+			- Icon - Texture2D'510064'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - RockRamp
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Firebounce:
+			- Name - Bouncing Fireball
+			- Description - Fire a bouncing orb of flame that explodes when it impacts with an enemy. If the orb does not touch an enemy, it will explode after a few seconds. Can also be picked up.
+			- Icon - Texture2D'520341'
+			- Cooldown - 6
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ArcaneBolt:
+			- Name - Arcane Bolt
+			- Description - Fire a small bolt of Arcane magic. Can be fired in quick succession!
+			- Icon - Texture2D'Tex_blue_22'
+			- Cooldown - 0.25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 25
+			- SpellType - SpellType::NewEnumerator2
+		- ArcaneOrb:
+			- Name - Arcane Orb
+			- Description - A larger version of Arcane Bolt. More magic, more damage, longer cooldown.
+			- Icon - Texture2D'Tex_Blue_39'
+			- Cooldown - 1.5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - SoundWave'Magic_Cast_10'
+			- EndCastFireSFX - null
+			- Damage - 50
+			- SpellType - SpellType::NewEnumerator2
+		- MinorSelfHealing:
+			- Name - Minor Self-Healing
+			- Description - Heal youself 50 points.
+			- Icon - Texture2D'Tex_red_15'
+			- Cooldown - 15
+			- CastngTime - 3
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 50
+			- SpellType - SpellType::NewEnumerator3
+		- SpawnPebble:
+			- Name - Summon Pebble
+			- Description - Summon a small rock from the ground. Can be picked up and used as a weapon or thrown.
+			- Icon - Texture2D'Tex_gray_7'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Meteor:
+			- Name - Meteor
+			- Description - Call down a massive meteor from the skies to annihilate your enemies. Will arch through the sky to impact at the area you point at when casting the spell.
+			- Icon - Texture2D'T_Pyromancer18'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 500
+			- SpellType - SpellType::NewEnumerator2
+		- MoltenMissile:
+			- Name - Molten Missile
+			- Description - Cast a ball of molten metal that allows for mortar-like attacks!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FireMoltenShell'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PrecisionPush:
+			- Name - Precision Push
+			- Description - Pushes the object you are looking at with great force. Must be looking at physics-based object to have effect.
+			- Icon - Texture2D'imgonline-com-ua-ReplaceColor-9Q4NhyyvnCntf'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PrecisionPull:
+			- Name - Precision Pull
+			- Description - Pulls the object you are looking at towards you. Must be looking at physics-based object to have effect.
+			- Icon - Texture2D'imgonline-com-ua-ReplaceColor-dj3GUcWP5XlR6y9a'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- LightningStrike:
+			- Name - Lightning Strike
+			- Description - Summons a bolt of lightning from the sky
+			- Icon - Texture2D'510120'
+			- Cooldown - 6
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- LightningFury:
+			- Name - Lightning Fury
+			- Description - HOLD and RELEASE to summon several bolts of lightning from the sky
+			- Icon - Texture2D'T_Electromancer11'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ArcBeam:
+			- Name - Arc Beam
+			- Description - Fire a beam of pure electricity from your hands. Can enchant physics objects with electricity for 15 seconds.
+			- Icon - Texture2D'510343'
+			- Cooldown - 35
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ArcBeam1:
+			- Name - Purge Bolt
+			- Description - Fire an extremely fast bolt of electricity that explodes with great force. Can enchant objects with electricity
+			- Icon - Texture2D'520060'
+			- Cooldown - 6
+			- CastngTime - 0.2
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 60
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- MoltenBeam:
+			- Name - Molten Beam
+			- Description - A concentrated beam of molten lead. Ignites enemies and objects.
+			- Icon - Texture2D'Tex_yellow_30'
+			- Cooldown - 35
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- StabStrike:
+			- Name - Stab Strike
+			- Description - Jump into the air and quickly stab diagonally downwards, dealing damage and making enemies bleed
+			- Icon - Texture2D'520122'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - BLADES
+			- Skill - StabStrike
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BurningStrikes:
+			- Name - Burning Strikes
+			- Description - Swing your weapon extremely fast and finish with an aerial strike, wreathed in flame
+			- Icon - Texture2D'520121'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 40
+			- SkillclassTabName - BLADES
+			- Skill - StabStrike1
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 25
+			- SpellType - SpellType::NewEnumerator0
+		- FireRune:
+			- Name - Fire Rune
+			- Description - Throw any physics object into the Rune Ring and it will ingite with magical fire.
+			- Icon - Texture2D'520123'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- FreezeSpike:
+			- Name - Frostbolt
+			- Description - A bolt of ice that freezes anything it touches
+			- Icon - Texture2D'T_Nhance_RPG_Icons_IcePrison'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- FrostBeam:
+			- Name - Frost Beam
+			- Description - A concentrated beam of frost that freezes all in its path
+			- Icon - Texture2D'520062'
+			- Cooldown - 35
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IceRune:
+			- Name - Ice Rune
+			- Description - Throw any physics object into the Rune Ring and it will freeze in place. Useful when objects are being thrown at you.
+			- Icon - Texture2D'Tex_blue_4'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IceWall:
+			- Name - Ice Wall
+			- Description - Conjure a huge wall of ice that lasts for 15 seconds before melting.
+			- Icon - Texture2D'Tex_blue_30'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ChargedBlade:
+			- Name - Charged Blade
+			- Description - Charge your weapon for a devastating stab which blasts a beam of energy out of the tip of your weapon.
+			- Icon - Texture2D'520090'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - BLADES
+			- Skill - ChargedBlade
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 100
+			- SpellType - SpellType::NewEnumerator0
+		- BatterUp:
+			- Name - Batter Up
+			- Description - Stomp the ground, launching nearby objects into the air then preform a spinning attack that launches objects in front of you with great force
+			- Icon - Texture2D'510221'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - BLADES
+			- Skill - BatterUp
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 100
+			- SpellType - SpellType::NewEnumerator0
+		- ShieldShove:
+			- Name - Shield Shove
+			- Description - Swing your shield in front of you. Doesn't deal a whole lot of damage, but makes weak enemies ragdoll and tough enemies stagger. 
+			- Icon - Texture2D'Tex_red_5'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - ShieldShove
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 30
+			- SpellType - SpellType::NewEnumerator0
+		- ThrowShield:
+			- Name - Throw Shield
+			- Description - Throw your shield with great force before calling it back to your hand.
+			- Icon - Texture2D'T_Guardian8'
+			- Cooldown - 2
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - ThrowShield
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 25
+			- SpellType - SpellType::NewEnumerator0
+		- ThunderCut:
+			- Name - Thunder Cut
+			- Description - Charge your weapon with electrical magic then jump forward, cutting in front of you and calling a bolt of lightning to strike in front of you.
+			- Icon - Texture2D'Tex_yellow_7'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 60
+			- SkillclassTabName - None
+			- Skill - StabStrike2
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 200
+			- SpellType - SpellType::NewEnumerator0
+		- LeapThrash:
+			- Name - Leap Thrash
+			- Description - Leap forward and slice downward, causing a great deal of damage.
+			- Icon - Texture2D'Tex_yellow_16'
+			- Cooldown - 6
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - LeapThrash
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- QuakingSmash:
+			- Name - Quaking Smash
+			- Description - Slam the ground, staggering enemies with a slight chance of ragdolling them. Afer the third strike, unleash an earth-based attack, ravaging enemies in your path.
+			- Icon - Texture2D'520242'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - BLADES
+			- Skill - StabStrike3
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 100
+			- SpellType - SpellType::NewEnumerator0
+		- HomingArrow:
+			- Name - Homing Arrow
+			- Description - Fire this arrow into the air. After a short moment, it will automatically shoot toward the nearest enemy.
+			- Icon - Texture2D'Tex_yellow_34'
+			- Cooldown - 5
+			- CastngTime - 0.8
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - RANGED
+			- Skill - HomingArrow
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 100
+			- SpellType - SpellType::NewEnumerator0
+		- SpreadShot:
+			- Name - Spreadshot
+			- Description - Fire three arrows at once in a cone in front of you. Each arrow does 70 damage.
+			- Icon - Texture2D'Tex_green_4'
+			- Cooldown - 5
+			- CastngTime - 0.5
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - RANGED
+			- Skill - Spreadshot
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 70
+			- SpellType - SpellType::NewEnumerator0
+		- FrostArrow:
+			- Name - Frost Arrow
+			- Description - Fire an arrow that has a chance to freeze enemies.
+			- Icon - Texture2D'Tex_blue_14'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 70
+			- SpellType - SpellType::NewEnumerator0
+		- Savagery:
+			- Name - Savagery
+			- Description - An incredibly powerful strike that decapitates enemies if it deals the killing blow.
+			- Icon - Texture2D'Tex_red_12'
+			- Cooldown - 6
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - BLADES
+			- Skill - StabStrike4
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 150
+			- SpellType - SpellType::NewEnumerator0
+		- DevistatingBlow:
+			- Name - Devistating Blow
+			- Description - A heavy two handed strike. Deals substantial damage.
+			- Icon - Texture2D'520301'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - DevistatingBlow
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 120
+			- SpellType - SpellType::NewEnumerator0
+		- WideSweep:
+			- Name - Wide Sweep
+			- Description - A quick low sweep that can hit many enemies at once.
+			- Icon - Texture2D'WhiteSlash'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - WideSweep
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 80
+			- SpellType - SpellType::NewEnumerator0
+		- UnyieldingSlash:
+			- Name - Unyielding Slash
+			- Description - A powerful downward slash that, upon impact, releases a small explosion.
+			- Icon - Texture2D'520322'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - BLADES
+			- Skill - WideSweep
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 100
+			- SpellType - SpellType::NewEnumerator0
+		- RainArrows:
+			- Name - Rain of Arrows
+			- Description - Loose 3 arrows into the air that burst into smaller arrows that rain down upon your enemies.
+			- Icon - Texture2D'Tex_yellow_6'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BoarCharge:
+			- Name - Boar Charge
+			- Description - Summon a boar that charges at the marker that is placed on the ground when casting the spell.
+			- Icon - Texture2D'Tex_red_23'
+			- Cooldown - 20
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Eruption:
+			- Name - Eruption
+			- Description - Cause an eruption of fire to spew from the ground where ever you might be looking.
+			- Icon - Texture2D'520171'
+			- Cooldown - 10
+			- CastngTime - 0.25
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Manahammer:
+			- Name - Manahammer
+			- Description - Summon a spinning hammer made of pure mana. Enemies hit by the hammer take 75 damage and are sent flying.
+			- Icon - Texture2D'520812'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 45
+			- SkillclassTabName - None
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- KingdomCome:
+			- Name - Kingdom Come
+			- Description - Cast an orb of dark magic that explodes the target from the inside. If the enemy is killed by the explosion, all of their limbs are dismembered in the explosion.
+			- Icon - Texture2D'520153'
+			- Cooldown - 25
+			- CastngTime - 0.2
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - KingdomCome
+			- AttackApplysDebuff? - false
+			- StartCastSFX - SoundCue'DarkMagic_Fast'
+			- EndCastFireSFX - SoundCue'DarkMagic_Fast'
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RockEruption:
+			- Name - Rock Eruption
+			- Description - Cause an eruption of fire to spew from the ground where ever you might be looking.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FireRain'
+			- Cooldown - 10
+			- CastngTime - 0.25
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RapidStrikes:
+			- Name - Rapid Strikes
+			- Description - Slow time then unleash a series of strikes.
+			- Icon - Texture2D'520102'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - RapidStrikes
+			- Skill - RapidStrikes
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 25
+			- SpellType - SpellType::NewEnumerator0
+		- ToTheHeavens:
+			- Name - To The Heavens
+			- Description - Make all nearby enemies fly into the air before being propelled back to the ground at high speeds.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyBeam_2'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HelplesslyFloating:
+			- Name - Helplessly Floating
+			- Description - Make all light to mid-weight enemies float into the air for a few seconds before dropping back to the ground.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ArcaneWings'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 40
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- TimeWarpBubble:
+			- Name - Timewarp Bubble
+			- Description - Summon a large bubble that slows down projectiles and enemies.
+			- Icon - Texture2D'T_TranquilityOrb'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- GaleOfFrost:
+			- Name - GaleOfFrost
+			- Description - Freeze all enemies around you for 10 seconds.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_Snowflake'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IhersRevenge:
+			- Name - Ihers Revenge
+			- Description - Summon the Spear of Iher to impale an enemy. 
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyPeak'
+			- Cooldown - 20
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Charge:
+			- Name - Charge
+			- Description - Motivate your troops with a battlecry! Increases friendly troop attack and movement speed
+			- Icon - Texture2D'Tex_red_10'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MELEE
+			- Skill - Charge
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Shieldwall:
+			- Name - Shieldwall
+			- Description - Orders all shield-bearing troops to form a line and raise their shields. Doubles their defence.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowBarrier'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - Leadership
+			- Skill - ShieldWall
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- FollowMe:
+			- Name - Follow Me!
+			- Description - All nearby troops abandon their current task and follow you. Useful when getting out of tight spots!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyHand'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - Leadership
+			- Skill - FollowMe
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ArcherVolley:
+			- Name - Archer Volley
+			- Description - Orders all of your bow or crossbow-wielding troops to release two volleys of arrows.
+			- Icon - Texture2D'520261'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 40
+			- SkillclassTabName - Leadership
+			- Skill - Archer
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- MusketVolley:
+			- Name - Musket Volley
+			- Description - Orders all of your musket-wielding troops to fire at the designated location.
+			- Icon - Texture2D'520350'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 40
+			- SkillclassTabName - Leadership
+			- Skill - Musket
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WeaponEnchantmentFire:
+			- Name - Fire Weapon
+			- Description - Imbue your weapon with Manafire. Your weapon will now ignite enemies.
+			- Icon - Texture2D'520120'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 40
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WeaponEnchantmentIce:
+			- Name - Ice Weapon
+			- Description - Imbue your weapon with Manafrost. You weapon now chills the enemy, slowing their movement.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_IceEmpower'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 40
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WeaponEnchantmentElectricity:
+			- Name - Electric Weapon
+			- Description - Imbue your weapon with Manathunder. Your weapon deals more damage and has a chance to blast enemies away upon killing them.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HammerOfThunder'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 40
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WindsOfEllismere:
+			- Name - Winds Of Ellismere
+			- Description - Cast six slowing projectiles then finish with a powerful leaping strike! 
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NightmareBlade'
+			- Cooldown - 35
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - BLADES
+			- Skill - RapidStrikes1
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 100
+			- SpellType - SpellType::NewEnumerator0
+		- TitansFlurry:
+			- Name - Titans Flurry
+			- Description - Double your unarmed damage and unleash a flurry of extremely rapid blows.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ManaEntagle'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - RapidStrikes2
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HarrowingArrow:
+			- Name - Harrowing Arrow
+			- Description - [object Object]
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ArcaneArrow'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- LiquidMetalArrow:
+			- Name - Liquid Metal Arrow
+			- Description - [object Object]
+			- Icon - Texture2D'T_BloodArrow'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- StoneShield:
+			- Name - Stone Shield
+			- Description - Stomp the ground, summoning a block of stone in front of you. SHOVE the block to send it sliding forwards!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_EarthWall'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RockFist:
+			- Name - Rock Fist
+			- Description - Use when unarmed. Turn your fists to stone. While spell is active, unarmed attacks deal 3x damage!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NatureUnity'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- EarthEnergyBall:
+			- Name - Earth Energy Ball
+			- Description - Kick while dragging your foot on the ground, creating a ball of earthen energy that quickly blasts off your foot!
+			- Icon - Texture2D'T_OrbOfDragonScale'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- MendingMelody:
+			- Name - Mending Melody
+			- Description - A soothing tune that heals you!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NatureHeal'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SongOfIllumination:
+			- Name - Song of Illumination
+			- Description - Summons a small orb of light that follows you.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyWhirlpool'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- InfernosRefrain:
+			- Name - Inferno's Refrain
+			- Description - A tune that ignites the ground around you!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FireTwist'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PlucksOfPoison:
+			- Name - Plucks of Poison
+			- Description - A dark tune that summons a cloud of poisonous gas.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_EmbraceTheLife'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Cindertune:
+			- Name - Cindertune
+			- Description - A fierce melody that casts a ball of fire!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyStrike'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WeightlessHymn:
+			- Name - Weightless Hymn
+			- Description - A beautiful tune that makes all nearby enemies and objects weightless!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ManaGlimmer'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Stormsong:
+			- Name - StormSong
+			- Description - A haunting song that changes the weather!
+			- Icon - Texture2D'T_FrozenLightning'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Cloudwake:
+			- Name - Cloudwake
+			- Description - A light song that summons a cloud that can be grappled and walked on.
+			- Icon - Texture2D'Tex_blue_13'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Pestilence:
+			- Name - Pestilence
+			- Description - Cast a ball of disease that poisons enemies.
+			- Icon - Texture2D'Tex_green_5'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BlinkStrikes:
+			- Name - Blink Strikes
+			- Description - Automatically target 3 enemies, teleport to them and slash them with your weapon multiple times!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_SoulEmpower'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - BlinkStrikes
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- MindsEyeArrow:
+			- Name - Minds Eye Arrow
+			- Description - Shoot an arrow that allows you to see through the arrows perspective and control it with your mind!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyArrow'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- TossEnemy:
+			- Name - TossEnemy
+			- Description - Pick up and throw your target!
+			- Icon - Texture2D'T_Brawler2'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Discombobulate:
+			- Name - Discombobulate
+			- Description - [object Object]
+			- Icon - Texture2D'T_HandsOfBlood'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MELEE
+			- Skill - Discombobulate
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HammerThrow:
+			- Name - Fire Bonk
+			- Description - Throw an enchanted flaming hammer that detonates after a short period.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FieryHammer'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - None
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IceBubble:
+			- Name - Ice Bubble
+			- Description - A sphere of frost magic. Enemies that reside in the sphere for too long are frozen solid.
+			- Icon - Texture2D'T_WaterBomb'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- FlashCleave:
+			- Name - Flash Cleave
+			- Description - Warp forwad and slash your weapon, dealing 3x the weapons damage.
+			- Icon - Texture2D'T_NaturesAmplification'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - FlashCleave
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- NatureLightning:
+			- Name - Nature Lightning
+			- Description - Lift into the air before casting 3 bolts of bolts of pure natural energy.
+			- Icon - Texture2D'T_NatureLighting'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ConjurePalisade:
+			- Name - Conjure Palisade
+			- Description - Summon a deadly spike wall, just waiting for you to kick an enemy into it.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ChaosArmor'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- CarrionFlock:
+			- Name - Carrion Flock
+			- Description - Summon a ravenous flock of carrion birds from your palm that attach to enemies and deal sigificant damage over time.
+			- Icon - Texture2D'T_Druid10'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HellhandSmash:
+			- Name - Hellhand Toss
+			- Description - Summon a great skeletal hand from the depths of hell to launch your enemies through the air.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_BloodHand'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator2
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RoanansCall:
+			- Name - Roanan's Call
+			- Description - Transform into a Direwolf for 30 seconds. Pressing E at any time will transform you back to your human form.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_SoulGrowl'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- TarosRevenge:
+			- Name - Taro's Revenge
+			- Description - Transform into the physical form of Taro, the mighty flamed hawk.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_Phoenix'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Reapwing:
+			- Name - Reapwing Form
+			- Description - Transform into a Reaping, plaguing those in your path.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ChaosWing'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Whitherskull:
+			- Name - Whitherskull
+			- Description - Throw a sentient metallic skull with great force. Upon impact, the skull lets out a scream and launches in a random direction.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_BloodRage'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Rimebeak:
+			- Name - Rimebeak Form
+			- Description - Transform into a Rimebeak, a large, ice-element bird.
+			- Icon - Texture2D'T_IceSpear'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Thunderbill:
+			- Name - Thunderbill Form
+			- Description - Transform into the lightning-wreathed bird, the Thunderbill. 
+			- Icon - Texture2D'T_SpiritualLightning'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- MissileBird:
+			- Name - Carrion Missile
+			- Description - Transform into a bird that explodes upon impact!
+			- Icon - Texture2D'T_Phoenix'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- DragonForm:
+			- Name - Fire Dragon Form
+			- Description - Take the form of a fire dragon. 
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FireBreath'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IgnitionKick:
+			- Name - Ignition Kick
+			- Description - A deadly double kick. The first kick launches the target into the air, the second kick impacts the enemy with great force and ignites them.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowSpeed'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - Kick
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BowOfTheAncients:
+			- Name - Bow of the Ancients
+			- Description - Summon the Bow of the Ancients, a shortbow that shoots extremely fast, explosive arrows. Lasts 15 seconds.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_SoulArrow'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ShadowBlink:
+			- Name - Shadow Blink
+			- Description - Warp behind your targeted enemy perform a series of devastating stab attacks. The first hit does x3 damage.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowStab'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - ShadowBlink
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- NatureLightning_0:
+			- Name - Nature Lightning
+			- Description - Lift into the air before casting 3 bolts of bolts of pure natural energy.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NightmareBolt'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BarrelForm:
+			- Name - Random Object Form
+			- Description - Transform into a random piece of furniture! Jumping when in this form launches the object in the direction you are looking.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_EarthDice'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - None
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BalloonArrow:
+			- Name - Balloon Arrow
+			- Description - Shoot a balloon attached to an arrow. Lifts physics objects and enemies, provided you attach enough balloons.
+			- Icon - Texture2D'Tex_emerald_2'
+			- Cooldown - 2
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- LorginsAnvil:
+			- Name - Lorgin's Anvil
+			- Description - Summon a massive anvil that, if it hits the ground hard enough, launches nearby enemies into the air.
+			- Icon - Texture2D'T_HammerOfJustice'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RingOfLightning:
+			- Name - Ring of Lightning
+			- Description - Any arrows/bullets shot through the ring are transformed into bolts of thunder.
+			- Icon - Texture2D'T_FrozenMoon'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - LightningRing
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- GrapplePointArow:
+			- Name - Grapple Arrow
+			- Description - Shoot a massive wooden spike that attaches to nearly any surface, allowing you to attach you grapple hook to it.
+			- Icon - Texture2D'T_NatureStrike'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HarvestingSeason:
+			- Name - Harvesting Season
+			- Description - Summon a handful of angry pitchfork-wielding peasants. Also summons a pitchfor for you so that you can join in on the angry mob.
+			- Icon - Texture2D'Tex_red_10'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- NecroGrip:
+			- Name - Necrotic Grip
+			- Description - Curse the targeted ground with undead magic. Undead hands grab at the ankles of any passerby!
+			- Icon - Texture2D'T_PoisonedHand'
+			- Cooldown - 50
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- EntForm:
+			- Name - Ent Form
+			- Description - Transform into a massive but slow ent!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NatureAmbush'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ShieldSurf:
+			- Name - Shield Surf
+			- Description - Toss your shield under your feet and surf!! Careful, hitting objects or falling too far will cause you to ragdoll!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_CorruptionShield'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SpringShroom:
+			- Name - Spring Shroom
+			- Description - Summon a giant, super bouncy mushroom!
+			- Icon - Texture2D'520552'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BombShroomBarrage:
+			- Name - Spore Bombs
+			- Description - Cast 3 bolts of nature bolts that spread through the ground and sprout several explosive shrooms each. Natural minefields!
+			- Icon - Texture2D'Druid_376'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- StonePrison:
+			- Name - Prison of Stone
+			- Description - Encase your target in a stone prison, weakening them. Any damage done to the enemy while imprisoned is doubled.
+			- Icon - Texture2D'Tex_yellow_31'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ExplosiveChickenForm:
+			- Name - Explosive Chicken Form
+			- Description - Turn into a chicken! Pressing E will cause the chicken to explode.
+			- Icon - Texture2D'Cooked_Chicken'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ChainJail:
+			- Name - Chain Jail
+			- Description - Throw an elemental chain that immobilzes your target. Hitting the chain with an elemental spell will cause the chain to absorb the element and magnify its damage!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_GhostChain'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - ChainJail
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- AnimateSteed:
+			- Name - Animate Steed
+			- Description - Turn any physics-based object into a mount!
+			- Icon - Texture2D'520302'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- VolcanicTrap:
+			- Name - Volcanic Trap
+			- Description - Summon a small volcano that waits for enemies to get close before erupting!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FireBlast'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SpectralArena:
+			- Name - Spectral Arena
+			- Description - Marks an enemy to duel in the Spectral Arena. All damage input, output, mana consumption and all rewards are doubled. 
+			- Icon - Texture2D'T_Nhance_RPG_Icons_UnholySpirit'
+			- Cooldown - 120
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - None
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RockPillar:
+			- Name - Rock Pillar
+			- Description - Summon a pillar of rock that can be used to reach high places or to get out of a sticky situation.
+			- Icon - Texture2D'T_Geomancer15'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- AnimateArachnid:
+			- Name - Animate Arachnid
+			- Description - Turn any physics-based object into a spider mount for 30 seconds!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_SpiderWeb'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- AnimateBat:
+			- Name - Animate Bat
+			- Description - Give any physics object wings and make it into a mount! Press space while mounted to flap wings!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ChaosWing'
+			- Cooldown - 50
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BloodSword:
+			- Name - Ichorian Blade
+			- Description - Summon an Ichorian Blade - A powerful sword that only lasts for 35 seconds.
+			- Icon - Texture2D'BloodMage_95'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 60
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ReanimateCorpse:
+			- Name - Reanimate Corpse
+			- Description - Cast this spell on any enemy corpse to reanimate it. The body will wander and attack any enemies.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_SoulGrave'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SpectralWarriors:
+			- Name - Spectral Warriors
+			- Description - Summon 3 Spectral Warriors for a short time.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyInfusion'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- DwarvenBombSpider:
+			- Name - Spider Bomb
+			- Description - Deploy a spider bomb that walks forwards and detonates when near and enemy or when hit by a projectile.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FireBomb'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - GADGETS
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ExplodeCorpse:
+			- Name - Explode Corpse
+			- Description - Cast this spell upon a corpse. After a short delay, the corpse bursts, creating a deadly, bloodly explosion.
+			- Icon - Texture2D'T_Pyromancer13'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BarrelBarrage:
+			- Name - Barrel Barrage
+			- Description - Summons a barrage of barrels.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowBombs'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - GADGETS
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- EntsGate:
+			- Name - Ents Gate
+			- Description - Summon two portals!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NaturePortal_2'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- StasisBlast:
+			- Name - Stasis Blast
+			- Description - Paralyze an enemy - every hit to the enemy will increase the force applied to them when the paralysis expires.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FrozenArm'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BloodGolem:
+			- Name - Blood Golem
+			- Description - Summon a Blood Golem. Grows with every kill!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_BloodAbomination'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SpiritAmulet:
+			- Name - Spirit Amulet
+			- Description - Toss a Spiritstone that will absorb a stunned animal!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_SpiritAmulet'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SpectralDash:
+			- Name - Spectral Dash
+			- Description - Warp in the direction you are looking. 2 charges before triggering cooldown.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_DeathSwing'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - SpectralDash
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- AbyssKnives:
+			- Name - Abyss Knives
+			- Description - Throw magical daggers that stick into any surface and detonate after a short delay. 3 charges before triggering cooldown.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowThrow'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- MagnetSpikes:
+			- Name - Magnet Spikes
+			- Description - Throw two spikes that stick to any surface. If close enough, the spikes will pull together.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_DeathScepter'
+			- Cooldown - 0.25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BloodSpear:
+			- Name - Blood Spear
+			- Description - Draw blood from yourself or another and shape it into a spear, which is then thrown.
+			- Icon - Texture2D'BloodMage_311'
+			- Cooldown - 6
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Switcharoo:
+			- Name - Switcharoo
+			- Description - Initial cast marks physics object or enemy. Second cast swaps your position with the marked target!
+			- Icon - Texture2D'T_PoisonWhirl'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ChainArrows:
+			- Name - Chain Arrows
+			- Description - Shoot two arrows that link together via a magical chain. 
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyChains'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RouseThePeople:
+			- Name - Rouse the People
+			- Description - Play your lute and attract nearby people. As you play, the people watching slowly donate gold to you.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_CorruptionGold'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- FrozenEarth:
+			- Name - Frozen Earth
+			- Description - Allows you to glide while firing 3 bolts of ice!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FrostRain'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IceShard:
+			- Name - Ice Shard
+			- Description - Shoot a small shard of ice from your fingertip.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_IceShard'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SpearOfIce:
+			- Name - Spear Of Ice
+			- Description - Shoot a long, sharp spear of ice that impales enemies before shattering!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ManaSpike'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PathofIce:
+			- Name - Path of Ice
+			- Description - Cast a beam of frost magic that freezes any surface it touches, turning it into frozen ground, which enemies can slip on!
+			- Icon - Texture2D'T_Cryomancer9'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IcicleBeam:
+			- Name - Icicle Beam
+			- Description - Cast a beam of ice that creates large icicles that, after a short time, shoot off of the surface they're attached to.
+			- Icon - Texture2D'T_Cryomancer2'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ConjureIce:
+			- Name - Conjure Ice
+			- Description - Cast a beam of concentrated frost magic that, upon impact with a surface, instantly freezes into a block of ice that you can walk on.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_IceStream'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IgnitionBeam:
+			- Name - Ignition Beam
+			- Description - A beam of magma that ingites any surface it hits!
+			- Icon - Texture2D'T_HolyRing'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Engulf:
+			- Name - Engulf
+			- Description - Blast a wave of flames from your palm. Short range, but ignites anything the flames touch.
+			- Icon - Texture2D'T_FlameWave'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Steamjet:
+			- Name - Steamjet
+			- Description - Summon a jet of steam that deals no damage, but can be used to launch enemies, objects or even yourself!
+			- Icon - Texture2D'520350'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ConjureStormCloud:
+			- Name - Stormcloud
+			- Description - First cast summons a moving thundercloud. Second cast stops the cloud in its position and strike the ground beneath it!
+			- Icon - Texture2D'T_SpiritualLightning'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Thunderstep:
+			- Name - Thunderstep
+			- Description - Warp forward with your very being imbued with manathunder. If you warp towards the ground from a height, you will cause a thunderous explosion around you.
+			- Icon - Texture2D'T_Electromancer15'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Thunderstep
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Thunderkiss:
+			- Name - Thunderkiss
+			- Description - Paralyze your enemies, making it difficult for them to land hits.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ManaBeam'
+			- Cooldown - 20
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ThrowRock:
+			- Name - Throw Rock
+			- Description - Chuck a fist-sized rock.
+			- Icon - Texture2D'510221'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WoodcuttersAxe:
+			- Name - Woodcutters Axe
+			- Description - Throw an axe!
+			- Icon - Texture2D'Tex_red_12'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Flare:
+			- Name - Flare
+			- Description - A simple spell that can provide light when needed.
+			- Icon - Texture2D'T_SunOrb'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- GoblinForm:
+			- Name - Goblin Form
+			- Description - Turn into a Goblin Whelp. Tricks enemies, so they will not attack you (unless you attack them)
+			- Icon - Texture2D'T_RaisedSpirit'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RockBarrier:
+			- Name - Rock Barrier
+			- Description - Stomp the ground, calling forth a circle of stone to protect you.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_EarthWall'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- FlareArrow:
+			- Name - Flare Arrow
+			- Description - Shoot a magical arrow that provides a great source of light!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyStrike'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Rimeshot:
+			- Name - Rimeshot
+			- Description - Shoot an arrow of frost, freezing all in its path.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_SoulArrow'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- CannonShotArrow:
+			- Name - Cannon Shot Arrow
+			- Description - Shoot an arrow that morphs into a cannonball after a short time!
+			- Icon - Texture2D'T_OrbofShadow'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Trapshot:
+			- Name - Trap Shot
+			- Description - Shoot two arrows to create a tripwire that causes enemies to ragdoll!
+			- Icon - Texture2D'Tex_emerald_10'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Statuification:
+			- Name - Statuification
+			- Description - Turn the target into stone for a brief period.
+			- Icon - Texture2D'Tex_blue_34'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ChiropsWing:
+			- Name - Chirops Wing
+			- Description - Wreath yourself in magical bats that carry you forwards!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_SoulBats'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - ChiropsWing
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- DelayedDetonation:
+			- Name - Delayed Detonation
+			- Description - Makes any physics object inflate and explode! Detonation happens after 2 seconds.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FireBomb'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Recall:
+			- Name - Recall
+			- Description - Throw your weapon then pull yourself to its location!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ChaosEnchantment'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Feed:
+			- Name - Feed
+			- Description - Feed on the blood of your victim. Your vampiric blood makes the victim black out during the bite and immediately seals the bite wound when your teeth are removed.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowRoar'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ConjureTornado:
+			- Name - Conjure Tornado
+			- Description - Gonjure a tornado that can throw objects and enemies, or even provide you with some lift!
+			- Icon - Texture2D'T_SnowWhirlwind'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- MistOfTheNight:
+			- Name - Mist of the Night
+			- Description - Take the form of a magical mist for 5 seconds.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowBreath'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ShadeCloud:
+			- Name - Shade Cloud
+			- Description - Fear the sun no more. Cast into the air to give yourself shade.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowExplosion_2'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ShadowMeld:
+			- Name - Shadow Meld
+			- Description - Become a one with the shadows, literally. Melt into the ground and gain increased movment speed and invisibility. If you leave the shadows, you'll be forced to reveal yourself.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowRaise'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- EarthenPull:
+			- Name - Earthen Pull
+			- Description - Initial cast marks area for extraction - follow up casts pulls rocks from the marked location and launches them at your target.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_UnholyStone'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- NightVision:
+			- Name - Night Vision
+			- Description - Enhance your vision for the night or any dark area.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_UnholyVision'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- AnthoArrows:
+			- Name - Antho Arrows
+			- Description - An arrow wreathed in bees!
+			- Icon - Texture2D'Tex_green_5'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Manashield:
+			- Name - Manashield
+			- Description - Summon a shield of mana, stopping any projectile in its tracks.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_MagicShield_2'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Billow:
+			- Name - Billowing Winds
+			- Description - Summon winds from your hand, allowing you to push objects and enemies and also provides some lift to you!
+			- Icon - Texture2D'T_WaterStrick'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Flamethrower:
+			- Name - Flamethrower
+			- Description - Attaches a geyser of flame onto any surface!
+			- Icon - Texture2D'T_Eruption'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SelfPropulsion:
+			- Name - Self Propulsion
+			- Description - Cast a concentrated jet of flame from your palm, allowing you to fly for a very short duration.
+			- Icon - Texture2D'T_FireInOurHands'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Emberspike:
+			- Name - Emberspike
+			- Description - Throw a spike of magma that, after a few seconds, detonates, spraying magma in a cone.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ChaoticSpikes'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Cinderbullet:
+			- Name - Cinder Bullet
+			- Description - Shoot a small projectile of manafire that deals little damage but can be fired in quick succession.
+			- Icon - Texture2D'T_Fireball'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SolarBlast:
+			- Name - Solar Blast
+			- Description - Call down a small meteor from the sun. Takes a short time to hit the target, but the results are deadly.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_CorruptionBeam'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- KindleBurst:
+			- Name - Kindleburst
+			- Description - Stomp the ground, calling forth a burst of flame at the targeted location.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_CorruptionFire'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 40
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- EruptiveSlag:
+			- Name - Eruptive Slag
+			- Description - Throw a ball of concentrated manafire that sticks to any surface before detonating.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_LavaOrb'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Consumed:
+			- Name - Rend Flesh
+			- Description - Cast on a corpse. Lifts the body from the ground and makes the flesh burst from their bones.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowRaise'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Tear:
+			- Name - Tear
+			- Description - A short-range spell that mimics deadly claws - can even tear bones from flesh!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NightmareSlash'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- DeathlyTouch:
+			- Name - Deathly Touch
+			- Description - Summon a deathly hand that launches forward, damaging and slowing enemies.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_RaiseDead'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ExpelSoul:
+			- Name - Expel Soul
+			- Description - Rip a fragment of your targets soul from thier body, turning it against them.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_SoulDrain'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 40
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- CranialCompanion:
+			- Name - Cranial Companion
+			- Description - If killed by the spell (or if spell is casted on a corpse), the targets head will rip off of its body and become your companion for a short time. Holding RMB and Left Clicking will launch the skull!
+			- Icon - Texture2D'T_SkullOfHate'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- MortalFear:
+			- Name - Mortal Fear
+			- Description - Let out a ghostly scream, making nearby enemies flee in fear.
+			- Icon - Texture2D'T_SpiritualRage'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WatchersPortal:
+			- Name - Watchers Portal
+			- Description - Summon a Watchers Portal that spawns 10 small Watchers that seek targets and explode!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowWhirl'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 60
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WatcherSpawn:
+			- Name - Watcher Spawn
+			- Description - Summon a Watcher from your palm that seeks the nearest enemy.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowEye'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ConjureWatcherArachnid:
+			- Name - Watcher Arachnid
+			- Description - Possess any physics object with a Watcher. Any enemies nearby will be targeted by the Watcher, launching homing projectiles at them.
+			- Icon - Texture2D'T_Water_Eye'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BoneRain:
+			- Name - Bone Rain
+			- Description - Summon a barrage of exploding bones that launch in an arch.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_UnholyBolt'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- DisruptiveDistraction:
+			- Name - Disruptive Distraction
+			- Description - Cast on any physics object to make it yell out insults to attract NPC's!
+			- Icon - Texture2D'520141'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BoneSplinter:
+			- Name - Bone Splinter
+			- Description - Throw a spear of bone that can impale enemies. After a short delay, the spear explodes, sending splinters in all directions
+			- Icon - Texture2D'T_NatureSpikes'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Skullnade:
+			- Name - Skullnade
+			- Description - Summon and throw an enchanted skull that detonates after 2 seconds!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_BloodSkull'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BlazingTrail:
+			- Name - Blazing Trail
+			- Description - Glide forward, leaving a trail of flame behind you.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_Fireborn'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - BlazingTrail
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- NecroBolt:
+			- Name - Necro Bolt
+			- Description - Cast an extremely fast bolt of dark magic. If there is a target close enough, the bolt will attempt to seek the closest target.
+			- Icon - Texture2D'T_ShadowBolt'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 8
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BoneSpikes:
+			- Name - Bone Spikes
+			- Description - Call forth a cone of bone spikes from the ground!
+			- Icon - Texture2D'500008'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Rimeblast:
+			- Name - Rimeblast
+			- Description - Throw a grenade of ice that explodes and freezes neaby enemies and objects
+			- Icon - Texture2D'T_IceBall'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 40
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IceSpikes:
+			- Name - Ice Spike
+			- Description - Summon icicles to burst out of the ground in a line in front of you!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_IceGlacier'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IceNeedle:
+			- Name - Ice Needle
+			- Description - Small shards of ice that deal little damage, but chill enemies. 
+			- Icon - Texture2D'T_Cryomancer18'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- GlacierBurst:
+			- Name - Glacier Burst
+			- Description - Summon crystalized ice to burst from the ground, damaging and impaling enemies in its way.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_IcySpikes'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Spinslash:
+			- Name - Spinslash
+			- Description - Spin with your weapon extended, damaging enemies all around you. Deals x3 weapon damage.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FrozenWhirl'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- AchillesSlash:
+			- Name - Achilles Slash
+			- Description - A low slash that slows enemies, and if this attack deals the killing blow, chops legs off.
+			- Icon - Texture2D'Tex_red_13'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Plunge:
+			- Name - Plunge
+			- Description - When in the air, activate this skill to plunge to the ground!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FireSword'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RelentlessImpalement:
+			- Name - Relentless Pummeling
+			- Description - Grab your target, immobilizing them. LMB to bash with your pommel and RMB to throw the enemy! 
+			- Icon - Texture2D'T_BloodStrike'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- VisceralImpalement:
+			- Name - Visceral Impalement
+			- Description - Run your weapon through the belly of your enemy, dealing x6 weapon damage.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolySword'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ShieldPlow:
+			- Name - Shield Plow
+			- Description - Charge forward with your shield, dealing damage to any who stand in your way.
+			- Icon - Texture2D'T_Guardian1'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Frontflip:
+			- Name - Frontflip
+			- Description - Give yourself an extra mid-air boost! 
+			- Icon - Texture2D'520620'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BendThyKnee:
+			- Name - Bend Thy Knee
+			- Description - Stab your weapon downwards into the enemy, dealing x3 weapon damage before ripping it out, dealing x3 damage again.
+			- Icon - Texture2D'T_Berserker8'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Embersplit:
+			- Name - Embersplit
+			- Description - Leap into the air and whip your weapon horizontally in front of you, creating a wall of flame.
+			- Icon - Texture2D'520143'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- DelayedSlashes:
+			- Name - Delayed Slashes
+			- Description - 4 deadly slashes that each deal x2 weapon damage. The final attack parries enemies that are under 50% health!
+			- Icon - Texture2D'T_NerthStrice'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SunderSlash:
+			- Name - Sunder Slash
+			- Description - Quickly dash forward while slashing your weapon. Deals x3 weapon damage. Can hit multiple enemies.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FrozenBlade'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RendingPierce:
+			- Name - Rending Pierce
+			- Description - A quick, deadly strike.
+			- Icon - Texture2D'T_Berserker3'
+			- Cooldown - 2
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - RendingPierce
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ThePatientBlade:
+			- Name - The Patient Blade
+			- Description - Enter a stance with your weapon at the ready. Right before an enemy attacks, attack! Perfect hits deal x6 weapon damage. Missing the perfect attack deals x2 weapon damage.
+			- Icon - Texture2D'520033'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Whirlwind:
+			- Name - Whirlwind
+			- Description - Spin extremely fast with your weapon outward, consuming stamina for every second the skill is active.
+			- Icon - Texture2D'520410'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 5
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- FlashSlash:
+			- Name - Flash Slash
+			- Description - Rip forwards, slashing your weapon. After a short delay, whomever was in your path takes damage. Deals x5 weapon damage.
+			- Icon - Texture2D'520352'
+			- Cooldown - 2
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- StickyBomb:
+			- Name - Sticky Bomb
+			- Description - Place a sticky bomb on any surface. Casting after placing bomb detonates it.
+			- Icon - Texture2D'520192'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - GADGETS
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- AntiGravityCapsule:
+			- Name - Anti-Gravity Capsule
+			- Description - [object Object]
+			- Icon - Texture2D'520801'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - GADGETS
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- JumpLift:
+			- Name - Jumplift
+			- Description - Place a jumplift - a runestone that pushes objects upward!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ManaBoots'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - GADGETS
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- InversionSphere:
+			- Name - Inversion Sphere
+			- Description - Throw an Invesion 
+			- Icon - Texture2D'520811'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - GADGETS
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PierceOfPhykles:
+			- Name - Pierce of Phykles
+			- Description - A powerful frontal stab that deals x5 weapon damage!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_UnholyArrow'
+			- Cooldown - 0
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ProphetsSpear:
+			- Name - Prophet's Spear
+			- Description - Slash your spear in front of you, defying gravity as you slash. Each slash deals x3 weapon damage.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_DeathSwing'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- OpeningStab:
+			- Name - Opening Stab
+			- Description - A slash-stab combo! The first slash parries enemies. The second attack deals x3 weapon damage.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NightmareBlade'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WarpStab:
+			- Name - Warp Stab
+			- Description - Flash forward while slashing both of your daggers!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowStab'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Fleetfoot:
+			- Name - Fleetfoot
+			- Description - Enhance your movement speed for 20 seconds!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ManaFeet'
+			- Cooldown - 40
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- InfinitySlash:
+			- Name - Infinity Slash
+			- Description - An extremely rapid series of slashes and stabs! 
+			- Icon - Texture2D'510353'
+			- Cooldown - 6
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SpearOCopter:
+			- Name - Spear-O-Copter
+			- Description - Spin your spear above your head, creating enough lift to hover! Attack while hovering to perform a dive attack
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolySwirl'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Kebab:
+			- Name - Kebab
+			- Description - [object Object]
+			- Icon - Texture2D'T_BloodArrow'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ChainDagger:
+			- Name - Chain Dagger
+			- Description - Throw your dagger with a chain attached to it. Upon hitting an enemy or physics object, it will be pulled towards you.
+			- Icon - Texture2D'T_Rogue16'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - ChainDagger
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Disembowel:
+			- Name - Disembowel
+			- Description - Grab your target and repeatedly stab them in the stomach by mashing the left mouse button. Right click to throw enemy.
+			- Icon - Texture2D'T_Rogue11'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- DaggerStep:
+			- Name - Dagger Step
+			- Description - Throw one of your daggers. If the dagger hits an enemy, you teleport to the enemy and stab them with your other dagger, dealing x10 weapon damage.
+			- Icon - Texture2D'T_Rogue12'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - DaggerStep
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Bloodrage:
+			- Name - Bloodrage
+			- Description - Enchant your blood with pure rage. All melee damage is doubled, but with each beat of your heart, blood bursts from your mouth, damaging you.
+			- Icon - Texture2D'T_Berserker14'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Bloodleech:
+			- Name - Bloodleech
+			- Description - Drain a small amount of blood from the target and use it to heal yourself.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_BloodDrop'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ConsumeVitality:
+			- Name - Consume Vitality
+			- Description - Hold your hand in the air, absorbing the blood essence from all nearby enemies.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_BloodHealth'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- VisceraStorm:
+			- Name - Viscera Storm
+			- Description - The targeted enemy is pulled into the air and their blood explodes from their pores, turning into bloodspikes and damaging all neaby foes.
+			- Icon - Texture2D'T_BloodSpikes'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BloodExchange:
+			- Name - Blood Exchange
+			- Description - Exchange your own blood for mana. 
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowTouch'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- MeatPuppet:
+			- Name - Meat Puppet
+			- Description - Take control of a body, dead or alive. Press E while puppeting to detonate the controlled body's blood. While puppeting, your health is slowly drained.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_RottenFlesh'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 100
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BloodTotem:
+			- Name - Blood Totem
+			- Description - Create a totem of blood that regenerates your mana if you are close enough.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NightmareCrystal'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Smokebomb:
+			- Name - Smoke Bomb
+			- Description - Toss a smoke bomb, disappearing from sight for a short period!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowExplosion_2'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - GADGETS
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Shuriken:
+			- Name - Shuriken
+			- Description - Toss a shuriken that deals minor damage.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ArcaneShuriken'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 1
+			- SkillclassTabName - GADGETS
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- EarthenCrush:
+			- Name - Earthen Crush
+			- Description - [object Object]
+			- Icon - Texture2D'510104'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Stormshield:
+			- Name - Stormshield
+			- Description - Charge your shield with manathunder and throw it! If the shield hits an enemy, the electricity will arc to nearby enemies.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_MagicLightningShield'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Stormshield
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ShieldGlider:
+			- Name - Shield Glide
+			- Description - Hold your shield over your head, allowing you to glide!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_CorruptionShield'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ShieldFoothold:
+			- Name - Shield Foothold
+			- Description - Throw a phantom version of your shield that plants itself into whatever surface it hits, making a platfrom for you.
+			- Icon - Texture2D'T_Guardian18'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ShieldProjection:
+			- Name - Shield Projection
+			- Description - Cast a spell that creates a dome in front of you the pushes away enemies and physics objects.
+			- Icon - Texture2D'T_Guardian13'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Totem:
+			- Name - Totem
+			- Description - Plant your staff into the ground, having it act as a turret.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NatureStaff'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RollingBoulder:
+			- Name - Rolling Boulder
+			- Description - Create a large boulder that rolls forward, crushing enemies!
+			- Icon - Texture2D'520633'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WhisperOfTheWild:
+			- Name - Whisper of the Wild
+			- Description - Produce a gentle beam of magic that charms and calms animals.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NaturePower'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ExcaliBurn:
+			- Name - Excali-burn
+			- Description - Raise your weapon above your head and ignite it with holy magic before slamming the magical energy down in front of you.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_SwordOfFlame'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ChangeWeather:
+			- Name - ChangeWeather
+			- Description - Change the weather! If it is raining, change it to clear skies and vice versa.
+			- Icon - Texture2D'513013'
+			- Cooldown - 120
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 100
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Manaflower:
+			- Name - Manaflowers
+			- Description - Summon a flower that slowly grows into a mana-producing bulb that you can pick up!
+			- Icon - Texture2D'T_Druid2'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- UnlimitedPower:
+			- Name - Unlimited Power
+			- Description - [object Object]
+			- Icon - Texture2D'T_SpiritualLightning'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Spark:
+			- Name - Spark
+			- Description - The most basic form of Electromancy - a damaging spark. Has a low chance of electrifying enemies.
+			- Icon - Texture2D'T_Electromancer7'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ChargeArc:
+			- Name - Charge Arc
+			- Description - Cast a high-damage bolt that deals pure damage. Does not electrify enemies.
+			- Icon - Texture2D'T_Electromancer17'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 25
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ThrowRunecard:
+			- Name - Throw Runecard
+			- Description - Throw a Runecard with deadly power!
+			- Icon - Texture2D'T_BookofSkills'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Embercharge:
+			- Name - Embercharge
+			- Description - Charge a medium-sized fireball that detonates on impact!
+			- Icon - Texture2D'T_Eruption'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ReflectiveRiposte:
+			- Name - Reflective Riposte
+			- Description - Twirl your spear in front of you, blocking attacks and reversing non-magic projectiles.
+			- Icon - Texture2D'T_ArcaneWhirl'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - ReflectiveRiposte
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SpearCharge:
+			- Name - Spear Charge
+			- Description - Hold your spear outward in front of you and dash forward!  Deals x5 weapon damage.
+			- Icon - Texture2D'T_NatureArrow'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PaladinsRain:
+			- Name - Paladin's Rain
+			- Description - Summon holy blades to rain from the sky at the target area!
+			- Icon - Texture2D'T_Paladin10'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HolyVolley:
+			- Name - Holy Volley
+			- Description - Call forth a volley of holy arrows to rain down in an arch at the target location.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyShot'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - HolyVolley
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Reposition:
+			- Name - Reposition
+			- Description - Blink toward the direction you are facing.
+			- Icon - Texture2D'T_ArcaneSpeed'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - RespositionSkill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- DeathsClaw:
+			- Name - Death's Claw
+			- Description - A short-range spell that summons a skeletal hand to claw at enemies!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowPoison'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Slide:
+			- Name - Slide
+			- Description - Drop down and slide, increasing move speed slightly. Can also trip enemies!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowSpeed'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ScoutBeetle:
+			- Name - Scout Beetle
+			- Description - Take the form of a tiny, harmless beetle. Upon exiting the form, you are returned to the location that the spell was cast.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_UnholyVision'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- EviseratingBlink:
+			- Name - Eviscerating Blink
+			- Description - An advanced form of Warp Stab - this attack has longer range, locks onto targets and pulls you towards them before performing a deadly attack.
+			- Icon - Texture2D'T_Rogue3'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - EviseratingBlink
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RadialSweep:
+			- Name - Radial Sweep
+			- Description - Sweep your weapon in a 360 degree slash!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FrozenWhirl'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - None
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ShoulderCharge:
+			- Name - Shoulder Charge
+			- Description - Charge with the butt of your weapon outward. Any unfortunate soul in your way will be taken for a ride before being thrown through the air!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_CorruptionEmpower'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- AssassinsKunai:
+			- Name - Assassin's Kunai
+			- Description - Slow time and defy gravity! Left click to throw kunai. After 3 are thrown, the skill ends.
+			- Icon - Texture2D'T_Rogue10'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- DevistatingSmash:
+			- Name - Devistating Smash
+			- Description - Lurch forward, slashing your weapon, dealing x5 weapon damage!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolySlash'
+			- Cooldown - 4
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ClotOrb:
+			- Name - Clot Orb
+			- Description - An exploding orb of blood that restores health based on the amount of damage dealt.
+			- Icon - Texture2D'T_BloodEye'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Overpowder:
+			- Name - Overpow(d)er
+			- Description - Fill your weapon to the brim with blastpowder. Clicking at the right time unleshes a cone of flame that will blast enemies away!
+			- Icon - Texture2D'T_Flamethrower'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RicochetBullet:
+			- Name - Ricochet Bullet
+			- Description - Fire a bullet that ricochets off any surface! The more ricochets, the more power. Reach 5 bounces for insane damage!
+			- Icon - Texture2D'520341'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- InstantReload:
+			- Name - Instant Reload
+			- Description - Reload your weapon in the blink of an eye!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FireWatch'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BayonetCharge:
+			- Name - Bayonet Charge
+			- Description - Affix a bayonet to your weapon and charge! Fire your weapon after impact for maximum effect.
+			- Icon - Texture2D'520773'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- GlueGlob:
+			- Name - Slime Glob
+			- Description - Shoot a bullet covered in slime that coats the impact area! Enemies attempting to traverse the slime will be slowed significantly.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NaturePoisonedStep'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ExplosiveBullet:
+			- Name - Blast Bullet
+			- Description - Fire an explosive bullet with a small blast radius. Also provides enough kick to boost your jumps!
+			- Icon - Texture2D'520361'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HandheldFlamethrower:
+			- Name - Handheld Flamethrower
+			- Description - Throw flames from your weapons muzzle for 3 seconds!
+			- Icon - Texture2D'520350'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- FocusedShot:
+			- Name - Focused Shot
+			- Description - Enter a focused state, slowing your movement. Fire at the right time to deal significant damage and knock the enemy off their feet!
+			- Icon - Texture2D'520563'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SuppressiveFire:
+			- Name - Suppressive Fire
+			- Description - Freely fire your weapon without reloading for the duration of the skill!
+			- Icon - Texture2D'520360'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PoisonBullet:
+			- Name - Poison Bullet
+			- Description - Fire a bullet coated with poison. Deals minor impact damage, but significant damage over time.
+			- Icon - Texture2D'T_PoisonGun'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- GasCloudBullet:
+			- Name - Gas Cloud Bullet
+			- Description - Fire a bullet packed with poisonous gas. Upon impact, the bullet bursts, covering the area in poisonous gas!
+			- Icon - Texture2D'T_PoisonBlister'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Buckshot:
+			- Name - Buckshot
+			- Description - Fire a barrel full of pellets for a shotgun-like blast!
+			- Icon - Texture2D'520353'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SleepDart:
+			- Name - Sleep Dart
+			- Description - Fire a dart that will put anything it hits to sleep.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_MagicMoonBuff'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- VineBurst:
+			- Name - Vine Burst
+			- Description - Call forth deadly vines from the ground!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NatureRoots'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BurstBulb:
+			- Name - Burst Bulb
+			- Description - Summon a large, unstable Bust Bulb. Detonates when it takes damage, or after 10 seconds.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NatureRegrowth'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- MortarArrow:
+			- Name - Mortar Arrow
+			- Description - Fire a magical arrow that detonates on impact. Fires in an arch, like a mortar.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NatureArrowfall'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- LeapingSmash:
+			- Name - Leaping Smash
+			- Description - Launch yourself forward, weapon at the ready. Attacking while in the air will perform a mid-air strike, while landing on the ground will execute a radial damage attack.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_BloodAxeStrike'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- UpwardSlash:
+			- Name - Upward Slash
+			- Description - Swing your weapon upward, making lightweight enemies that you strike fly into the air! Deals base weapon damage.
+			- Icon - Texture2D'520301'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - UpwardSlash
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- CataclysmicSplit:
+			- Name - Cataclysmic Split
+			- Description - Swing your weapon downwards, dealing 2.5x weapon damage. Cleaves or slams enemies, depending on equipped weapon type.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FireSword'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - BLADES
+			- Skill - CataclysmicSplit
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- FocusedDecimation:
+			- Name - Focused Decimation
+			- Description - Hone your power, pouring it into your blade. For max damage, wait for the third charge! Click to perform the attack.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolySword'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - FocusedDecimation
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ImpalingRush:
+			- Name - Impaling Rush
+			- Description - Charge forward with your weapon, unleashing a devistating stab attack that deals x5 weapon damage and pushes enemies away.
+			- Icon - Texture2D'520402'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - BLADES
+			- Skill - ImpalingRush
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RipAndTear:
+			- Name - Rip And Tear
+			- Description - Unleash a flurry of attacks with your weapon! Each impact has a 10% chance to cause bleeding.
+			- Icon - Texture2D'510351'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- EtherealArcherVolley:
+			- Name - Ethereal Archer Volley
+			- Description - Call upon your ancestor's army to form a volley line behind you that rains down a massive amount of arrows!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_SpiritArrow'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- EtherealCharge:
+			- Name - Ethereal Charge
+			- Description - Call upon your ancestor's army to form a shield wall in front of you that rushes forward at your command.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ShadowGuard'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BruteForce:
+			- Name - Brute Force
+			- Description - An upward swing with a slight windup. Deals 2.5x weapon damage. Has a chance to ragdoll enemies.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_AxeSwing'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - BLADES
+			- Skill - BruteForce
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RepeatedImpalement:
+			- Name - Repeated Impalement
+			- Description - A triple-stab attack that can cause bleeding!
+			- Icon - Texture2D'T_Berserker4'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- DownwardSlash:
+			- Name - Downward Slash
+			- Description - A simple but powerful downward slash!
+			- Icon - Texture2D'T_Barbarian2'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Downward
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- CatapultingShield:
+			- Name - Catapulting Shield
+			- Description - Use your shield to smack enemies into the air!
+			- Icon - Texture2D'T_Paladin13'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - CatapultShield
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PhantomBlades:
+			- Name - Phantom Blades
+			- Description - Charge your weapon with energy, then fling that energy out in the form of several blades!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_UnholyBlast'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- DragonFire:
+			- Name - Dragon Fire
+			- Description - Requires a blastspear. Focus the power of the blaststone and let loose a burst of flame from the tip of the blastspear!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyBeam'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RisingStrike:
+			- Name - Rising Strike
+			- Description - Swing your fist upwards with great force, launching yourself and the enemy you hit into the air!
+			- Icon - Texture2D'T_HandsOfBlood'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - RisingStrike
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HammerStrike:
+			- Name - Hammer Strike
+			- Description - Clasp your hands together and slam them downwards!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyHand'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - BLADES
+			- Skill - HammerStrike
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- FistProjection:
+			- Name - Fist Projection
+			- Description - A single, incredibly fast punch that creates a shockwave projectile that can ragdoll enemies.
+			- Icon - Texture2D'T_Brawler20'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ThousandDeaths:
+			- Name - Thousand Deaths
+			- Description - Swing your fists at immense speeds, striking enemies dozens of times before ending the attack with a powerful jab.
+			- Icon - Texture2D'520353'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- AnkleToss:
+			- Name - Ankle Toss
+			- Description - Grab a ragdolled enemy by the ankels and spin them around, hitting enemies around you, then let them go!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ManaEmpower'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MELEE
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ThroatGrab:
+			- Name - Throat Grab
+			- Description - Grab an enemy by their throat. Either mash LMB to repeatadly strike them, or click RMB to toss them.
+			- Icon - Texture2D'T_Brawler10'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- DropKick:
+			- Name - Drop Kick
+			- Description - Launch yourself forward with your leg outwards!
+			- Icon - Texture2D'520662'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - DropKick
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- MoltenCrack:
+			- Name - Molten Crack
+			- Description - Slam your weapon into the ground, splitting the earth and  making magma erupt from the cracks!
+			- Icon - Texture2D'520030'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - MoltenCrack
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IcePillar:
+			- Name - Ice Pillar
+			- Description - Grow a pillar of ice at the targeted area! Hold to grow, release to end cast.
+			- Icon - Texture2D'520000'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IceShatter:
+			- Name - Shatter
+			- Description - An advanced form of Spear of Ice - Upon throwing, the spear bursts into small shards, allowing for multiple targets to be hit.
+			- Icon - Texture2D'T_IceSpikes'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SpinningWeapon:
+			- Name - Spinning Weapon
+			- Description - Throw your weapon, making it spin rapidly before returning to your hand.
+			- Icon - Texture2D'510290'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- NecroticChoke:
+			- Name - Necrotic Choke
+			- Description - Using Necrotic magic, you grab the targeted enemy by the throat and can throw or drop them.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_UnholyDrain'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- CursedGround:
+			- Name - Cursed Ground
+			- Description - Curse the ground underneath you, allowing you to absorb mana from any enemy who treads upon it. 
+			- Icon - Texture2D'T_Nhance_RPG_Icons_UnholyFire'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 60
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ConjureSmallHorde:
+			- Name - Conjure Small Horde
+			- Description - Summon 15 mindless skeletons that do nothing but run at enemies and shatter. Will follow you if no enemies are nearby.
+			- Icon - Texture2D'Necromancer_126'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Sweep:
+			- Name - Sweep
+			- Description - Swing your spear horizontally, knocking all enemies in front of you off their feet! Deals x3 weapon damage.
+			- Icon - Texture2D'520370'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- TemplarsCannon:
+			- Name - Templars Cannon
+			- Description - Summon an orb of arcane light. Hitting the orb with any attack turns the incoming damage into projectiles that seek out nearby enemies!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyWhirlpool'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HolybladePillars:
+			- Name - Holyblade Pillars
+			- Description - Plunge your weapon into the ground, summoning massive Holy Blades to burst from the ground around you.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyBeam_2'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SoulBeam:
+			- Name - Soul Beam
+			- Description - A beam of soul energy that has a chance to absorb additional Spirit Essence from corpses.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_UnholyBeam'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PaladinsJudgment:
+			- Name - Paladin's Judgment
+			- Description - Summon a hammer of light that slams downward, crushing foes.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HammerOfLight'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HolyRetribution:
+			- Name - Holy Retribution
+			- Description - Summon a massive sword into your hands and perform a single, devistating slash!
+			- Icon - Texture2D'T_HolyShock'
+			- Cooldown - 7
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PrayerForTheDying:
+			- Name - Prayer for the Dying
+			- Description - This skill is best used against ragdolled or already dead enemies. Plunge your weapon downwards in front of you - if the attack strikes a dead enemy, Divine Favor will be granted. Grants Arcane AND One Handed EXP.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FireCross'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BlindingReflection:
+			- Name - Blinding Reflection
+			- Description - Raise your shield in front of you, casting a cone of blinding light!
+			- Icon - Texture2D'T_EarthShock'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HallowedGround:
+			- Name - Hallowed Ground
+			- Description - An advanced form of the Final Rites prayer - blesses the ground around you.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyMeditation'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- FinalRites:
+			- Name - Final Rites
+			- Description - The most basic spell that every Arcane scholar knows. Can be used to bless corpses to put their souls to rest, granting you Divine Favor. Also provides minor healing.
+			- Icon - Texture2D'T_Priest9'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ThrowPie:
+			- Name - Throw Pie
+			- Description - [object Object]
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FireClaw'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HolyJavelin:
+			- Name - Holy Javelin
+			- Description - Summon and throw a javelin made of arcane magic! Applies Divine Bond to targets until the javelin bursts.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolyArrow'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PoisonousBolt:
+			- Name - Poisonous Bolt
+			- Description - Shoot a bolt of poison from your palm that deals minor damage upon impact and poisons enemies.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NatureSlimeBlast'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HeavySweep:
+			- Name - Heavy Sweep
+			- Description - Swing your weapon horizontally in front of you, dealing x3 weapon damage. Has a chance to cause Bleed as well.
+			- Icon - Texture2D'T_BloodLash'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Battlecry:
+			- Name - Battlecry
+			- Description - Let out a ear-splitting battlecry that dizzies nearby enemies for 8 seconds!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_DemoralizingShout'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HurricaneSlash:
+			- Name - Hurricane Slash
+			- Description - Focus your energy into a powerful sweep attack that creates a cone of force in front of you!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ManaWave'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WeakeningStab:
+			- Name - Weakening Stab
+			- Description - Plunge your spear forwards, weakening targets.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NightmareBlade'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- CranialImpact:
+			- Name - Cranial Impact
+			- Description - Smack your spear downwards, nailing an enemy's head, making them dizzy!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_CorruptionEmpower'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SpearKick:
+			- Name - Spear Kick
+			- Description - Use your spear to leap forwards, leg extended!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_MagicSpeed'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PrayerOfForgiveness:
+			- Name - Prayer of Forgiveness
+			- Description - A prayer taught to you by Esros himself. Used to destroy Warpstones.
+			- Icon - Texture2D'T_ShinyHand'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BleedSpear:
+			- Name - Bleed Spear
+			- Description - Quickly rip your spear in and out of the target, causing them to bleed. Deals base weapon damage. 
+			- Icon - Texture2D'T_BloodArrow'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- KiBeam:
+			- Name - Ki Beam
+			- Description - HOLD CAST to focus your inner energy into a unstable ball of pure mana. Release to unleash the energy!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ColdOrb'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ArosasArrow:
+			- Name - Arosa's Arrow
+			- Description - Fire a blessed arrow that, if it kills the targeted enemy, puts their soul to rest, granting you Divine Favor.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NatureGoldenArrow'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- DruidicBolts:
+			- Name - DruidicBolts
+			- Description - Fire 3 magical bolts in quick succession!
+			- Icon - Texture2D'T_NatureArrows'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- DevistationArrow:
+			- Name - Devistation Arrow
+			- Description - Fire an arrow that, upon impact with an enemy, causes nearby enemies to flee in terror!
+			- Icon - Texture2D'T_ArcaneArrow'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- TripleShot:
+			- Name - Triple Shot
+			- Description - Fire a quick 3 round burst!
+			- Icon - Texture2D'520111'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Overdraw:
+			- Name - Overdraw
+			- Description - Pull your bowstring until your bow is on the verge of snapping, then release!
+			- Icon - Texture2D'T_Hunter11'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- QuadStabs:
+			- Name - Quad Stabs
+			- Description - Perform 4 stabs in quick succession that deal x2 weapon damage each!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_SpiritStab'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- MonksCross:
+			- Name - Monk's Cross
+			- Description - An incredibly powerful punch that requires focus to reach its full potential.
+			- Icon - Texture2D'T_HandsOfBlood'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ThrowArosaFlyer:
+			- Name - Throw Church Flyer
+			- Description - Spread the gospel of Arosa! Chance to gain Divine Favor if your flyer hits a civilian. Also progresses Church of Arosa flyer objective, if active..
+			- Icon - Texture2D'T_Nhance_RPG_Icons_CorruptionKnowledge'
+			- Cooldown - 0.5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - Leadership
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SkullShatter:
+			- Name - Skull Shatter
+			- Description - A 3-hit ability that, when all 3 hits connect with an enemy, it makes them dizzy!
+			- Icon - Texture2D'520321'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HallowedEarth:
+			- Name - Hallowed Earth
+			- Description - Bless the targeted ground with Arcane Light - Any enemy that treads upon this ground takes minor Arcane damage and is debuffed with Divine Bond.
+			- Icon - Texture2D'T_Priest12'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RestorativeAura:
+			- Name - Restorative Aura
+			- Description - A minor healing spell that restores a small amount of health.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_NatureHeal'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- StaffBeam:
+			- Name - Staff Beam
+			- Description - After a short charge up, cast a blast of electrical mana from your staff!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ManaBeam'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WardOfProtection:
+			- Name - Ward of Protection
+			- Description - Create a bubble shield that prevents enemies from getting too close. Can be upgraded to block projectiles as well.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ManaShield'
+			- Cooldown - 12
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ArcaneBurst:
+			- Name - Arcane Burst
+			- Description - Fire a volley of enemy-seeking Arcane projectiles!
+			- Icon - Texture2D'T_HolyFire_00'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Detonate:
+			- Name - Detonate
+			- Description - Focus pyromantic energy at the edge of your staff before detonating it. Ignites enemies and surfaces in a cone in front of you!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_FireBlast'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ArcaneTap:
+			- Name - Arcane Tap
+			- Description - An advanced form of an Arcane prayer that has a wide radius.
+			- Icon - Texture2D'T_Priest8'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ThunderStaff:
+			- Name - Thunderstaff
+			- Description - Charge your staff with electrical magic, then blast it out in the form of a bolt!
+			- Icon - Texture2D'T_Electromancer6'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- PoisonousWhaft:
+			- Name - Poisonous Whaft
+			- Description - Swipe your staff in front of you while summoning a cloud of poisonous gas!
+			- Icon - Texture2D'T_Druid16'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- StaffLight:
+			- Name - Staff Light
+			- Description - Summon a light upon your staff that acts as a torch. Hold RMB to increase the light's power.
+			- Icon - Texture2D'T_Priest14'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ArcBolt:
+			- Name - Arc Bolt
+			- Description - A short range bolt of lightning that, upon hitting an enemy, arcs to other nearby enemies.
+			- Icon - Texture2D'T_Electromancer1'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ThunderousSmite:
+			- Name - Thunderous Smite
+			- Description - HOLD and RELEASE to summon a lightning bolt to strike at the desired location!
+			- Icon - Texture2D'T_FrozenLightning'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WalkingCapacitor:
+			- Name - Walking Capacitor
+			- Description - HOLD to cast a continuous flow of electrical energy that deals steady damage and has a chance to electrify enemies.
+			- Icon - Texture2D'T_Electromancer18'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- LightningRod:
+			- Name - Lightning Rod
+			- Description - Toss an electical rod that sticks into surfaces and arcs electircal damage to nearby enemies. 
+			- Icon - Texture2D'T_Electromancer9'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BlazeSpear:
+			- Name - Blaze Spear
+			- Description - Ignite your spear with manafire and perform a quick forward jab that ignites enemies.
+			- Icon - Texture2D'T_Pyromancer10'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- EarthSpikes:
+			- Name - Earth Spikes
+			- Description - Stomp your foot, calling forth a burst of earthly spikes from the ground.
+			- Icon - Texture2D'T_Geomancer10'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Earthen_Crush:
+			- Name - Earthen Crush
+			- Description - Summon a large rock that floats in the air. Pressing cast while the floating rock is spawned causes it to slam to the ground. Can be used as a platform as well as a trap! 15 mana to summon the rock, 15 mana to slam it down.
+			- Icon - Texture2D'T_Geomancer12'
+			- Cooldown - 1
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ElectricalRemnant:
+			- Name - Electrical Remnant
+			- Description - Summon an orb of electricity that seeks out enemies who tread to close. High (80%) chance to electrify enemies!
+			- Icon - Texture2D'T_Electromancer10'
+			- Cooldown - 0.25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WillowsRun:
+			- Name - Willows Run
+			- Description - Take the form of a Rabbit. With no attack, this form is best use as a means of movement.
+			- Icon - Texture2D'T_Hunter14'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- QuakeToss:
+			- Name - Quake Toss
+			- Description - Call forth earthen energy that moves along the ground and seeks nearby enemies. Upon impacting with an enemy, it launches them into the air!
+			- Icon - Texture2D'T_Geomancer4'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Stonegrip:
+			- Name - Stonegrip
+			- Description - Command the ground to encase the targets feet in stone, holding them in place!
+			- Icon - Texture2D'T_Geomancer9'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- EarthHammer:
+			- Name - Earth Hammer
+			- Description - Summon a hammer for a single, devistating downward strike!
+			- Icon - Texture2D'T_Geomancer3'
+			- Cooldown - 7
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BlessingOfTheEarth:
+			- Name - Blessing of the Earth
+			- Description - HOLD TO CAST. Encase yourself in stone and enter a meditative state that allows you to use the mana from the earth to heal yourself.
+			- Icon - Texture2D'T_Geomancer5'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- StalagtiteSpear:
+			- Name - Stalactite Spear
+			- Description - Toss a spear of stone that can impale enemies!
+			- Icon - Texture2D'T_Geomancer11'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- CrushingSlabs:
+			- Name - Crushing Slabs
+			- Description - Summon a pair of stone slabs to raise from the ground and slam into one another. Enemies caught between them are sure to have a bad time.
+			- Icon - Texture2D'T_Geomancer18'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SummonFirefly:
+			- Name - Summon Firefly
+			- Description - Summon a single, large firefly that floats around the area it was summoned, waiting to seek out and explode on a target!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_HolySparks'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Peck:
+			- Name - Peck
+			- Description - Summon a bird to fly at and peck the targeted enemy.
+			- Icon - Texture2D'T_Druid11'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BoarRush:
+			- Name - Boar Rush
+			- Description - Transform into a boar and perform a single, deadly rush attack.
+			- Icon - Texture2D'T_BeastMaster16'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- TurretPlant:
+			- Name - Turret Rose
+			- Description - Summon a cursed rose that spits projectiles at nearby enemies.
+			- Icon - Texture2D'T_Druid8'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- CarrionLift:
+			- Name - Carrion Lift
+			- Description - Summon a large bird that will attempt to lift the target enemy off the ground and hold them in the air.
+			- Icon - Texture2D'T_ShapeShifter18'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BearClaw:
+			- Name - Bear Claw
+			- Description - Become an ethereal bear and perform a double-strike attack then return to your human form.
+			- Icon - Texture2D'T_ShapeShifter15'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BearRoar:
+			- Name - Bear Roar
+			- Description - Transform into a bear and let out a deafening roar that makes enemies flee in fear
+			- Icon - Texture2D'T_ShapeShifter1'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Soar:
+			- Name - Soar
+			- Description - Briefly take the form of a Raven, shooting upwards into the air!
+			- Icon - Texture2D'T_ShapeShifter19'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- EtherealSparrow:
+			- Name - Ethereal Sparrow
+			- Description - Take the form of a ghostly sparrow. Short lifetime, so best used upon mid-range enemies.
+			- Icon - Texture2D'T_ShapeShifter11'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- FieldOfIvy:
+			- Name - Field of Ivy
+			- Description - Summon a field of ivy to grow from the ground. Enemies who walk through the ivy are slowed significantly.
+			- Icon - Texture2D'T_Druid3'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BoulderForm:
+			- Name - Boulder Form
+			- Description - Launch yourself into the air, taking the form of a small boulder!
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ChaosBolt'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RollingBoulderForm:
+			- Name - Rolling Boulder Form
+			- Description - Roll on the ground, morphing yourself into a rolling boulder.
+			- Icon - Texture2D'520633'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- NeckSlash:
+			- Name - Neck Slash
+			- Description - A quick horizontal slash that aims for an enemy's throat! Deals x2 weapon damage and causes bleeding.
+			- Icon - Texture2D'T_Berserker5'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RunThrough:
+			- Name - Run Through
+			- Description - Plunge your weapon forwards! Deals 3x damage to enemies. 6x if ragdolled, 12x if unconscious!
+			- Icon - Texture2D'T_Berserker4'
+			- Cooldown - 7
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Pommel:
+			- Name - Pommel
+			- Description - Smack the enemy with the pommel of your weapon, making them dizzy for 3 seconds! Deals base weapon damage.
+			- Icon - Texture2D'T_WaterSword'
+			- Cooldown - 8
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HorizontalSlash:
+			- Name - Horizontal Slash
+			- Description - A standard, fast, horizontal slash. Deals x6 weapon damage. Hitting surfaces creates SPARKS
+			- Icon - Texture2D'T_Berserker17'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 10
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ReachingThrust:
+			- Name - Wide Slash
+			- Description - A massively powerful strike that has a long wind-up. Deals x5 weapon damage!
+			- Icon - Texture2D'T_Berserker9'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SparkSlash:
+			- Name - Sparkslash
+			- Description - A quick, somewhat weak slash that is mostly intended to be used to create SPARKS when striking a surface. Deals 1.5x weapon damage.
+			- Icon - Texture2D'T_Barbarian20'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- KickBack:
+			- Name - Kick Back
+			- Description - Sit down and relax! Health regenerates twice as fast while kicking back.
+			- Icon - Texture2D'T_Druid7'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - RANGED
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Backbreaker:
+			- Name - Backbreaker
+			- Description - Produce your pickaxe and perform a devistating downward smash. Instantly loots mining outcrops.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ChaosCrater'
+			- Cooldown - 20
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IceShield:
+			- Name - Ice Shield
+			- Description - Quickly summon a shield of ice in front of you. Blocks all projectiles, and can even launch enemies if cast underneath them!
+			- Icon - Texture2D'T_Cryomancer15'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- TreeOfRespite:
+			- Name - Tree of Respite
+			- Description - Summon a magical tree that increases magic, stamina and health regeneration.
+			- Icon - Texture2D'T_Druid2'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ThrowSnowball:
+			- Name - Throw Snowball
+			- Description - Throw a snowball! Deals 15 damage.
+			- Icon - Texture2D'FrostMage_87'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Absorb:
+			- Name - Absorb
+			- Description - Absorb spirit energy. While this spell does deal minor damage, its intended purpose is to absorb Lost Spirits, converting their energy into Necromancer EXP.
+			- Icon - Texture2D'Necromancer_329'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- IceBoomerang:
+			- Name - Ice Boomerang
+			- Description - Throw a boomerang-shaped shard of ice that returns to your hand after impact.
+			- Icon - Texture2D'FrostMage_18'
+			- Cooldown - 7
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HypeUp:
+			- Name - Hype Up
+			- Description - An crowd-pleasing skill, meant for use in an arena. Hype up the crowd, enticing them to throw you items.
+			- Icon - Texture2D'T_Barbarian4'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - LEADERSHIP
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- MiniMeteorite:
+			- Name - Mini Meteorite
+			- Description - Call down a small meteorite that explodes upon impact, causing the impact area to be covered in flames.
+			- Icon - Texture2D'BloodMage_304'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- CurbStomp:
+			- Name - Curb Stomp
+			- Description - A hefty stomp. Best used on ragdolled enemies. x10 unarmed damage if done on an unconscious enemy.
+			- Icon - Texture2D'T_Deathknight11'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- NoseJab:
+			- Name - Nose Jab
+			- Description - Strike your enemy in the nose, causing them to become DIZZY. 25% chance to knock them unconscious.
+			- Icon - Texture2D'T_Brawler1'
+			- Cooldown - 4
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- LegSwipe:
+			- Name - Leg Swipe
+			- Description - Sweep your leg at your opponents feet, making them trip! Deals x3 Unarmed damage
+			- Icon - Texture2D'T_Nhance_RPG_Icons_ManaFeet'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - BLADES
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WerewolfForm:
+			- Name - Werewolf Form
+			- Description - Become a Werewolf. Form lasts for 10 minutes.
+			- Icon - Texture2D'T_ShapeShifter2'
+			- Cooldown - 0
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SummonSkeleton:
+			- Name - Summon Skeleton
+			- Description - Summon a single, mindless skeleton that will run into the nearest enemy, shattering upon impact. Deals 50 damage.
+			- Icon - Texture2D'T_Necromancer2'
+			- Cooldown - 5
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 20
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SphynxCatForm:
+			- Name - Sphynx Cat Form
+			- Description - Take the form of a unique, furless cat!
+			- Icon - Texture2D'T_Druid6'
+			- Cooldown - 0
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- RavenForm:
+			- Name - Raven Form
+			- Description - Take the form of a basic raven for 30 seconds.
+			- Icon - Texture2D'T_Druid10'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- WhisperOfTheDruids:
+			- Name - Whisper of the Druids
+			- Description - Atune yourself to an object that is enchanted by nature itself. Druidic runestones, altars and maybe even some rock stacks can be activated with this spell.
+			- Icon - Texture2D'T_Druid20'
+			- Cooldown - 3
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Tombstone:
+			- Name - Tombstone
+			- Description - Summon a big, heavy tombstone above the target location! Upon impact, the tombstone shatters, dealing 150 damage to all enemies around it.
+			- Icon - Texture2D'Necromancer_208'
+			- Cooldown - 25
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- TheHornOfBrittlebean:
+			- Name - The Horn of Brittlebean
+			- Description - Blare the Horn of Brittlebean, calling upon the Brittlbean Militia to assist you in combat!
+			- Icon - Texture2D'T_DemonHunter5'
+			- Cooldown - 60
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - LEADERSHIP
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- StrumOfRepulsion:
+			- Name - Strum of Repulsion
+			- Description - Attune yourself to your lute and strum a single chord that creates a cone of force in the direction you are looking.
+			- Icon - Texture2D'T_Priest20'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- CloudCatch:
+			- Name - Cloud Catch
+			- Description - Summon a cloud underneath yourself that prevents fall damage and slowly descends.
+			- Icon - Texture2D'FrostMage_455'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BloodRain:
+			- Name - Blood Rain
+			- Description - Rain blood from the sky above you. Deals minor damage and weakens enemies.
+			- Icon - Texture2D'BloodMage_415'
+			- Cooldown - 0
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- MadstronomersPlanetarium:
+			- Name - Madstronomer's Planetarium
+			- Description - Summon a system of small planets that rotate around you for 30 seconds, damaging enemies they hit.
+			- Icon - Texture2D'Druid_344'
+			- Cooldown - 45
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 30
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- BearForm:
+			- Name - Bear Form
+			- Description - Tranform into a bear! Form lasts for 1 minute.
+			- Icon - Texture2D'T_BeastMaster1'
+			- Cooldown - 0
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - None
+			- Skill - null
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- HipLantern:
+			- Name - Hip Lantern
+			- Description - Attach a small lantern to your hip that lights up a small area around you! Lasts 2 minutes.
+			- Icon - Texture2D'T_Nhance_RPG_Icons_Lantern'
+			- Cooldown - 125
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 15
+			- SkillclassTabName - GADGETS
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Pumpkinade:
+			- Name - Pumpkinade
+			- Description - Throw an explosive pumpkin-like grenade that deals 150 damage upon detonation!
+			- Icon - Texture2D'Druid_116'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SummonWalker:
+			- Name - Summon Walker
+			- Description - Summon a single Undead Walker to fight at your side!
+			- Icon - Texture2D'Necromancer_413'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 35
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SummonRipper:
+			- Name - Summon Ripper
+			- Description - Summon a sword-wielding skeleton to fight with you!
+			- Icon - Texture2D'Necromancer_125'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 50
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SummonBreaker:
+			- Name - Summon Breaker
+			- Description - Summon a big, hammer-wielding skeleton to fight with you!
+			- Icon - Texture2D'Necromancer_446'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 60
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- ReapingScythe:
+			- Name - Reaping Scythe
+			- Description - Summon a scythe that spins around you for 8 seconds, cutting all in it's path! Deals 15 damage per hit.
+			- Icon - Texture2D'Necromancer_270'
+			- Cooldown - 15
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- SoulGrapple:
+			- Name - Soul Grapple
+			- Description - Cast on an enemy with less than 20% health to warp to their location and explode them from within.
+			- Icon - Texture2D'Necromancer_259'
+			- Cooldown - 10
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 25
+			- SkillclassTabName - MAGIC
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
+		- Zipline:
+			- Name - Zipline
+			- Description - Set up a zipline that launches a rope that allows you to traverse between the launch point and the impact point. Press JUMP at any time to jump off of the rope.
+			- Icon - Texture2D'Engineer_229'
+			- Cooldown - 30
+			- CastngTime - 0
+			- GlobalCooldownType - E_GCDType::NewEnumerator0
+			- GlobalCooldownTime - 0
+			- ManaCost - 0
+			- SkillclassTabName - GADGETS
+			- Skill - Skill
+			- AttackApplysDebuff? - false
+			- StartCastSFX - null
+			- EndCastFireSFX - null
+			- Damage - 0
+			- SpellType - SpellType::NewEnumerator0
