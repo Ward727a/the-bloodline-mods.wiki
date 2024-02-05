@@ -1,155 +1,242 @@
-# OUTDATED
+# Why use custom types?
 
-As I was working on how I could render this more easy, I found a better way, for now this tutorial is outdated due to this specific reason:
-- If you use this method, you can't have multiple mods that include custom type, as you need a specific version of the UE4SS.dll for each mods that use custom type.
+Once you want to create mods that edit other thing that the UE4SS allow you, you will come to a problem: How can I edit a TextBlock? How can I use this native Unreal function?
 
-I will update this ASAP but for now I'm working on other thing!
+Well for that you need to know how to create a custom type!
 
-*Don't be scared, the change are just some little change here and there, but it's the same thing on many points, so if you really want to learn how to do it, do it, but come again here after some time to update you :)*
+# Let's code
 
----
+## Create the needed files
 
-Hi! Today we will see how you can create you're very own type.
+For now you will need to have 4 files:
 
-As you know (maybe) you can create variable that use some unreal object like: UObject, AActor, etc.. but if you trying to get some more advanced object like UTextBlock, or UButton, you will see a problem right here: Even if theoretically these two object inherits from UObject in the Unreal doc, you can't use this type to access these object, due to the fact that - from what I know - UE4SS work with offset and each object as their own object, the offset are like address that is needed to know where to get X or Y, and some object as their own offset for each property due to the fact that the offset of UTextBlock that inherits from UObject is moved because UTextBlock add more property, so when you try to do a `GetFullName()` on them, you're game will crash because UE4SS is trying to look in an address that is not the good address.
+- dllmain.cpp
 
-So the solution here: You need to create you're own object!
+- dllmain.hpp
 
-I see you making an ugly face, but don't fret, it's not as hard as you can think, it's even pretty easy (for the basic object, for the complex it's a little more tricky but we will not see this today!).
+- UTextBlock.cpp
 
-We will see today to create a custom type for UTextBlock and use the `SetText` function we can find in the Unreal docs.
+- UTextBlock.hpp
 
-First create 2 files in you're mod solution that you will name: `UTextBlock.h` and `UTextBlock.cpp`, then you will move them:
-- `UTextBlock.h` -> `Unreal/include/CustomType` Create a new filter named `CustomType` if needed
-- `UTextBlock.cpp` -> `Unreal/src/CustomType` Same, create a new filter name `CustomType` if needed
+If you don't have them (normally you only have `dllmain.cpp`) create them!
 
-To make it clear from the start: The `CustomType` name is **not a hard need** it just to make it clear for you that it's not a type coming from UE4SS, but you **really need to move the file in the Unreal** or else it will not work!
+## dllmain.hpp
 
-(Here I named my filter `UnrealTypes` but it's the same, has I said)
+In this file you will need to add some lines:
 
-![devenv_Q1bkn061Ly](https://github.com/Ward727a/the-bloodline-mods/assets/50712170/88367f94-f192-4d21-8d03-2ced91435b66)
+If you use VS2022, you probably already has `#pragma once` on the first line, if you don't have it, add it, it's a required thing by CPP, so just add it.
 
-![devenv_uPI7IrN8QF](https://github.com/Ward727a/the-bloodline-mods/assets/50712170/c4e9137b-0d89-46df-b51d-142101e5bdc1)
+The now we will need to declare publicly our "definition", for that we will need to add these lines:
 
-Now open you're `UTextBlock.h` and simply delete all the content of it as we will recreate all of it.
+`#ifndef MY_AWESOME_MOD_API`
 
-First type `#pragmaonce` then on the next line you will includes 2 files: `UObject.hpp` and `FText.hpp`.
-As I said before, `UTextBlock` inherits from `UObject` and we will need the `FText` to create our function!
+`#define MY_AWESOME_MOD_API __declspec(dllexport)`
 
-Now write `using namespace RC;`, and you will then open a new namespace like that:
-`namespace RC::Unreal{}` and it's **inside** that you will create you're class!
+`#endif`
 
-First I need to explain you something about Unreal Engine: Even if in the official doc, the object is name `UTextBlock` the class that is found in the Engine skip the U and just name it `TextBlock` and it's **VERY IMPORTANT** the we name our class the same as the class that we find in the engine, or else the next part will not work.
+These line are only here so we can use `MY_AWESOME_MOD_API` in our `UTextBlock.cpp` and `UTextBlock.hpp` so we can link our custom type definition to our mod.
 
-Now in you're namespace, you will type this:
-`class RC_UE_API TextBlock : public UObject{}`
+You can close this file
 
-`RC_UE_API` is needed, don't ask me why, it's like that, I don't know, the `public UObject` is to say that our `TextBlock` is inheriting from `UObject`.
+### Final result - dllmain.hpp
 
-Inside of you're new class you will type:
-`DECLARE_EXTERNAL_OBJECT_CLASS(TextBlock, UMG)`
+You should have this in your `dllmain.hpp`
 
-Yes, full in uppercases, and without the `;` at the end!
+![devenv_zm1yNeNlLf](https://github.com/Ward727a/the-bloodline-mods/assets/50712170/38508e93-f926-4352-8bd1-8cbec7b30300)
 
-The `UMG` at the end is where we can found the object inside the engine, to know that you will need to [head towards the official UE Doc (in 4.26 Version!) of the UTextBlock object](https://docs.unrealengine.com/4.26/en-US/API/Runtime/UMG/Components/UTextBlock/) and you can see in the `module` at the top of the page `UMG`, it's how we can know what we need to type that (You can do a CTRL+Left click on the UMG to know what can be written).
+## UTextBlock.hpp
 
-Just after you're `DECLARE_EXTERNAL..` you will write the function that will be used to `SetText`:
+This will be where we declare our custom type.
+
+### Includes
+
+Like `dllmain.hpp` you need to have `#pragma once` on the first line, then you need to include:
+
+- `<dllmain.hpp>`
+
+- `<Unreal/UClass.hpp>`
+
+- `<Unreal/UFunction.hpp>`
+
+- `<Unreal/BPMacros.hpp>`
+
+- `<FText.hpp>`
+
+The first is to include the file we created at first, then we include some object that coming with UE4SS and the last include is so we can create our function `SetText` to call the native function.
+
+### Namespaces
+
+Now we need to use some namespace for some QOL:
+
+- `using namespace RC;`
+
+- `using namespace RC::Unreal;`
+
+These are only so you don't need to type `RC::xxx` and `RC::Unreal::xxx` when you need to use object that are in these namespace (so they are not needed but I advise you to add them!).
+
+### Class declaration
+
+Once these 2 things are done, we can start creating our custom class, first:
+
+`class MY_AWESOME_MOD_API TextBlock : public UObject`
+
+We set the `MY_AWESOME_MOD_API` to link our class to our mod so we can after link this class to the Unreal Native Class.
+
+We then inherit from the object `UObject` (If you look on the Unreal Documentation, you can see that `UTextBlock` is inheriting not only from that, but from multiple Unreal Native Class, but we don't need to type each of them, as the main inherit is `UObject`).
+
+### Class contents
+
+Now in this class `{}` you first type:
+
+`private:`
+
+`friend class MyAwesomeMod;`
+
+`DECLARE_EXTERNAL_OBJECT_CLASS(TextBlock, UMG);`
+
+To explain you quickly:
+
+`private:` - We set this due to the fact that it's required by UE4SS
+
+`friend class MyAwesomeMod;` - This is so our class from our `dllmain.cpp` so this class can use the private and protected function/variable from our `TextBlock`
+
+`DECLARE_EXTERNAL_OBJECT_CLASS` - This line is defined by UE4SS, it's used to add automatically every needed function and variable, the first arguments `TextBlock` is the class we just created, BE AWARE THAT THE NAME OF THE CLASS **NEED** TO BE THE SAME AS IN UNREAL ENGINE, to be sure, go check in the GUI Console of UE4SS, type "UMG.TextBlock" and you can find it. The last argument `UMG` is the module where we need to search it, here `UMG` as Unreal Engine define it here. Just check the Unreal documentation for that!
+
+Now you will exit the private by adding:
+
+`public:`
+
+And below that we will declare our custom function, but first, some explanation.
+
+#### Native Unreal Function
+
+You will use the native function from the game engine, to use it UE4SS will search the game for them, but as UE4SS can't link to every function due to some technical limitation, we need to be sure that UE4SS can access them, for that you will need to go in the GUI Console and search : "UMG.TextBlock:" and normally you will have a list of functions, and somewhere you can find "UMG.TextBlock:SetText", if you find it, you can use it! If you can't find it, sorry but you can't use it :(
+
+Now for the arguments, you need to go on the official Unreal documentation -> UTextBlock, then search for the function SetText and you need to look the arguments that the function ask, here it's asking for "FText InText", so we need to create a function the need as an argument "FText InText".
+
+Then you can check what the function return, and we can see that it's returning nothing, so our function need to return "void" (= nothing in CPP). 
+
+#### Create our function
+
+We will declare our function by typing:
+
 `auto SetText(FText InText) -> void;`
 
----
+As said in my explanation, our argument are `FText InText` and it's returning `void`.
 
-OK! Now you are maybe in the situation where you ask yourself "Why this name? How can it be used? Where can I find this information?" I will respond this:
-- "Why?" -> Simply due to the fact that it's like that in the official doc
-- "How?" -> Official doc :)
-- "Where?" -> .. Yes, you know now, Official doc! :D
+WARNING: You're variable name **need** to be the same as show in the doc, if it's not the same, UE4SS will not be able to make the link!
 
-As you can see, to create a new type, you will really need to know how to read the official Unreal Engine doc, without this, you can't create you're own type, and you will need to wait for someone to create the type and publish it somewhere :)
+You can now close this class!
 
----
+### Final Result - UTextBlock.hpp
 
-Here is the final result of you're UTextBlock.h:
+![devenv_2d4iSYx0Nb](https://github.com/Ward727a/the-bloodline-mods/assets/50712170/41198ef4-685b-42bb-a170-76f607f5d964)
 
-![devenv_m1RPdSD9zL](https://github.com/Ward727a/the-bloodline-mods/assets/50712170/67241441-e072-485f-a414-d3a79aa85ae3)
+## UTextBlock.cpp
 
----
-Now that you typed this function, head towards you're second file, `UTextBlock.cpp` and you can keep everything in it, after all, there is only the `#include "UTextBlock.h"` and we will need it.
+This is where we will create the content of our class and function that we declared in `UTextBlock.hpp`.
 
-You will add many include here, so add these:
-`#include <Unreal/UClass.hpp>` - `#include <Unreal/UFunction.hpp>` - `#include <Unreal/BPMacros.hpp>` - `#include <FText.hpp>`
+### Includes
 
-The first three are an hard requirement to create a new type, the last one is due to the function `SetText` that we need to create.
+First you need to include the file we just created:
 
-now that you have the five include, type:
-`namespace RC::Unreal{}`
+- `"UTextBlock.hpp"`
 
-Inside this namespace, write `IMPLEMENT_EXTERNAL_OBJECT_CLASS(TextBlock)` same has the last one in full uppercase, full uppercase, no `;` at the end!
+### Method
 
-Below it, you will start to create the content of you're `SetText` function, it will be special but you will see, it's easy!
+Now we need to declare a custom UE4SS method, so add this just below our include:
 
-First:
-`auto TextBlock::SetText(FText InText) -> void {}`
-This is only a function declaration, the `-> void` is the type of the return we want, as we don't want any return, we set it to void.
+`IMPLEMENT_EXTERNAL_OBJECT_CLASS(TextBlock);`
 
-inside the function:
-`UE_BEGIN_NATIVE_FUNCTION_BODY("/Script/UMG.TextBlock:SetText")`
+This is a custom method that will add all the needed thing, be sure to use the same class name as you created it in the header file (`UTextBlock.hpp`).
 
----
+### Function content
 
-OK, now I see you again ask me why, how, where, don't worry, here are the response:
-- "Why?" - Because we need to ask UE4SS to get the function inside the engine
-- "How?" - We will see that once we finished this function ;)
-- "Where?" - Here is coming the real question, where do you need to go to know what to type inside, why did I say to you to type `/Script/UMG.TextBlock:SetText`? Here you have only one solution: Open you're game with UE4SS GUI Console, the go inside LiveViewer, and you will need to search, By example here I wanted to know what function I can use for the `TextBlock` class of the module `UMG`, so I simply typed in the search bar:
+Then we will create the function content of our `SetText`:
 
-`UMG.TextBlock:` then I searched for the good function, you can also just go to the official doc, get the function here and type the string, but well, I prefer this solution, so even if the developers of Unreal Engine name it differently in the engine for X or Y reason, I get the good name, and not the false one!
+`auto TextBlock::SetText(FText InText) -> void{}`
 
----
+So this is the declaration of our function, so CPP can know what function we are adding content, now in the `{}` we need to add the following:
 
-For you're information: don't type any `;` until I say it for now!
+`UE_BEGIN_NATIVE_FUNCTION_BODY("/Script/UMG.TextBlock:SetText");`
 
-Now below that, you will type `UE_COPY_PROPERTY(InText, FText)` then below it `UE_CALL_FUNCTION()`
+`UE_COPY_PROPERTY(InText, FText);`
 
-Now you are probably asking what the use of the function so here is it:
+`UE_CALL_FUNCTION()`
 
-- `UE_BEGIN_NATIVE_FUNCTION_BODY("/Script/UMG.TextBlock:SetText")` - We ask UE4SS to get the function at this path and give it to us
-- `UE_COPY_PROPERTY(InText, FText)` - Then we ask UE4SS to set the **first** arguments of the function with the content of our argument `InText` and with the type `FText`
-- `UE_CALL_FUNCTION()` - and finally we ask UE4SS to execute this function with the argument we given to it!
+First line: We declare to what function UE4SS need to link to our function, here "/Script/UMG.TextBlock:SetText" - Why this? Well search this line in the GUI Console of UE4SS, and you should see it!
 
-Ok now you can type the `;`, but NOT AT WHAT YOU'VE WRITTEN!! On the next line that we will write!
+Second line: We ask UE4SS to link the first argument of type `FText` of the function `SetText` named `InText` to OUR argument `InText` of type `FText`.
 
----
+Then last line: We just ask UE4SS to call the function with the given data.
 
-Here is the final result of our `TextBlock.cpp`:
+Now you can close this function and close this file.
 
-![devenv_LAHFuUBt2F](https://github.com/Ward727a/the-bloodline-mods/assets/50712170/4700dd3f-6b4c-4e87-9697-68b9fa268f61)
+### Final Result - UTextBlock.cpp
 
----
+![devenv_xMpX1Hc8mX](https://github.com/Ward727a/the-bloodline-mods/assets/50712170/7f7e03f5-9383-49e6-9f66-3968aba3bb6b)
 
-Ok, that we have all the file needed, we will need to do one last thing before you can use as you want:
+## dllmain.cpp
 
-Say to UE4SS what the Unreal Engine class it need to set for our class, so go inside the file `TypeChecker.cpp` inside `Unreal/src` and you need to go at the line ~108 where we can see:
+In this file, we already have our class of our mods (`MyAwesomeMod`), in this class we will ask make the link between our class and the native class of Unreal Engine
 
-![devenv_xnMqKWRuhu](https://github.com/Ward727a/the-bloodline-mods/assets/50712170/787f79a4-ada2-41a8-973d-65356383fd7f)
+### includes
 
-And you just need to look at these line, copy them and change what is needed to change for you're class..
-Here you go:
+We will includes:
 
-First line to type below the red square: 
-`UClass* text_block_ptr = UObjectGlobals::StaticFindObject<UClass*>(nullptr, nullptr, L"/Script/UMG.TextBlock");`
+- `<UTextBlock.hpp>`
 
-Then the second line, just below what we written:
-`TextBlock::StaticClassStorage = text_block_ptr;`
+- `<iostream>`
 
-You should have that:
+### Function content
 
-![devenv_TnPFvLIbrn](https://github.com/Ward727a/the-bloodline-mods/assets/50712170/431455c3-0840-447c-9291-a6810b896188)
+create a new function, call it as you want, but here we will call it `ImportCustomType`, here is the declaration:
 
-Now remember to include you're `UTextBlock.h` inside the `TypeChecker.cpp` file:
-`#include <UTextBlock.h>`
+`void ImportCustomType(){}`
 
-AND IT'S DONE! You have you're new class ready to be used, all you need to do is creating you're mods using this class, build it, and just a little thing:
+and in this function (in `{}`) we will add these lines:
 
-Move again the UE4SS.dll that will be build with you're mod to you're game folder so you're class don't make everything crash! :)
+```cpp
+void ImportCustomType()
+{
+    try{
+        UClass* customClass_ptr = UObjectGlobals::StaticFindObject<UClass*>(nullptr, nullptr, "Script/UMG.TextBlock");
+        
+        if(customClass_ptr == nullptr){
+            Output::send<LogLevel::Error>(STR("{}[{}] Error when trying to import a custom type, the pointer to the path \"Script/UMG.TextBlock\" is a nullptr!\n"), ModName, ModVersion);
+            return;
+        }
+        
+        TextBlock::StaticClassStorage = customClass_ptr;
+    }
+    catch (std::runtime_error err){
+        std::cout << err.what() << std::endl;
+    }
+}
+```
 
----
+To resume:
 
-As every time you can find the file that we created in this repo, inside the folder "Tuto" :)
+First we create a `try` block so even if we get an error, we don't crash the game.
+
+In this try block, we get the pointer (the memory address) of the Unreal Class and register it in our `customClass_ptr` variable of type `UClass*`.
+
+By security we check if our variable is not pointing to nothing, if it is, we stop the function, and printing an error message.
+
+Then we set the variable `StaticClassStorage` of our custom class to the address of the native class with our variable `customClass_ptr`
+
+    Here I see you coming "Hey! I never created this StaticClassStorage", yes! But the method DECLARE_EXTERNAL_OBJECT_CLASS has created it! (this is also why we added the `friend class MyAwesomeMod`)
+
+Then if an error occur we catch it with `catch (std::runtime_error err)` then print it IN THE CONSOLE (not the GUI but the console in black and white) with `std::cout << err.what() << std::endl;` (this is a native CPP function).
+
+### Call it
+
+Now you can call this function when the unreal engine is active, so you can put it in the function `on_unreal_init()` or anywhere you want, BUT be sure to use this function only when or after the `on_unreal_init()` function is called, not before, or it will doesn't work!!
+
+### Final Result - dllmain.cpp
+
+For this file, I will not show the final result (due to the fact that my dllmain.cpp is hugely modified and it will not help at all), but if you created the function as I ask you to, so it's all good! Your custom type is created!
+
+## Now?
+
+Ok, so now I see you coming "Nice I got a custom type, but how can I use it?" well I really want to answer you, but not now! I will create another tutorial for that due to the fact that this tutorial is longer enought like that! But you can already check in the repo for in the "It's alive!! mod" folder ;)
