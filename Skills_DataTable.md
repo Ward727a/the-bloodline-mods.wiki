@@ -1,3 +1,6 @@
+
+# PLEASE KNOW that these information are **EXTRACTED** from The Bloodline game and **ARE TO BE USED ONLY FOR MODDING THE BLOODLINE**
+
 Path:DataTable /Game/UltimateSkillSystem/SkillsData/SkillsDataTable.SkillsDataTable
 
 	- Datas:
