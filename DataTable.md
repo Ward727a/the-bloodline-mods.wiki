@@ -1,3 +1,6 @@
+
+# PLEASE KNOW that these infomrations are **EXTRACTED** from The Bloodline game and **ARE TO BE USED ONLY FOR MODDING THE BLOODLINE**
+
 # Food Recipes
 Path: DataTable /Game/BloodlinesAlpha/UI/AllFoodRecipes.AllFoodRecipes
 
